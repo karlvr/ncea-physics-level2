@@ -213,6 +213,9 @@ questions:
 - An explanation question's `working` is still steps: each step a statement of
   the answer's argument — principle, application, consequence — not a
   paragraph.
+- **A step that is a sentence goes in `note:` with no `math`.** A `math` field
+  is notation and cannot wrap; a sentence forced into `\textsf` overflows a
+  narrow screen. `\textsf` belongs only inside comparison arrays.
 - **Past papers are the calibration, not the supply.** Adapt anything lifted
   from one, record the year in `from`, and never set a question that needs a
   topic the lesson has not reached.

@@ -1,0 +1,223 @@
+# A2—Energy in the field
+
+---
+
+A1 gave the field between charged plates a strength, $E = \dfrac{V}{d}$, and a force on a charge crossing it, $F = Eq$. A force acting through a distance does work, and the field does work on every charge that moves through it — energy transferred from the field to the charge, or from the charge back into the field, depending on which way it moves against the force.
+
+That transfer has its own equation, $\Delta E_p = Eqd$, and the voltage already used to find the field's strength turns out to be the same quantity read a different way: energy transferred per unit charge. Read forwards, from rest, the field becomes an accelerator — the potential energy a charge loses crossing the plates becomes the kinetic energy it arrives with, and finding that final speed is a calculation the standard returns to every year.
+
+---
+
+## Work done crossing the field
+
+A constant force does work $W = Fd$ when it acts through a distance $d$ — mechanics' own definition, unchanged here. Substituting the field's force on a charge, $F = Eq$, gives the energy transferred moving a charge a distance $d$ along the field: its change in electric potential energy, $\Delta E_p = Eqd$.
+
+```figure
+caption: A charge crossing the field
+steps:
+  - math: \Delta E_p = Fd \qquad F = Eq
+    note: The work a constant force does over a distance $d$, with the field's force on a charge substituted in.
+  - math: \Delta E_p = Eqd
+    note: The energy a charge gains or loses crossing a field, as far as the field extends.
+  - math: \Delta E_p = 2.0\times10^{3} \times 4.0\times10^{-6} \times 0.030 = 2.4\times10^{-4}\ \text{J}
+    note: A charge of $4.0 \times 10^{-6}\ \text{C}$ crossing a field of $2.0 \times 10^{3}\ \text{V m}^{-1}$ over $0.030\ \text{m}$.
+```
+
+Whether that energy is gained or lost depends on which way the charge moves against the force. Moving with the force — in the direction it already pushes the charge — needs no outside push at all: the field does work on the charge, and its potential energy converts into motion. Moving against the force takes outside work to push the charge the other way, storing that energy as potential energy instead. The charge is substituted into $\Delta E_p = Eqd$ as a magnitude; its sign already decided the force's direction in A1, and does not decide the sign of the energy change a second time — the direction of the movement does that.
+
+The distance $d$ is measured along the field, not along whatever path the charge actually takes. A charge that moves parallel to the plates, the same distance from each of them throughout, has not moved along the field at all: $d = 0$, so $\Delta E_p = 0$, however far it travels sideways.
+
+```practice
+caption: work done crossing the field
+questions:
+  - ask: A charge of $3.0 \times 10^{-6}\ \text{C}$ moves $0.050\ \text{m}$ along a field of $400\ \text{V m}^{-1}$. Calculate its change in electric potential energy.
+    grade: achieved
+    working:
+      - math: \Delta E_p = Eqd
+      - math: \Delta E_p = 400 \times 3.0\times10^{-6} \times 0.050 = 6.0\times10^{-5}\ \text{J}
+  - ask: A charge of $4.0 \times 10^{-6}\ \text{C}$ moves $0.020\ \text{m}$ along a field of $900\ \text{V m}^{-1}$. Calculate its change in electric potential energy.
+    grade: achieved
+    working:
+      - math: \Delta E_p = Eqd
+      - math: \Delta E_p = 900 \times 4.0\times10^{-6} \times 0.020 = 7.2\times10^{-5}\ \text{J}
+  - ask: The plates of a pair are $0.040\ \text{m}$ apart, with a voltage of $300\ \text{V}$ across them. A charge of $2.0 \times 10^{-6}\ \text{C}$ moves the full $0.040\ \text{m}$ from the negative plate to the positive plate. Calculate its change in electric potential energy. The same charge then moves $0.040\ \text{m}$ parallel to the plates, the same distance from each throughout. State its change in electric potential energy this time, and explain why.
+    grade: merit
+    from: "2023"
+    working:
+      - math: E = \dfrac{V}{d} = \dfrac{300}{0.040} = 7500\ \text{V m}^{-1}
+      - math: \Delta E_p = Eqd = 7500 \times 2.0\times10^{-6} \times 0.040 = 6.0\times10^{-4}\ \text{J}
+      - math: \textsf{Moving parallel to the plates, the distance along the field does not change}
+      - math: \Delta E_p = 0\ \text{J}
+        note: No displacement along the field means no work done, whatever distance the charge travels sideways.
+  - ask: A positive charge is pushed from the negative plate toward the positive plate, against the force on it. Explain whether its electric potential energy increases or decreases.
+    grade: merit
+    working:
+      - math: \textsf{The force on a positive charge acts along the field, from the positive plate toward the negative plate}
+      - math: \textsf{Pushing the charge toward the positive plate moves it against that force}
+      - math: \textsf{Work must be done on it from outside, so its electric potential energy increases}
+```
+
+---
+
+## Voltage as energy per charge
+
+The voltage across the plates was already used in A1 to find the field's strength, $E = \dfrac{V}{d}$, without saying what a voltage is beyond that. A voltage is a ratio: the energy transferred per unit charge, $V = \dfrac{\Delta E}{q}$. Combined with $\Delta E_p = Eqd$ and $E = \dfrac{V}{d}$, the distance and the field strength cancel out of the energy calculation entirely.
+
+```figure
+caption: Voltage as a shortcut
+steps:
+  - math: \Delta E_p = Eqd \qquad E = \dfrac{V}{d}
+    note: The field relationship from A1, alongside this lesson's work done.
+  - math: \Delta E_p = \dfrac{V}{d} \cdot qd = qV
+    note: The distance cancels — the energy transferred depends on the voltage crossed, not on how far apart the plates are.
+```
+
+A charge crossing the full voltage across the plates gains or loses that much energy, whether or not the plate separation is known. That shortcut only works because $E$, $E_p$ and $V$ stay three different quantities, each with its own unit, however close together they sit on the page.
+
+```figure
+caption: Three quantities, three symbols
+steps:
+  - math: |
+      \begin{array}{c|c|c}
+      E & E_p & V \\[4pt]
+      \textsf{field strength} & \textsf{potential energy} & \textsf{voltage} \\[2pt]
+      \text{V m}^{-1} & \text{J} & \text{V}
+      \end{array}
+    note: A substitution that reaches for the wrong one of the three is worth checking for before it is carried any further.
+```
+
+```practice
+caption: voltage as energy per charge
+questions:
+  - ask: A charge of $3.0 \times 10^{-6}\ \text{C}$ gains $2.4 \times 10^{-4}\ \text{J}$ of electric potential energy crossing a pair of plates. Calculate the voltage across them.
+    grade: achieved
+    working:
+      - math: V = \dfrac{\Delta E}{q}
+      - math: V = \dfrac{2.4\times10^{-4}}{3.0\times10^{-6}} = 80\ \text{V}
+  - ask: A charge of $2.0 \times 10^{-6}\ \text{C}$ gains $1.8 \times 10^{-4}\ \text{J}$ of electric potential energy crossing a pair of plates. Calculate the voltage across them.
+    grade: achieved
+    working:
+      - math: V = \dfrac{\Delta E}{q}
+      - math: V = \dfrac{1.8\times10^{-4}}{2.0\times10^{-6}} = 90\ \text{V}
+  - ask: Calculate the energy transferred to a charge of $4.0 \times 10^{-6}\ \text{C}$ crossing a voltage of $250\ \text{V}$.
+    grade: achieved
+    working:
+      - math: \Delta E_p = qV
+      - math: \Delta E_p = 4.0\times10^{-6} \times 250 = 1.0\times10^{-3}\ \text{J}
+  - ask: Calculate the energy transferred to a charge of $6.0 \times 10^{-6}\ \text{C}$ crossing a voltage of $150\ \text{V}$.
+    grade: achieved
+    working:
+      - math: \Delta E_p = qV
+      - math: \Delta E_p = 6.0\times10^{-6} \times 150 = 9.0\times10^{-4}\ \text{J}
+```
+
+---
+
+## The field as an accelerator
+
+A charge released from rest, free to move only under the force the field puts on it, moves in the direction of that force — there is nothing else to move it any other way. All the electric potential energy it loses becomes kinetic energy, $\Delta E_p = E_k$. Combined with $E_k = \dfrac{1}{2}mv^2$, this finds the speed the charge reaches by the time it crosses the field: an electron gun, in the standard's own shape, using the resource sheet's charge and mass of the electron. Weight acts on an electron too, but a charge this light feels an electric force many orders of magnitude larger, so the questions that set this calculation say to ignore it.
+
+```figure
+caption: The electron gun
+steps:
+  - math: \Delta E_p = qV
+    note: An electron starts at rest at the negative plate and crosses a voltage of $800\ \text{V}$ to reach the positive plate.
+  - math: \Delta E_p = 1.60\times10^{-19} \times 800 = 1.28\times10^{-16}\ \text{J}
+    note: The resource sheet's charge of the electron, substituted as a magnitude.
+  - math: E_k = \Delta E_p = 1.28\times10^{-16}\ \text{J}
+    note: Starting from rest, with nothing else acting on the electron between the plates, all of this becomes kinetic energy.
+  - math: \dfrac{1}{2}mv^2 = 1.28\times10^{-16}
+    note: The resource sheet's mass of the electron, $9.11\times10^{-31}\ \text{kg}$, substituted next.
+  - math: v^2 = \dfrac{2 \times 1.28\times10^{-16}}{9.11\times10^{-31}} = 2.81\times10^{14}
+  - math: v = 1.7\times10^{7}\ \text{m s}^{-1}
+```
+
+```practice
+caption: the electron gun
+questions:
+  - ask: An electron gun accelerates an electron from rest through a voltage of $200\ \text{V}$. Calculate its speed when it reaches the positive plate.
+    grade: achieved
+    working:
+      - math: \Delta E_p = qV = 1.60\times10^{-19} \times 200 = 3.2\times10^{-17}\ \text{J}
+      - math: E_k = \Delta E_p = 3.2\times10^{-17}\ \text{J}
+      - math: v = \sqrt{\dfrac{2\times3.2\times10^{-17}}{9.11\times10^{-31}}} = 8.4\times10^{6}\ \text{m s}^{-1}
+  - ask: An electron gun accelerates an electron from rest through a voltage of $3000\ \text{V}$. Calculate its speed when it reaches the positive plate.
+    grade: achieved
+    working:
+      - math: \Delta E_p = qV = 1.60\times10^{-19} \times 3000 = 4.8\times10^{-16}\ \text{J}
+      - math: E_k = \Delta E_p = 4.8\times10^{-16}\ \text{J}
+      - math: v = \sqrt{\dfrac{2\times4.8\times10^{-16}}{9.11\times10^{-31}}} = 3.2\times10^{7}\ \text{m s}^{-1}
+  - ask: An electron accelerated from rest reaches a speed of $1.2 \times 10^{7}\ \text{m s}^{-1}$. Calculate the voltage it crossed.
+    grade: merit
+    working:
+      - math: E_k = \dfrac{1}{2}mv^2 = \dfrac{1}{2} \times 9.11\times10^{-31} \times (1.2\times10^{7})^2 = 6.56\times10^{-17}\ \text{J}
+        note: The speed gives the kinetic energy, and starting from rest that is also the energy the electron gained.
+      - math: V = \dfrac{\Delta E_p}{q} = \dfrac{6.56\times10^{-17}}{1.60\times10^{-19}} = 410\ \text{V}
+```
+
+---
+
+## Practice
+
+```practice
+questions:
+  - ask: A charge of $2.5 \times 10^{-6}\ \text{C}$ moves $0.060\ \text{m}$ along a field of $1000\ \text{V m}^{-1}$. Calculate its change in electric potential energy.
+    grade: achieved
+    working:
+      - math: \Delta E_p = Eqd
+      - math: \Delta E_p = 1000 \times 2.5\times10^{-6} \times 0.060 = 1.5\times10^{-4}\ \text{J}
+  - ask: A charge crossing a pair of plates gains $5.0 \times 10^{-4}\ \text{J}$ of electric potential energy. If the charge is $2.0 \times 10^{-6}\ \text{C}$, calculate the voltage across the plates.
+    grade: achieved
+    working:
+      - math: V = \dfrac{\Delta E}{q}
+      - math: V = \dfrac{5.0\times10^{-4}}{2.0\times10^{-6}} = 250\ \text{V}
+  - ask: An electron is pushed from the positive plate toward the negative plate. Explain whether its electric potential energy increases or decreases as it moves.
+    grade: merit
+    working:
+      - math: \textsf{The force on a negative charge acts opposite to the field, from the negative plate toward the positive plate}
+      - math: \textsf{Pushing the electron toward the negative plate moves it against that force}
+      - math: \textsf{Work must be done on it from outside, so its electric potential energy increases}
+  - ask: An electron gun accelerates an electron from rest through a voltage of $2.4\ \text{kV}$. Calculate the electron's speed when it reaches the positive plate.
+    grade: merit
+    working:
+      - math: V = 2.4\times10^{3}\ \text{V}
+        note: Convert the prefix before substituting — kilovolts to volts.
+      - math: \Delta E_p = qV = 1.60\times10^{-19} \times 2.4\times10^{3} = 3.84\times10^{-16}\ \text{J}
+      - math: E_k = \Delta E_p = 3.84\times10^{-16}\ \text{J}
+      - math: v = \sqrt{\dfrac{2\times3.84\times10^{-16}}{9.11\times10^{-31}}} = 2.9\times10^{7}\ \text{m s}^{-1}
+  - ask: A charge of $1.0 \times 10^{-6}\ \text{C}$ gains $5.0 \times 10^{-5}\ \text{J}$ of electric potential energy crossing a field of $2000\ \text{V m}^{-1}$. Calculate the distance it moves.
+    grade: merit
+    working:
+      - math: \Delta E_p = Eqd
+      - math: 5.0\times10^{-5} = 2000 \times 1.0\times10^{-6} \times d
+        note: Substitute what is known, and solve for $d$ instead of $\Delta E_p$.
+      - math: d = \dfrac{5.0\times10^{-5}}{2.0\times10^{-3}} = 0.025\ \text{m}
+  - ask: The plates of an electron gun are $0.040\ \text{m}$ apart, with a voltage of $500\ \text{V}$ across them. An electron is released from rest at the negative plate. Calculate its speed when it reaches the positive plate.
+    grade: excellence
+    from: "2024"
+    working:
+      - math: E = \dfrac{V}{d} = \dfrac{500}{0.040} = 1.25\times10^{4}\ \text{V m}^{-1}
+        note: The voltage and the plate separation are given instead of the voltage crossed directly, so the field strength has to be found first.
+      - math: \Delta E_p = Eqd = 1.25\times10^{4} \times 1.60\times10^{-19} \times 0.040 = 8.0\times10^{-17}\ \text{J}
+      - math: E_k = \Delta E_p = 8.0\times10^{-17}\ \text{J}
+      - math: v = \sqrt{\dfrac{2\times8.0\times10^{-17}}{9.11\times10^{-31}}} = 1.3\times10^{7}\ \text{m s}^{-1}
+  - ask: A charged droplet in an inkjet printer has a mass of $2.00 \times 10^{-11}\ \text{kg}$ and carries $5.00 \times 10^{9}$ excess electrons. Released from rest at the negative plate, it crosses a voltage of $2.00 \times 10^{3}\ \text{V}$ to the positive plate. Calculate its speed as it reaches the positive plate.
+    grade: excellence
+    from: "2025"
+    working:
+      - math: q = 5.00\times10^{9} \times 1.60\times10^{-19} = 8.00\times10^{-10}\ \text{C}
+        note: The charge comes from the number of excess electrons, each carrying the resource sheet's charge.
+      - math: \Delta E_p = qV = 8.00\times10^{-10} \times 2.00\times10^{3} = 1.60\times10^{-6}\ \text{J}
+      - math: E_k = \Delta E_p = 1.60\times10^{-6}\ \text{J}
+      - math: v = \sqrt{\dfrac{2\times1.60\times10^{-6}}{2.00\times10^{-11}}} = 4.00\times10^{2}\ \text{m s}^{-1}
+```
+
+---
+
+## Summary
+
+Moving a charge through a field transfers energy, $\Delta E_p = Eqd$, and a voltage is that transfer read per unit charge, $V = \dfrac{\Delta E}{q}$ — so $\Delta E_p = qV$ whenever the voltage crossed is already known, without needing the field strength or the plate separation. Which way the energy moves depends on the charge's direction against the force on it: with the force, potential energy releases into motion; against it, work stores potential energy instead.
+
+A charge released from rest and free to move under the field's force alone converts everything it loses in potential energy into kinetic energy, $\Delta E_p = E_k$ — the electron gun, and the calculation the standard sets on it every year.
+
+Module B picks up voltage again, this time across the components of a circuit rather than across a field, and finds it obeys the same definition: energy transferred per charge, wherever the charge crosses it.

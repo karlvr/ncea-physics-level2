@@ -1,0 +1,271 @@
+# B1—Current, voltage and resistance
+
+---
+
+Module A followed one charge across a single gap between two plates: the field pushed it, and voltage measured the energy it picked up crossing that gap, $V = \dfrac{\Delta E}{q}$. A circuit closes that gap into a loop, so a charge does not cross once and stop — a source such as a cell or a battery drives it around the loop continuously, giving it energy each time it passes through, the way the field gave it energy crossing the gap.
+
+This lesson names three quantities for the loop: current, how much charge moves and how fast; voltage, extended from the field to a component; and resistance, new here, relating the two by $V = IR$.
+
+---
+
+## Current
+
+**Current** is the rate at which charge flows past a point: $I = \dfrac{q}{t}$, where $q$ is the charge in coulombs and $t$ is the time in seconds. Its unit is the ampere, $\text{A}$, and $1\ \text{A}$ is a flow of $1\ \text{C}$ each second.
+
+```figure
+caption: Charge flowing as current
+steps:
+  - math: I = \dfrac{q}{t}
+    note: Current is the charge passing a point each second, so the time has to be in seconds.
+  - math: I = \dfrac{1800\ \text{C}}{1200\ \text{s}}
+    note: A phone charger delivers this charge to a battery in twenty minutes, which is $1200\ \text{s}$.
+  - math: I = 1.5\ \text{A}
+```
+
+Current has a direction as well as a size. **Conventional current** is defined as the direction positive charge would move — out of a source's positive terminal, around the loop, and back into its negative terminal. The convention was fixed before the electron was discovered, and physics has kept it since. In a metal wire the charge that actually moves is carried by electrons, which are negative, so they travel the opposite way to conventional current: from the negative terminal to the positive one. Every diagram and every rule for current direction in this course uses the conventional direction, not the electrons' own.
+
+```practice
+caption: charge and current
+questions:
+  - ask: A kapa haka group's portable speaker draws a current of $2.5\ \text{A}$ from its battery. Calculate the charge that flows through it in $40\ \text{s}$.
+    grade: achieved
+    working:
+      - math: q = It
+      - math: q = 2.5 \times 40 = 100\ \text{C}
+  - ask: A garden irrigation pump draws a current of $3.0\ \text{A}$ from its battery. Calculate the charge that flows through it in $50\ \text{s}$.
+    grade: achieved
+    working:
+      - math: q = It
+      - math: q = 3.0 \times 50 = 150\ \text{C}
+  - ask: A ute's interior light is left on, and $90\ \text{C}$ of charge flows through it in $1.5$ minutes. Calculate the current.
+    grade: achieved
+    working:
+      - math: I = \dfrac{q}{t}
+      - math: I = \dfrac{90\ \text{C}}{90\ \text{s}}
+        note: One and a half minutes is $90\ \text{s}$.
+      - math: I = 1.0\ \text{A}
+  - ask: Conventional current in a circuit is defined as the direction positive charge would move. Explain why this is not the direction the electrons carrying the current actually move, in a metal wire.
+    grade: merit
+    working:
+      - math: '\textsf{Conventional current is a convention fixed before the electron was discovered — positive charge flowing from the positive terminal, around the loop, to the negative terminal.}'
+      - math: '\textsf{The charge that actually moves in a metal wire is carried by electrons, and an electron is negative.}'
+      - math: '\textsf{A negative charge moves the opposite way to that convention, so electrons travel from the negative terminal to the positive terminal.}'
+```
+
+Current settles two facts about a circuit: how much charge passes a point each second, and which way it is agreed to be moving.
+
+---
+
+## Voltage across a component
+
+Module A defined voltage as energy per charge, $V = \dfrac{\Delta E}{q}$, for a charge crossing the field between two plates. The same relationship reads the same way across a component in a circuit: the voltage across a component is the energy each coulomb of charge gains or loses crossing it. A source such as a cell gives energy to the charge passing through it, converting some other form of energy — chemical, in a cell — into electrical energy. A component such as a lamp or a resistor takes that energy back, converting it into heat and light.
+
+```figure
+caption: Energy transferred across a component
+steps:
+  - math: V = \dfrac{\Delta E}{q}
+    note: The same relationship module A used across the field, now read across a component.
+  - math: V = \dfrac{480\ \text{J}}{40\ \text{C}}
+    note: A ute's headlight bulb transfers this much energy to light and heat as this much charge flows through it.
+  - math: V = 12\ \text{V}
+```
+
+The unit of voltage is the volt, $\text{V}$, and $1\ \text{V}$ is $1\ \text{J}$ per coulomb.
+
+```practice
+caption: voltage and energy
+questions:
+  - ask: A phone battery gains $7200\ \text{J}$ of energy while $1440\ \text{C}$ of charge flows into it during charging. Calculate the voltage across the battery.
+    grade: achieved
+    working:
+      - math: V = \dfrac{\Delta E}{q}
+      - math: V = \dfrac{7200\ \text{J}}{1440\ \text{C}} = 5.0\ \text{V}
+  - ask: A torch is powered by three $1.5\ \text{V}$ cells connected together. They transfer $27\ \text{J}$ of energy to $6.0\ \text{C}$ of charge passing through them. Calculate the voltage across the three cells.
+    grade: achieved
+    working:
+      - math: V = \dfrac{\Delta E}{q}
+      - math: V = \dfrac{27\ \text{J}}{6.0\ \text{C}} = 4.5\ \text{V}
+  - ask: A ute's $12\ \text{V}$ battery transfers $180\ \text{J}$ of energy to its starter motor. Calculate the charge that flows through the motor.
+    grade: achieved
+    working:
+      - math: q = \dfrac{\Delta E}{V}
+      - math: q = \dfrac{180\ \text{J}}{12\ \text{V}} = 15\ \text{C}
+  - ask: A marae kitchen's urn is connected to the $230\ \text{V}$ mains, and $10\ \text{C}$ of charge flows through its heating element. Calculate the energy transferred to the element.
+    grade: achieved
+    working:
+      - math: \Delta E = Vq
+      - math: \Delta E = 230 \times 10 = 2300\ \text{J}
+```
+
+A source's voltage says how much energy each coulomb gains there; a component's voltage says how much energy each coulomb gives up crossing it.
+
+---
+
+## Resistance
+
+**Resistance** is a component's opposition to current: for a fixed voltage across it, a component with more resistance carries less current. Its unit is the ohm, $\text{Ω}$, and the relationship connecting all three quantities is $V = IR$ — the voltage across a component equals the current through it multiplied by its resistance.
+
+```figure
+caption: Voltage, current and resistance
+steps:
+  - math: V = IR
+    note: A ute's rear-window demister element has a resistance of $20\ \text{Ω}$, connected to the $12\ \text{V}$ battery.
+  - math: 12\ \text{V} = I \times 20\ \text{Ω}
+  - math: I = 0.6\ \text{A}
+```
+
+$V = IR$ holds for one component at a time. Given any two of voltage, current and resistance, the third follows directly.
+
+```practice
+caption: voltage, current and resistance
+questions:
+  - ask: A garage door opener's motor has a resistance of $8.0\ \text{Ω}$, connected to a $24\ \text{V}$ supply. Calculate the current in the motor.
+    grade: achieved
+    working:
+      - math: I = \dfrac{V}{R}
+      - math: I = \dfrac{24\ \text{V}}{8.0\ \text{Ω}} = 3.0\ \text{A}
+  - ask: A cordless drill's motor has a resistance of $9.0\ \text{Ω}$, connected to an $18\ \text{V}$ battery pack. Calculate the current in the motor.
+    grade: achieved
+    working:
+      - math: I = \dfrac{V}{R}
+      - math: I = \dfrac{18\ \text{V}}{9.0\ \text{Ω}} = 2.0\ \text{A}
+  - ask: A security floodlight draws a current of $0.50\ \text{A}$ from a $12\ \text{V}$ supply. Calculate its resistance.
+    grade: achieved
+    working:
+      - math: R = \dfrac{V}{I}
+      - math: R = \dfrac{12\ \text{V}}{0.50\ \text{A}} = 24\ \text{Ω}
+  - ask: An electric kettle draws a current of $8.0\ \text{A}$ from the $240\ \text{V}$ mains. Calculate its resistance.
+    grade: achieved
+    working:
+      - math: R = \dfrac{V}{I}
+      - math: R = \dfrac{240\ \text{V}}{8.0\ \text{A}} = 30\ \text{Ω}
+  - ask: A marae kitchen's hot water urn has a heating element of resistance $20\ \text{Ω}$, connected to the $240\ \text{V}$ mains supply. Calculate the charge that flows through the element in $2.5$ minutes.
+    grade: merit
+    from: "2025"
+    working:
+      - math: I = \dfrac{V}{R}
+      - math: I = \dfrac{240\ \text{V}}{20\ \text{Ω}} = 12\ \text{A}
+      - math: q = It
+      - math: q = 12 \times 150 = 1800\ \text{C}
+        note: Two and a half minutes is $150\ \text{s}$.
+```
+
+$V = IR$ settles any one of the three quantities once the other two are known for a single component.
+
+---
+
+## Circuit diagrams
+
+A circuit diagram draws each component as a symbol, joined by straight lines for wires, with no gaps for charge to cross except at an open switch. A cell is a long line and a short line side by side, the long line the positive terminal; a battery is two or more cells drawn in a row. A resistor is a small rectangle — a zigzag line means the same component in older diagrams. A lamp is a circle with a cross through it. A switch is a break in the wire, closed by a lever that touches both sides. An ammeter is a circle marked $\text{A}$; a voltmeter is a circle marked $\text{V}$.
+
+The simplest circuit worth drawing is a battery, a resistor and a lamp in one loop: a single closed path with no branches, so whatever current leaves the battery is the same current that reaches the resistor, the same current that reaches the lamp, and the same current that returns to the battery. None of it is used up along the way — a resistor and a lamp change the energy the charge carries, not the amount of charge itself.
+
+An ammeter reads the current passing through it, so it has to carry the same current as the component it is measuring: it is wired into the loop itself, in series with that component, so all of the charge passes through the meter too. A voltmeter reads the difference in energy per charge between two points, so it connects across a component — one lead at each end — without becoming part of the loop's own path; the loop stays complete with or without it. An ideal ammeter has no resistance of its own, so inserting it does not change the current it is measuring; an ideal voltmeter has such a large resistance that almost none of the current takes the shortcut through it.
+
+```practice
+caption: reading a circuit
+questions:
+  - ask: A single loop contains a battery, a switch and a lamp, connected one after another with no branches. State what happens to the current everywhere in the loop when the switch is opened, and why.
+    grade: achieved
+    working:
+      - math: '\textsf{Opening the switch breaks the loop, so there is no longer a complete path for charge to follow.}'
+      - math: '\textsf{The current becomes zero everywhere in the loop, not only at the switch.}'
+  - ask: A circuit has a battery, a resistor and a lamp connected in one loop. Explain why an ammeter measuring the current in the lamp must be connected in series with it, while a voltmeter measuring the voltage across the lamp must be connected in parallel with it.
+    grade: merit
+    working:
+      - math: '\textsf{An ammeter reads the current passing through it, so it must carry the same current as the lamp.}'
+      - math: '\textsf{Wiring it in series makes it part of the loop, so all of the current through the lamp also passes through the meter.}'
+      - math: '\textsf{A voltmeter reads the difference in energy per charge between two points, so it only needs to touch the two ends of the lamp.}'
+      - math: '\textsf{Wiring it in parallel does this without becoming part of the loop, so the loop stays complete with or without the meter.}'
+```
+
+A circuit diagram fixes what a current or a voltage measurement means: current is read from a meter built into the path, voltage from a meter bridging two points on it.
+
+---
+
+## Practice
+
+```practice
+questions:
+  - ask: An electric fence energiser delivers a charge of $0.018\ \text{C}$ in a pulse lasting $3.0\ \text{ms}$. Calculate the current during the pulse.
+    grade: achieved
+    working:
+      - math: I = \dfrac{q}{t}
+      - math: I = \dfrac{0.018\ \text{C}}{0.0030\ \text{s}} = 6.0\ \text{A}
+  - ask: A model railway controller delivers a charge of $0.045\ \text{C}$ in a pulse lasting $9.0\ \text{ms}$. Calculate the current during the pulse.
+    grade: achieved
+    working:
+      - math: I = \dfrac{q}{t}
+      - math: I = \dfrac{0.045\ \text{C}}{0.0090\ \text{s}} = 5.0\ \text{A}
+  - ask: A caravan's water pump has a resistance of $8.0\ \text{Ω}$, connected to the $12\ \text{V}$ battery. Calculate the current in the pump.
+    grade: achieved
+    working:
+      - math: I = \dfrac{V}{R}
+      - math: I = \dfrac{12\ \text{V}}{8.0\ \text{Ω}} = 1.5\ \text{A}
+  - ask: A boat's navigation light has a resistance of $20\ \text{Ω}$, connected to a $24\ \text{V}$ battery. Calculate the current in the light.
+    grade: achieved
+    working:
+      - math: I = \dfrac{V}{R}
+      - math: I = \dfrac{24\ \text{V}}{20\ \text{Ω}} = 1.2\ \text{A}
+  - ask: A security floodlight has a resistance of $23\ \text{Ω}$, connected to the $230\ \text{V}$ mains. Calculate the charge that flows through it in $4.0$ minutes.
+    grade: merit
+    working:
+      - math: I = \dfrac{V}{R}
+      - math: I = \dfrac{230\ \text{V}}{23\ \text{Ω}} = 10\ \text{A}
+      - math: q = It
+      - math: q = 10 \times 240 = 2400\ \text{C}
+        note: Four minutes is $240\ \text{s}$.
+  - ask: A marae hall's heat pump element has a resistance of $46\ \text{Ω}$, connected to the $230\ \text{V}$ mains. Calculate the charge that flows through it in $5.0$ minutes.
+    grade: merit
+    working:
+      - math: I = \dfrac{V}{R}
+      - math: I = \dfrac{230\ \text{V}}{46\ \text{Ω}} = 5.0\ \text{A}
+      - math: q = It
+      - math: q = 5.0 \times 300 = 1500\ \text{C}
+        note: Five minutes is $300\ \text{s}$.
+  - ask: A single resistor is connected to a battery of fixed voltage. Explain what happens to the current in the circuit if the resistor is replaced with one of greater resistance.
+    grade: merit
+    working:
+      - math: V = IR
+        note: The battery's voltage stays fixed, so current and resistance move in opposite directions.
+      - math: '\textsf{The new resistor has a greater resistance than the old one, and the voltage across it is still set by the battery.}'
+      - math: '\textsf{The current in the circuit decreases.}'
+  - ask: A single lamp is connected to a battery of fixed voltage. Explain what happens to the current in the circuit if the lamp is replaced with one of lower resistance.
+    grade: merit
+    working:
+      - math: V = IR
+        note: The battery's voltage stays fixed, so current and resistance move in opposite directions.
+      - math: '\textsf{The new lamp has a lower resistance than the old one, and the voltage across it is still set by the battery.}'
+      - math: '\textsf{The current in the circuit increases.}'
+  - ask: A camper van's water pump motor has a resistance of $6.0\ \text{Ω}$, connected to the $12\ \text{V}$ battery, and runs for $5.0$ minutes. Calculate the energy transferred to the pump.
+    grade: excellence
+    working:
+      - math: I = \dfrac{V}{R}
+      - math: I = \dfrac{12\ \text{V}}{6.0\ \text{Ω}} = 2.0\ \text{A}
+      - math: q = It
+      - math: q = 2.0 \times 300 = 600\ \text{C}
+        note: Five minutes is $300\ \text{s}$.
+      - math: \Delta E = Vq
+        note: The energy comes from the definition of voltage, not from a power relationship — the charge found along the way is what connects the two.
+      - math: \Delta E = 12 \times 600 = 7200\ \text{J} = 7.2\ \text{kJ}
+  - ask: A dinghy's bilge pump motor has a resistance of $4.0\ \text{Ω}$, connected to a $12\ \text{V}$ battery, and runs for $2.5$ minutes. Calculate the energy transferred to the pump.
+    grade: excellence
+    working:
+      - math: I = \dfrac{V}{R}
+      - math: I = \dfrac{12\ \text{V}}{4.0\ \text{Ω}} = 3.0\ \text{A}
+      - math: q = It
+      - math: q = 3.0 \times 150 = 450\ \text{C}
+        note: Two and a half minutes is $150\ \text{s}$.
+      - math: \Delta E = Vq
+      - math: \Delta E = 12 \times 450 = 5400\ \text{J} = 5.4\ \text{kJ}
+```
+
+---
+
+## Summary
+
+Current is the rate charge flows, $I = \dfrac{q}{t}$, moving in the conventional direction from a source's positive terminal, around the loop, to its negative terminal. Voltage is energy per charge, $V = \dfrac{\Delta E}{q}$, read the same way across a component as it was read across the field: a source gives energy to the charge passing through it, a component takes energy away. Resistance ties the two together, $V = IR$, for one component at a time.
+
+A circuit diagram places a source and components in a closed loop, with an ammeter wired into the loop to share the current it measures, and a voltmeter wired across a component to compare the two points it measures without joining the loop itself.
+
+Every circuit in this lesson has had one battery and one component in a single loop. The circuits ahead put more than one component in the same loop, and how the current and the voltage divide between them depends on whether the components share the same current or the same voltage.
