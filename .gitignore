@@ -1,0 +1,7 @@
+# Node dependencies and build output are ignored by app/.gitignore.
+
+# macOS
+.DS_Store
+
+# Derived text extractions of the PDFs
+docs/text/

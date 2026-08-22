@@ -1,0 +1,1050 @@
+/*
+ * Two typefaces, doing two jobs: a serif for the lesson itself, which pairs
+ * with KaTeX's own serif mathematics, and a sans for navigation and controls so
+ * the chrome stays visibly separate from the content.
+ */
+
+:root {
+  /* Both schemes are declared together, one colour at a time: `light-dark()`
+     picks between the pair according to `color-scheme`, which follows the
+     device until the reader chooses otherwise. */
+  color-scheme: light dark;
+
+  --page: light-dark(#fdfcfa, #17161a);
+  --raised: light-dark(#f5f2ec, #201e24);
+  --ink: light-dark(#1e1c1a, #e7e4df);
+  --muted: light-dark(#6b6660, #9b958c);
+  --rule: light-dark(#e2ddd4, #322f37);
+  --link: light-dark(#1a5fb4, #7fb3f5);
+  --focus: light-dark(#1a5fb4, #7fb3f5);
+
+  /* Four hues that stay distinguishable from each other at the size
+     mathematics is set, which rules out anything close to the blue. */
+  --c-a: light-dark(#0b62c4, #6fb3ff);
+  --c-b: light-dark(#b34a12, #ffab6b);
+  --c-c: light-dark(#2f7d1f, #86e070);
+  --c-d: light-dark(#8b2fa8, #dfa0f2);
+
+  /* One hue per grade band, climbing in temperature with the demand. */
+  --achieved: light-dark(#2f7d1f, #7fc96c);
+  --merit: light-dark(#b06a00, #eaa54a);
+  --excellence: light-dark(#a3306f, #e78bbd);
+
+  --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --measure: 34rem;
+  --sidebar: 17rem;
+  /* The space held clear either side of the text column, stated here because the
+     bleed below is measured against it. */
+  --gutter: 2.5rem;
+
+  /* How far a section rule reaches past the text column: as far as the space
+     left over at this window width allows, and no further than the gutter, so
+     the rule can never push the page wider than the window. Narrow screens have
+     nothing left over, and the subtraction falls to zero on its own. */
+  --bleed: clamp(
+    0rem,
+    (100vw - var(--sidebar) - 2 * var(--gutter) - var(--measure)) / 2,
+    2.5rem
+  );
+  /* How far the strip naming the section reaches past the text column: far
+     enough to cover anything that passes beneath it, which includes the section
+     rules and their bleed. */
+  --trail-overhang: max(1rem, var(--bleed));
+
+  /* What already occupies the top of the viewport, and so how far down anything
+     held there has to sit. Nothing does on a wide screen. */
+  --toolbar: 0rem;
+  /* The height of the strip naming the section being read. */
+  --trail: 2.4rem;
+}
+
+/* A scheme held against the device's own setting. Every colour above is stated
+   as a pair, so naming which half of the pair applies is the whole override. */
+:root[data-scheme='light'] {
+  color-scheme: light;
+}
+
+:root[data-scheme='dark'] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--sans);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--link);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ---------------------------------------------------------------- shell -- */
+
+.shell {
+  display: grid;
+  grid-template-columns: var(--sidebar) minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.sidebar {
+  border-right: 1px solid var(--rule);
+  padding: 2rem 1.25rem;
+  position: sticky;
+  top: 0;
+  align-self: start;
+  max-height: 100vh;
+  overflow-y: auto;
+}
+
+main {
+  padding: 3rem var(--gutter) 6rem;
+  display: flex;
+  justify-content: center;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* ------------------------------------------------------------- contents -- */
+
+.masthead {
+  display: block;
+  font-weight: 600;
+  font-size: 1.2rem;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-decoration: none;
+  margin-bottom: 2rem;
+}
+
+/* Four levels sit in this list — subject, module, topic, section — and each has
+   to be told apart from the one above it at a glance. A subject is a break in
+   the document and is set as one: full ink, ruled off, with air around it. A
+   module is only a label over the topics beneath it, so it is set small and
+   quiet, below its own topics in weight. */
+.contents h2 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+}
+
+.contents section + section {
+  margin-top: 2.25rem;
+  border-top: 1px solid var(--rule);
+  padding-top: 1.5rem;
+}
+
+/* The standard's number belongs to the subject above it, so it is set as that
+   heading's second line and not as a label of its own — small caps here would
+   read as another module. */
+.contents .standard {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.contents h3 {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin: 1.5rem 0 0.4rem;
+}
+
+.contents .contents-module:first-of-type h3 {
+  margin-top: 1rem;
+}
+
+.contents ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.contents li {
+  margin: 0.1rem 0;
+}
+
+.contents a:not(.masthead) {
+  display: block;
+  padding: 0.3rem 0.5rem;
+  margin-left: -0.5rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.contents a:not(.masthead):hover {
+  background: var(--raised);
+}
+
+.contents a.active {
+  background: var(--raised);
+  color: var(--link);
+  font-weight: 600;
+}
+
+/* The open topic's own headings, indented under it and ruled so that the
+   sidebar still reads as a list of topics first. These rules must stay below
+   the general `.contents a` rules, which they match in specificity. */
+.contents ul.contents-sections {
+  margin: 0.15rem 0 0.5rem 0.5rem;
+  border-left: 1px solid var(--rule);
+}
+
+.contents a.section-link {
+  font-size: 0.85rem;
+  line-height: 1.35;
+  padding: 0.14rem 0.5rem;
+  margin-left: 0;
+  color: var(--muted);
+}
+
+.contents a.section-link:hover {
+  color: var(--ink);
+}
+
+/* The section in view is marked by weight of colour and a rule, not by bold —
+   there are enough of these that emphasis has to stay quiet. */
+.contents a.section-link.is-in-view {
+  color: var(--ink);
+  box-shadow: inset 2px 0 0 var(--link);
+}
+
+.topic-count {
+  margin-top: 2rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+/* Three joined buttons rather than a switch, because following the device is a
+   setting of its own and not the absence of the other two. */
+.scheme-choice {
+  display: flex;
+  width: fit-content;
+  margin-top: 0.6rem;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+}
+
+.scheme-choice button {
+  font: inherit;
+  font-size: 0.72rem;
+  padding: 0.2rem 0.6rem;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.scheme-choice button + button {
+  border-left: 1px solid var(--rule);
+}
+
+.scheme-choice button:first-child {
+  border-radius: 4px 0 0 4px;
+}
+
+.scheme-choice button:last-child {
+  border-radius: 0 4px 4px 0;
+}
+
+.scheme-choice button:hover {
+  color: var(--ink);
+}
+
+/* The setting in force is filled as well as inked, so that which of the three
+   is chosen can be read without comparing it against the other two. */
+.scheme-choice button[aria-pressed='true'] {
+  background: var(--raised);
+  color: var(--ink);
+}
+
+/* --------------------------------------------------------------- lesson -- */
+
+.lesson {
+  width: 100%;
+  max-width: var(--measure);
+}
+
+.lesson-header {
+  margin-bottom: 2.5rem;
+}
+
+.lesson-breadcrumb {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin: 0 0 0.75rem;
+}
+
+.lesson h1 {
+  font-family: var(--serif);
+  font-size: 1.9rem;
+  line-height: 1.2;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.lesson-subtitle {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0.6rem 0 0;
+}
+
+/* ---------------------------------------------------------------- trail -- */
+
+/* The strip takes no height of its own, so a lesson is laid out as though it
+   were not there and nothing shifts when it begins naming a section. It paints
+   over the lesson instead, which is why it carries the page background. */
+.section-trail {
+  position: sticky;
+  top: var(--toolbar);
+  z-index: 1;
+  height: 0;
+  overflow: visible;
+}
+
+.section-trail p {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: var(--trail);
+  /* Wider than the measure, so nothing shows past the ends of the strip. The
+     margin and padding cancel, so the naming itself still aligns with the
+     lesson text however far the strip reaches. */
+  margin: 0 calc(-1 * var(--trail-overhang));
+  padding: 0 var(--trail-overhang);
+  background: var(--page);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* The last name in the trail is where the reader is now; anything before it is
+   the section that contains it. */
+.section-trail p > span:last-child {
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.section-trail-mark {
+  color: var(--rule);
+}
+
+.prose {
+  font-family: var(--serif);
+  font-size: 1.06rem;
+  line-height: 1.72;
+}
+
+/* Section breaks come from the `---` rules in the script, so headings do not
+   draw one of their own — two lines would otherwise stack up. The rule owns the
+   space on both sides of the break; a heading's own top margin is collapsed away
+   by it. */
+.prose h2 {
+  font-size: 1.3rem;
+  margin: 2rem 0 0.75rem;
+  line-height: 1.3;
+}
+
+.prose h3 {
+  font-size: 1.08rem;
+  margin: 2rem 0 0.5rem;
+}
+
+/* A heading arrived at by anchor clears whatever is held at the top of the
+   viewport, and is not left flush against it. */
+.prose h2,
+.prose h3 {
+  scroll-margin-top: calc(var(--toolbar) + var(--trail) + 1.5rem);
+}
+
+.prose p {
+  margin: 0 0 1.1rem;
+}
+
+.prose strong {
+  font-weight: 600;
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 1.3rem;
+}
+
+.prose li {
+  margin: 0.3rem 0;
+}
+
+/* Instructions for sitting the exam, rather than teaching about the
+   mathematics: what the specification requires and what the examiner's reports
+   say candidates lose marks for. A left rule and a tint set the passage apart
+   without the border and corner radius that would make it read as a figure. */
+.prose blockquote {
+  margin: 1.75rem 0;
+  padding: 0.9rem 1.25rem;
+  background: var(--raised);
+  border-left: 3px solid var(--muted);
+  border-radius: 0 6px 6px 0;
+}
+
+.prose blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+/* A section break is the largest pause on the page, and the one thing that
+   reaches out of the text column. The space above it is greater than the space
+   below so that the rule arrives with the heading it introduces rather than
+   floating between two sections. */
+.prose hr {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 4.5rem calc(-1 * var(--bleed)) 2rem;
+}
+
+.prose table {
+  border-collapse: collapse;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  width: 100%;
+}
+
+.prose th,
+.prose td {
+  border-bottom: 1px solid var(--rule);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+/* --------------------------------------------------------------- figure -- */
+
+.worked {
+  margin: 1.75rem 0;
+  padding: 1.1rem 1.25rem 0.9rem;
+  background: var(--raised);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+}
+
+.worked figcaption {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+
+.worked-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: step;
+}
+
+.worked-steps > li {
+  counter-increment: step;
+  padding: 0.5rem 0;
+  border-top: 1px solid transparent;
+}
+
+.worked-steps > li + li {
+  border-top-color: var(--rule);
+}
+
+.worked-steps > li.is-hidden {
+  display: none;
+}
+
+/* KaTeX lays a formula out as several inline blocks, split at the operators, so
+   that a formula too wide for its column can wrap at one of them. A fragment in
+   a sentence is short enough to never need that, and wrapping it reads as a
+   broken expression — so a fragment stays on one line and moves to the next
+   whole. */
+.katex {
+  white-space: nowrap;
+}
+
+/* Maths set on its own line keeps the wrapping, because there a formula can
+   genuinely be wider than the column it sits in. */
+.katex-display .katex {
+  white-space: normal;
+}
+
+.maths-block {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.15rem 0;
+}
+
+.maths-block .katex-display {
+  margin: 0.35rem 0;
+}
+
+.worked-note {
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 0.35rem 0 0;
+}
+
+.worked-steps > li.is-current .worked-note {
+  color: var(--ink);
+}
+
+.c-a { color: var(--c-a); }
+.c-b { color: var(--c-b); }
+.c-c { color: var(--c-c); }
+.c-d { color: var(--c-d); }
+
+/* --------------------------------------------------------------- sketch -- */
+
+.sketch {
+  display: block;
+  margin: 0.35rem auto;
+  width: min(23rem, 100%);
+  height: auto;
+}
+
+.sketch-axis {
+  stroke: var(--muted);
+  stroke-width: 1.25;
+  fill: none;
+}
+
+.sketch-arrow {
+  fill: var(--muted);
+}
+
+.sketch-tick {
+  stroke: var(--muted);
+  stroke-width: 1.25;
+}
+
+.sketch text {
+  font-family: var(--serif);
+  font-size: 15px;
+  fill: var(--ink);
+}
+
+.sketch .sketch-axis-label {
+  font-style: italic;
+  fill: var(--muted);
+}
+
+.sketch .sketch-numeral {
+  font-size: 13px;
+  fill: var(--muted);
+}
+
+.sketch-curve {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.sketch-curve.is-dashed {
+  stroke-dasharray: 6 5;
+}
+
+.sketch-curve.c-a { stroke: var(--c-a); }
+.sketch-curve.c-b { stroke: var(--c-b); }
+.sketch-curve.c-c { stroke: var(--c-c); }
+.sketch-curve.c-d { stroke: var(--c-d); }
+
+.sketch-point {
+  fill: var(--ink);
+}
+
+.sketch-point.c-a { fill: var(--c-a); }
+.sketch-point.c-b { fill: var(--c-b); }
+.sketch-point.c-c { fill: var(--c-c); }
+.sketch-point.c-d { fill: var(--c-d); }
+
+.sketch-guide {
+  stroke: var(--muted);
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+}
+
+.sketch .sketch-label {
+  font-style: italic;
+}
+
+.sketch .sketch-label.c-a { fill: var(--c-a); }
+.sketch .sketch-label.c-b { fill: var(--c-b); }
+.sketch .sketch-label.c-c { fill: var(--c-c); }
+.sketch .sketch-label.c-d { fill: var(--c-d); }
+
+.worked-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--rule);
+}
+
+.worked-controls button {
+  font: inherit;
+  font-size: 0.82rem;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  background: var(--page);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.worked-controls button:hover:not(:disabled) {
+  border-color: var(--muted);
+}
+
+.worked-controls button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.worked-count {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.worked-jump {
+  margin-left: auto;
+}
+
+.figure-error {
+  border-left: 3px solid #c4462a;
+  padding-left: 0.75rem;
+  font-size: 0.9rem;
+  color: #c4462a;
+}
+
+/* ------------------------------------------------------------- practice -- */
+
+/* Questions are set flush against the page rather than in a panel, so a
+   practice set reads as work to be done and not as another figure to skim. */
+.practice {
+  margin: 2rem 0;
+  padding-top: 1rem;
+  border-top: 2px solid var(--rule);
+}
+
+/* The label carries a mark so that a practice set is recognisable at scroll
+   speed, where otherwise it reads as another captioned block. The mark is
+   drawn rather than set in a font, so it takes the text colour and follows the
+   page into dark mode and onto paper. */
+.practice-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--ink);
+  margin: 0 0 0.75rem;
+}
+
+.practice-label::before {
+  content: '';
+  flex: none;
+  width: 0.62rem;
+  height: 0.62rem;
+  background: currentColor;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+.practice-questions {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: question;
+}
+
+.practice-question {
+  counter-increment: question;
+  padding: 0.9rem 0;
+}
+
+.practice-question + .practice-question {
+  border-top: 1px solid var(--rule);
+}
+
+.practice-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin: 0 0 0.3rem;
+}
+
+.grade {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.grade-achieved { color: var(--achieved); }
+.grade-merit { color: var(--merit); }
+.grade-excellence { color: var(--excellence); }
+
+.practice-source {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+/* The number sits in the margin so the question itself starts at the measure. */
+.practice-ask {
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.practice-ask::before {
+  content: counter(question) '.';
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  margin-right: 0.5rem;
+}
+
+.practice-reveal {
+  font: inherit;
+  font-size: 0.8rem;
+  margin-top: 0.6rem;
+  padding: 0.28rem 0.7rem;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  background: var(--page);
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.practice-reveal:hover {
+  border-color: var(--muted);
+  color: var(--ink);
+}
+
+.practice-working {
+  margin-top: 0.6rem;
+  padding: 0.2rem 1rem 0.6rem;
+  background: var(--raised);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+}
+
+.practice-working.is-hidden {
+  display: none;
+}
+
+/* -------------------------------------------------------------- onward -- */
+
+.lesson-onward {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 4rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.onward {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  font-size: 0.92rem;
+  text-decoration: none;
+  color: var(--ink);
+  max-width: 45%;
+}
+
+.onward span {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.onward:hover {
+  color: var(--link);
+}
+
+.onward-next {
+  text-align: right;
+  margin-left: auto;
+}
+
+/* -------------------------------------------------------------- narrow -- */
+
+@media (max-width: 52rem) {
+  :root {
+    --toolbar: 2.5rem;
+    --gutter: 1.25rem;
+  }
+
+  .shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Held at the very top, with the trail beneath rather than under it. */
+  .menu-toggle {
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    width: 100%;
+    height: var(--toolbar);
+    font: inherit;
+    font-size: 0.85rem;
+    text-align: left;
+    padding: 0 var(--gutter);
+    border: 0;
+    border-bottom: 1px solid var(--rule);
+    background: var(--page);
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .sidebar {
+    display: none;
+    border-right: 0;
+    border-bottom: 1px solid var(--rule);
+    position: static;
+    max-height: none;
+  }
+
+  .is-menu-open .sidebar {
+    display: block;
+  }
+
+  main {
+    padding: 2rem var(--gutter) 4rem;
+  }
+
+  .lesson h1 {
+    font-size: 1.6rem;
+  }
+}
+
+/* ----------------------------------------------------------- worksheet -- */
+
+/* A worksheet is the questions of a lesson or a module with the reading taken
+   away, to be printed and worked on paper. It reuses the question styling of a
+   practice set, so a question looks the same wherever it is met, and adds the
+   one thing paper needs: room to write. */
+.lesson-tools,
+.sheet-tools {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  margin: 0.9rem 0 0;
+}
+
+.sheet-print {
+  font: inherit;
+  padding: 0.28rem 0.7rem;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  background: var(--page);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.sheet-print:hover {
+  border-color: var(--muted);
+}
+
+/* Numbering runs through the whole sheet rather than restarting at each set, so
+   that a question can be named by its number alone. */
+.worksheet {
+  counter-reset: question;
+}
+
+.sheet-lesson + .sheet-lesson {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--rule);
+  /* Each lesson of a module sheet starts its own page. */
+  break-before: page;
+}
+
+.sheet-lesson-title,
+.sheet-heading {
+  font-family: var(--serif);
+  line-height: 1.3;
+  margin: 2rem 0 0.5rem;
+}
+
+.sheet-lesson-title {
+  font-size: 1.45rem;
+  margin-top: 0;
+}
+
+h2.sheet-heading {
+  font-size: 1.25rem;
+}
+
+h3.sheet-heading {
+  font-size: 1.05rem;
+}
+
+h4.sheet-heading {
+  font-size: 0.98rem;
+}
+
+.sheet-caption {
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--muted);
+  margin: 0.9rem 0 0;
+}
+
+/* Set to the left, under the question it belongs to, rather than centred as it
+   is in a lesson: on a sheet the expression is part of the question and not a
+   display of its own. */
+.worksheet .maths-block .katex-display > .katex {
+  text-align: left;
+}
+
+.sheet-questions {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sheet-question {
+  counter-increment: question;
+  padding: 0.9rem 0;
+  break-inside: avoid;
+}
+
+/* The space is empty paper rather than a ruled box: it belongs to the question
+   above it, and a border around it would only say so twice. It is held open
+   here so that a question with no room left beneath it moves whole to the next
+   page. Achieved questions are answered in a line or two; an Excellence
+   question needs the depth to work down. */
+.sheet-space {
+  min-height: 22mm;
+  margin-top: 0.7rem;
+}
+
+.sheet-question[data-grade='merit'] .sheet-space {
+  min-height: 32mm;
+}
+
+.sheet-question[data-grade='excellence'] .sheet-space {
+  min-height: 45mm;
+}
+
+.sheet-empty {
+  color: var(--muted);
+}
+
+.module-sheet {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+}
+
+/* --------------------------------------------------------------- print -- */
+
+@media print {
+  /* Paper is white whatever the screen was set to, so the dark half of every
+     pair would print as pale ink on it. */
+  :root,
+  :root[data-scheme] {
+    color-scheme: light;
+  }
+
+  .sidebar,
+  .menu-toggle,
+  .section-trail,
+  .worked-controls,
+  .practice-reveal,
+  .lesson-tools,
+  .sheet-tools,
+  .lesson-onward {
+    display: none;
+  }
+
+  /* Printed working is complete working — nothing stays withheld on paper. */
+  .worked-steps > li.is-hidden {
+    display: list-item;
+  }
+
+  .practice-working.is-hidden {
+    display: block;
+  }
+
+  .shell {
+    display: block;
+  }
+
+  main {
+    padding: 0;
+  }
+
+  .worked {
+    break-inside: avoid;
+    background: none;
+  }
+
+  .practice-question {
+    break-inside: avoid;
+  }
+
+  .practice-working {
+    background: none;
+  }
+
+  /* A sheet takes the width of the paper. Nothing on it is running prose to be
+     held to a measure, and the space to write in is worth every millimetre. */
+  .worksheet {
+    max-width: none;
+  }
+
+  .worksheet .sheet-question {
+    padding: 0.5rem 0;
+  }
+}

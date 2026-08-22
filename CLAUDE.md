@@ -1,0 +1,326 @@
+# Working on this repository
+
+Study material for one Year 12 (NCEA Level 2) student in New Zealand, covering
+the three externally examined physics standards: Mechanics (AS91171), Waves
+(AS91170) and Electricity and Electromagnetism (AS91173). The output is a
+static site of lesson pages: written explanation with worked figures alongside.
+
+```
+content/          the lessons — Markdown, the source of truth
+docs/             NZQA PDFs: standards, past papers, marking schedules
+app/              the site that renders content/ — React, TypeScript, Vite
+BRIEF.md          the subject-matter brief and syllabus plan
+```
+
+**Node comes from mise.** Prefix commands: `mise exec -- pnpm dev`. There is
+no other Node on the machine.
+
+This repository follows the approach of its sibling,
+`../ncea-maths-level2`, and the two should feel like one product. A rule
+learned in one belongs in both.
+
+---
+
+## Editing the content
+
+Lessons are Markdown in `content/<subject>/`. One file is one topic, which is
+one page.
+
+**To add a lesson:** write the file, then add its path to the right module in
+[`app/src/syllabus.ts`](app/src/syllabus.ts). Nothing else. Titles come from the
+Markdown `#` heading, so never restate a title in the syllabus.
+
+A lesson file is prose with fenced ` ```figure ` and ` ```practice ` blocks
+interleaved. Remove every block and the prose must still read as continuous
+writing — the formats are deliberately separable.
+
+Lessons are long, and stay on one page. The sidebar lists the open lesson's
+`##` headings and marks the one in view, and a strip at the top of the page
+names the section and subsection being read once their headings have scrolled
+away — so length is a navigation problem rather than a reason to split a topic
+across pages.
+
+### How the prose is written
+
+The register is **direct instruction**, not conversation. These rules come from
+Karl's own edits, and he gives feedback by editing rather than describing — so
+when a script comes back changed, read the changes as rules and apply them
+everywhere, not just where he touched.
+
+1. **Name the noun; do not point at it.** "the original expression", not "the
+   original". "If the answers differ", not "if they differ".
+2. **Spell out the action.** "then calculate and compare", not "and compare".
+3. **Plain word over technical word** where the technical word earns nothing.
+   Where the technical word is the one the examiner marks — *displacement*
+   against *distance*, *induced voltage* against *electricity made* — the
+   technical word is the teaching, and stays.
+4. **Do not answer objections nobody raised.** Emphasis that teaches stays;
+   emphasis that merely insists goes.
+5. **No metaphors or asides that wink at the reader.** They read as casual and
+   have been cut before.
+6. **Do not announce what is coming; write it.** Cut the announcement and keep
+   what it was announcing. The sidebar already lists the headings, so a
+   paragraph that lists them again earns nothing.
+7. **Do not direct the reader's attention.** Where such a sentence carries a
+   claim, keep the claim and drop the instruction wrapped around it.
+8. **Fewer words, plainer verbs.** A figurative verb gives way to the plain
+   one. Vocabulary a lesson uses consistently as a teaching device is
+   established terminology, not a flourish, and stays.
+
+**Physics in prose is written as notation**, inline: `$F = ma$`, not "force
+equals mass times acceleration". It sets in the same serif as the figures, so a
+fragment reads the same in a sentence as it does in a step.
+
+Physics adds two conventions of its own:
+
+- **Symbols are notation; quantities are words.** The sentence names the
+  quantity, the notation carries the symbol: "the acceleration $a$", "the
+  spring constant $k$". Do not write a bare symbol where the reader has not yet
+  been told which quantity it stands for.
+- **A value carries its unit, in upright type**: `$9.8\ \text{m s}^{-2}$`,
+  `$3.0 \times 10^8\ \text{m s}^{-1}$`. The unit belongs inside the notation,
+  never trailing outside it as prose. Sig figs follow the data in the question,
+  which is the examiner's own rule.
+
+Counting and quantity stay in words: "three forces act", "the two pulses pass
+through each other". These are English, not physics. A calculation narrated
+beside the figure that shows it stays in words too — reading each substitution
+out walks the reader through the figure.
+
+A whole relationship still belongs in a figure rather than in a sentence when
+it is being worked with, rather than referred to. Inline notation cannot break
+across lines, so a paragraph carrying six fragments sets badly.
+
+**A fraction in prose is `\dfrac`, and a fraction inside an exponent is
+`\frac`.** Inline, `\frac` sets a fraction at half the size of the body text —
+so `$\dfrac{v^2}{r}$` in a sentence. Both raise the height of the line they sit
+on, which is the cost of setting a fraction in running prose at all.
+
+### Placing content
+
+Explain how a thing fits in before explaining the thing. Each lesson should
+place itself against what came before and hand off to what comes after.
+
+The same applies within a lesson: **close a section on what it decides, not on
+its last mechanical detail.** A section that defines something has to say
+somewhere what the definition buys — which question it answers, which move it
+makes available, what it rules out — and that belongs last, in the section's
+own terms.
+
+Subject-level framing belongs in that subject's introduction, not in its first
+topic.
+
+Where the NZQA documents say something concrete and checkable — what is on the
+resource sheet, what the examiner's report says candidates got wrong — use it.
+Read the PDFs in `docs/` rather than working from memory.
+
+**Explanation questions are marked on cause and effect.** The physics
+examiner's reports repeat one complaint across standards and years: candidates
+describe what happens without saying why, or name a relationship without
+applying it to the situation. The lessons must model the answer shape the
+schedules reward — name the principle, apply it to this situation, state the
+consequence — and the practice working must show it.
+
+### The examiner's report sweep
+
+Once a module's lessons are drafted, sweep the examiner's reports for that
+standard — every year available — and account for each error they name. This
+is a pass of its own, run after the lessons exist, not something to attempt
+while drafting them.
+
+One report PDF covers all three physics standards sat in that year's session:
+the local copies in each subject's folder are the same file. A finding must be
+read from the section for the right standard, and the general commentary at
+the front covers all of them.
+
+Work through every named item and decide, in writing, which of three it is:
+
+1. **Already covered.** Point at the line that covers it. If it is covered only
+   implicitly, that counts as not covered.
+2. **A gap in a lesson that exists.** Fix it. A named error earns prose that
+   names it and a practice question that would catch it — usually both.
+3. **Belongs to a lesson not yet written.** Say so and leave it.
+
+Two rules on how the reports get cited in the content:
+
+- **Cite the year and quote the finding, or do not cite at all.**
+- **Attribute to the right standard.**
+
+The marking schedules (`*-ass-*.pdf`) show what the marker accepts and carry
+the grade table. The specification (`*-spc-*.pdf`) says what candidates may be
+required to do — for 2026 it names comparing electromagnetic and mechanical
+waves, diffraction around obstacles, motors and generators as context only,
+and weight force in electricity questions.
+
+---
+
+## Figures
+
+Full notation: [`content/FIGURE-NOTATION.md`](content/FIGURE-NOTATION.md). In
+short:
+
+```figure
+caption: Finding the acceleration
+steps:
+  - math: "v_f = v_i + at"
+    note: The equation that omits distance, which the question never mentions.
+  - math: "8.0 = 2.0 + a \\times 3.0"
+    note: Substitute before rearranging, so the numbers carry their meaning.
+  - math: "a = 2.0\\ \\text{m s}^{-2}"
+```
+
+- **Steps are states, not instructions.** `math` is what is on the page at that
+  moment. The `note` explains it.
+- One step renders static; several render as a stepper. The step count decides
+  it — there is no flag.
+- **Write steps as though the reader will try to guess each one.** Do not put
+  step three's answer in step two's note.
+- **Colour, never arrows.** `\ca` `\cb` `\cc` `\cd` mean "this came from that",
+  within one figure only. Use them sparingly.
+- The block is YAML: quote anything with a colon, and anything YAML would read
+  as a number (`math: "-1"`).
+- A step may carry a `graph` instead of its `math` — polynomial curves only,
+  which covers motion graphs and force–extension graphs. Use `xlabel` and
+  `ylabel` to name the axes for the quantities drawn.
+- A note that restates the maths above it, or that describes something
+  incidental to the particular example, should be deleted or generalised.
+
+---
+
+## Practice
+
+Full notation: [`content/PRACTICE-NOTATION.md`](content/PRACTICE-NOTATION.md).
+In short:
+
+```practice
+caption: choosing the equation
+questions:
+  - ask: A car accelerates from rest at $3.0\ \text{m s}^{-2}$ for $4.0\ \text{s}$. Calculate the distance travelled.
+    grade: achieved
+    working:
+      - math: "d = v_i t + \\tfrac{1}{2} a t^2"
+        note: The equation that omits final velocity, which the question neither gives nor asks for.
+      - math: "d = 0 + \\tfrac{1}{2} \\times 3.0 \\times 4.0^2 = 24\\ \\text{m}"
+```
+
+- **A short set follows each technique**, drilling that technique alone; **a
+  mixed set** sits under a `## Practice` heading before the summary.
+- `ask` carries the question. Physics questions are situations, so the `ask` is
+  usually a sentence or two of context; `math` carries an expression only where
+  there is one to show.
+- `grade` is required and is one of `achieved`, `merit`, `excellence` — the
+  band the marking schedule would award, not a measure of length.
+- An explanation question's `working` is still steps: each step a statement of
+  the answer's argument — principle, application, consequence — not a
+  paragraph.
+- **Past papers are the calibration, not the supply.** Adapt anything lifted
+  from one, record the year in `from`, and never set a question that needs a
+  topic the lesson has not reached.
+
+### Deriving questions from the papers
+
+The papers are `docs/<subject>/*-exm-*.pdf`, with a marking schedule beside
+each. Unlike the maths session, each physics standard is its own paper, so a
+paper's parts all belong to the one standard. Extract one to text before
+reading it:
+
+```sh
+pdftotext -layout docs/mechanics/91171-exm-2025.pdf -
+```
+
+Then, per topic:
+
+- **Inventory the parts before adapting any of them.** A paper is three
+  questions of several parts each. Write down what each part tests and which
+  lesson it belongs to. Most parts sit at Merit or Excellence and deliberately
+  combine topics.
+- **Expect a low yield**, and write the rest of the set to match the papers'
+  difficulty and wording.
+- **Reject a part that needs a topic the lesson has not reached.**
+- **Read the band off the marking schedule, never off intuition.**
+- **Adapt by changing the numbers and keeping the structure — then derive the
+  whole answer again from scratch.** Changing the numbers usually breaks the
+  thing the question was testing: check the adapted numbers still come out
+  clean, and still make physical sense — a car that brakes at
+  $40\ \text{m s}^{-2}$ fails that test.
+- **Record the year in `from`, and only the year.**
+
+To see which parts have been mined already:
+
+```sh
+grep -rn 'from:' content/
+```
+
+---
+
+**Always run `mise exec -- pnpm check` after touching a figure or a practice
+set.** It compiles every expression with the browser's KaTeX settings. It runs
+in CI too, but a block that fails there has already wasted a deploy.
+
+---
+
+## The app
+
+See [`app/README.md`](app/README.md). It renders `content/` directly — nothing
+is copied or generated into the app.
+
+```sh
+cd app
+mise exec -- pnpm dev      # http://localhost:5173
+mise exec -- pnpm check    # validate every figure and practice set
+mise exec -- pnpm build
+```
+
+Structure worth knowing before changing it:
+
+- [`src/syllabus.ts`](app/src/syllabus.ts) — the course as data. Declares only
+  ordering and grouping; everything else is read from the Markdown.
+- [`src/lesson-body.ts`](app/src/lesson-body.ts) — splits a script into prose,
+  figures and practice, and reads out its section headings. No format knows
+  about the others.
+- [`src/components/Working.tsx`](app/src/components/Working.tsx) — the stepper.
+  A figure and a practice answer are the same thing behind it.
+- [`src/components/Worksheet.tsx`](app/src/components/Worksheet.tsx) — the
+  questions of a lesson or a module with the reading taken away, to print and
+  work on paper. Nothing is authored for it; it reads the same scripts.
+- [`src/components/Maths.tsx`](app/src/components/Maths.tsx) — the single set of
+  KaTeX options. Prose, notes and figures all render through it. Change it in
+  one place.
+- [`src/reading-position.ts`](app/src/reading-position.ts) — which section and
+  subsection are being read, answered once from the headings on the page.
+
+Section anchors are derived from the heading wording, in one place
+(`sectionId`), and used both to build the sidebar and to stamp `id` on the
+rendered `<h2>` and `<h3>`. Headings must therefore be plain text — notation in
+one would not survive the round trip.
+
+Anything held at the top of the viewport is sized in CSS by `--toolbar` and
+`--trail`; the headings' `scroll-margin-top` clears both.
+
+Routing is by hash and assets are relative, so the site works from any base
+path. Deployment to GitHub Pages happens on push to `main`.
+
+### Verifying a change
+
+`pnpm build` passing is not evidence the page looks right. Screenshot it:
+
+```sh
+mise exec -- pnpm preview --port 4321
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless \
+  --disable-gpu --virtual-time-budget=5000 --window-size=1100,1750 \
+  --screenshot=out.png "http://localhost:4321/#/a1-motion-in-a-straight-line"
+```
+
+Check dark mode too, with `--force-dark-mode`.
+
+---
+
+## House style for the code
+
+The repository follows the conventions in `~/.claude/CLAUDE.md`; the two that
+come up most here:
+
+- Document what a class or module is *for* and when to use it, never who calls
+  it. Naming consumers in lower-layer documentation inverts the abstraction.
+- Group values that always travel together into one type rather than passing
+  them separately.
