@@ -134,19 +134,19 @@ questions:
     working:
       - math: R = \dfrac{V}{I}
       - math: R = \dfrac{12\ \text{V}}{0.50\ \text{A}} = 24\ \text{Ω}
-  - ask: An electric kettle draws a current of $8.0\ \text{A}$ from the $240\ \text{V}$ mains. Calculate its resistance.
+  - ask: An electric kettle draws a current of $10\ \text{A}$ from the $230\ \text{V}$ mains. Calculate its resistance.
     grade: achieved
     working:
       - math: R = \dfrac{V}{I}
-      - math: R = \dfrac{240\ \text{V}}{8.0\ \text{A}} = 30\ \text{Ω}
-  - ask: A marae kitchen's hot water urn has a heating element of resistance $20\ \text{Ω}$, connected to the $240\ \text{V}$ mains supply. Calculate the charge that flows through the element in $2.5$ minutes.
+      - math: R = \dfrac{230\ \text{V}}{10\ \text{A}} = 23\ \text{Ω}
+  - ask: A marae kitchen's hot water urn has a heating element of resistance $23\ \text{Ω}$, connected to the $230\ \text{V}$ mains supply. Calculate the charge that flows through the element in $2.5$ minutes.
     grade: merit
     from: "2025"
     working:
       - math: I = \dfrac{V}{R}
-      - math: I = \dfrac{240\ \text{V}}{20\ \text{Ω}} = 12\ \text{A}
+      - math: I = \dfrac{230\ \text{V}}{23\ \text{Ω}} = 10\ \text{A}
       - math: q = It
-      - math: q = 12 \times 150 = 1800\ \text{C}
+      - math: q = 10 \times 150 = 1500\ \text{C}
         note: Two and a half minutes is $150\ \text{s}$.
 ```
 
@@ -207,13 +207,13 @@ questions:
     working:
       - math: I = \dfrac{V}{R}
       - math: I = \dfrac{24\ \text{V}}{20\ \text{Ω}} = 1.2\ \text{A}
-  - ask: A security floodlight has a resistance of $23\ \text{Ω}$, connected to the $230\ \text{V}$ mains. Calculate the charge that flows through it in $4.0$ minutes.
+  - ask: A security floodlight has a resistance of $115\ \text{Ω}$, connected to the $230\ \text{V}$ mains. Calculate the charge that flows through it in $4.0$ minutes.
     grade: merit
     working:
       - math: I = \dfrac{V}{R}
-      - math: I = \dfrac{230\ \text{V}}{23\ \text{Ω}} = 10\ \text{A}
+      - math: I = \dfrac{230\ \text{V}}{115\ \text{Ω}} = 2.0\ \text{A}
       - math: q = It
-      - math: q = 10 \times 240 = 2400\ \text{C}
+      - math: q = 2.0 \times 240 = 480\ \text{C}
         note: Four minutes is $240\ \text{s}$.
   - ask: A marae hall's fan heater element has a resistance of $46\ \text{Ω}$, connected to the $230\ \text{V}$ mains. Calculate the charge that flows through it in $5.0$ minutes.
     grade: merit

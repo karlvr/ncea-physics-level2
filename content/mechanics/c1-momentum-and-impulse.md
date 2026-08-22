@@ -268,7 +268,7 @@ questions:
       - math: \Delta t_{\text{fender}} > \Delta t_{\text{rigid}} \quad\Rightarrow\quad F_{\text{fender}} < F_{\text{rigid}}
         note: The fender crushes and gives way, extending the time the boat takes to stop. For the same $\Delta p$, a longer $\Delta t$ means a smaller average force.
       - note: The fender therefore lowers the force on the hull, protecting it from damage.
-  - ask: A $0.15\ \text{kg}$ kiwifruit falls freely for $0.50\ \text{s}$ from a packing-line conveyor into a padded collection bin, which brings it to rest over $0.20\ \text{s}$. Calculate the average force the bin exerts on the kiwifruit.
+  - ask: A $0.15\ \text{kg}$ kiwifruit falls freely for $0.50\ \text{s}$ from a packing-line conveyor into a padded collection bin, which brings it to rest over $0.20\ \text{s}$. Calculate the average net force on the kiwifruit as it is brought to rest.
     grade: excellence
     working:
       - math: v_f = v_i + at = 0 + 9.8 \times 0.50 = 4.9\ \text{m s}^{-1}
@@ -276,7 +276,7 @@ questions:
       - math: \Delta p = 0.15 \times 0 - 0.15 \times 4.9 = -0.74\ \text{kg m s}^{-1}
         note: The bin brings the kiwifruit to rest, so this is the full change in momentum.
       - math: F = \dfrac{-0.74}{0.20} = -3.7\ \text{N}
-        note: Negative, so the bin pushes upward, opposing the fall.
+        note: Negative, so the net force points upward, opposing the fall — the bin pushes upward harder than gravity pulls down.
   - ask: A tramper abseiling down a bluff is caught by a dynamic climbing rope, which stretches, instead of a static rope of the same length, which does not. Explain, using the impulse relationship, why the dynamic rope reduces the force on the tramper.
     grade: excellence
     working:

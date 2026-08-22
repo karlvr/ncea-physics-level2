@@ -143,13 +143,13 @@ questions:
 
 ## The object inside the focal length
 
-Move the same lens's object inside the focal length, and the image changes kind entirely. A jeweller examines a pounamu carving with a loupe of focal length $4.0\ \text{cm}$, held $3.0\ \text{cm}$ from the stone.
+Move the object inside the focal length, and the image changes kind entirely. A jeweller examines a pounamu carving with a loupe of focal length $4.0\ \text{cm}$, held $3.0\ \text{cm}$ from the stone.
 
 ```figure
 caption: Finding a virtual image
 steps:
   - math: f = 4.0\ \text{cm} \qquad d_o = 3.0\ \text{cm}
-    note: The same lens, with the object now inside the focal length.
+    note: A lens of the same focal length, with the object now inside it.
   - math: \dfrac{1}{4.0} = \dfrac{1}{3.0} + \dfrac{1}{d_i}
   - math: \dfrac{1}{d_i} = \dfrac{1}{4.0} - \dfrac{1}{3.0} = -\dfrac{1}{12}
   - math: d_i = -12\ \text{cm}

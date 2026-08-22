@@ -61,7 +61,7 @@ questions:
       - math: \text{distance} = 120\ \text{m} + 40\ \text{m} = 160\ \text{m}
         note: The path length, counting both legs.
       - math: \text{displacement} = 120\ \text{m} - 40\ \text{m} = 80\ \text{m upriver}
-        note: The straight-line separation from the start, in the direction it favours.
+        note: The straight-line separation from the start, in the direction of the overall motion.
 ```
 
 Distance, velocity and acceleration, and the sign that shows whether an acceleration speeds an object up or slows it down, are the quantities every equation of motion in this standard is built from.
@@ -91,7 +91,7 @@ steps:
   - math: v_i = 0 \qquad a = 0.40\ \text{m s}^{-2} \qquad t = 15\ \text{s} \qquad d = \, ?
     note: A cyclist accelerates from rest at $0.40\ \text{m s}^{-2}$ for $15\ \text{s}$. Three quantities given, one wanted — $v_f$ is neither, so the equation without $v_f$ is the one to use.
   - math: d = v_i t + \tfrac{1}{2}at^2
-  - math: d = 0 + \tfrac{1}{2} \times 0.40 \times 15.0^2
+  - math: d = 0 + \tfrac{1}{2} \times 0.40 \times 15^2
     note: Substitute before evaluating, so each number keeps its unit and its meaning.
   - math: d = 45\ \text{m}
 ```

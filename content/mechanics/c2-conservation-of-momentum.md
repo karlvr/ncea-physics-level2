@@ -201,7 +201,7 @@ steps:
     note: Both the person and the boat are at rest before the step, so the total momentum before is zero.
   - math: 0 = 70(1.5) + 300v_{boat}
   - math: v_{boat} = -0.35\ \text{m s}^{-1}
-    note: Negative, so the boat moves away from the jetty as the person steps onto it.
+    note: Negative, so the boat moves away from the jetty as the person steps onto the jetty.
 ```
 
 An explosion is a coupling collision run in reverse — one starting velocity splits into two, rather than two ending velocities joining into one — and the same equation, and the same sign convention, carry it through.

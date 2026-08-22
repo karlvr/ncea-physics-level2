@@ -4,7 +4,7 @@
 
 A1 gave the field between charged plates a strength, $E = \dfrac{V}{d}$, and a force on a charge crossing it, $F = Eq$. A force acting through a distance does work, and the field does work on every charge that moves through it — energy transferred from the field to the charge, or from the charge back into the field, depending on which way it moves against the force.
 
-That transfer has its own equation, $\Delta E_p = Eqd$, and the voltage already used to find the field's strength turns out to be the same quantity read a different way: energy transferred per unit charge. Read forwards, from rest, the field becomes an accelerator — the potential energy a charge loses crossing the plates becomes the kinetic energy it arrives with, and finding that final speed is a calculation the standard returns to every year.
+That transfer has its own equation, $\Delta E_p = Eqd$, and the voltage already used to find the field's strength is the same quantity read a different way: energy transferred per unit charge. Read forwards, from rest, the field becomes an accelerator — the potential energy a charge loses crossing the plates becomes the kinetic energy it arrives with, and finding that final speed is a calculation the standard returns to every year.
 
 ---
 
@@ -83,7 +83,7 @@ steps:
       \textsf{field strength} & \textsf{potential energy} & \textsf{voltage} \\[2pt]
       \text{V m}^{-1} & \text{J} & \text{V}
       \end{array}
-    note: A substitution that reaches for the wrong one of the three is worth checking for before it is carried any further.
+    note: Three different quantities with similar symbols — the units tell them apart.
 ```
 
 ```practice

@@ -10,7 +10,7 @@ B1 found the size and direction of a net force from $F = ma$; B2 found the arran
 
 Velocity is a vector — a size and a direction together, the way B1 treated every force. Something moving around a circle at a constant speed keeps its size fixed, but its direction turns continuously to keep following the curve, so the velocity itself is constantly changing. A change in velocity is an acceleration, by A1's own definition $a = \dfrac{\Delta v}{\Delta t}$: constant-speed circular motion is still accelerating, even though the speed never changes.
 
-The direction of that acceleration follows from comparing the velocity a short time apart. Two velocity vectors of the same size, one taken a little before the other on the circle, differ only because the direction has turned; drawn tip to tail, the way B1 added forces, the vector joining their tips is the change in velocity.
+The direction of that acceleration follows from comparing the velocity a short time apart. Two velocity vectors of the same size, one taken a little before the other on the circle, differ only because the direction has turned; drawn from the same starting point, the vector from the tip of the earlier velocity to the tip of the later one is the change in velocity.
 
 ```figure
 caption: Where the change in velocity points

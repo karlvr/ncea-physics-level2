@@ -71,7 +71,7 @@ Frequency and period describe the same repetition, counted two ways, so one is t
 caption: Frequency from period
 steps:
   - math: f = \dfrac{1}{T}
-    note: A high frequency means a short period, and a short period means a high frequency.
+    note: The two describe the same repetition — the more cycles each second, the less time each cycle takes.
 ```
 
 A snapshot of a wave, plotted against position, shows the wavelength. Watching one point in the medium over time instead, the same shape shows the period — the two graphs look alike, but the horizontal axis measures a different thing.
@@ -84,8 +84,8 @@ steps:
       curves:
         - poly: [1, -6, 8, 0]
       segments:
-        - from: [1, 0]
-          to: [1, 3]
+        - from: [0.85, 0]
+          to: [0.85, 3.08]
           dashed: true
           color: a
           label: amplitude
@@ -102,8 +102,8 @@ steps:
       curves:
         - poly: [1, -6, 8, 0]
       segments:
-        - from: [1, 0]
-          to: [1, 3]
+        - from: [0.85, 0]
+          to: [0.85, 3.08]
           dashed: true
           color: a
           label: amplitude
@@ -341,4 +341,4 @@ questions:
 
 A wave is a travelling disturbance, carrying energy without carrying matter — transverse where the medium moves perpendicular to the direction of travel, longitudinal where it moves along the same line. Amplitude, wavelength, frequency and period describe its size and its rate, connected by $f = \dfrac{1}{T}$; its speed follows from $v = f\lambda$ or, where distance and time are known instead, $v = \dfrac{d}{t}$. Wavefronts and rays are the two drawings that carry this into a diagram, and the module ahead uses both.
 
-Electromagnetic waves need no medium and travel through a vacuum at one fixed speed; mechanical waves need a medium, and their speed depends on it. That distinction is what makes a boundary interesting: a mechanical wave crossing from one medium to another meets a change in the very thing that set its speed. The next lesson, reflection, refraction and superposition, asks what happens there — and to a wave that reflects, or overlaps another wave, rather than travelling on alone.
+Electromagnetic waves need no medium and travel through a vacuum at one fixed speed; mechanical waves need a medium, and their speed depends on it. That distinction matters at a boundary: a mechanical wave crossing from one medium to another meets a change in the very thing that set its speed. The next lesson, reflection, refraction and superposition, asks what happens there — and to a wave that reflects, or overlaps another wave, rather than travelling on alone.

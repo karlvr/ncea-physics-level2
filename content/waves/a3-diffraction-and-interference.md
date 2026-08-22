@@ -213,7 +213,7 @@ questions:
         note: The wavelength has to be found before the path difference can be counted in wavelengths.
       - math: '\dfrac{1.02}{0.68} = 1.5\lambda = \left(2 - \dfrac{1}{2}\right)\lambda'
       - note: S lies on a nodal line — a crest arrives with a trough, destructive interference.
-  - ask: At a school gala, a sound system plays music near the hall. Around one corner of the hall, at point A, only the deep bass line can be heard clearly; a little further round, at point B, both the bass and the higher vocal line can be heard. Name the phenomenon responsible, and explain the difference between the two points.
+  - ask: At a school gala, a sound system plays music near the hall. Around one corner of the hall, at point B, both the bass and the higher vocal line can be heard; a little further round, at point A, only the deep bass line can be heard clearly. Name the phenomenon responsible, and explain the difference between the two points.
     grade: merit
     from: "2023"
     working:

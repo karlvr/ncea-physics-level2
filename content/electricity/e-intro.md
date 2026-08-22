@@ -13,7 +13,7 @@ steps:
       \begin{array}{c|c|c}
       E = \dfrac{V}{d} & I = \dfrac{q}{t} & V = \dfrac{\Delta E}{q} \\[10pt]
       \textsf{field strength} & \textsf{current} & \textsf{voltage} \\[2pt]
-      \textsf{volts per metre} & \textsf{charge per second} & \textsf{energy per charge}
+      \textsf{voltage per distance} & \textsf{charge per second} & \textsf{energy per charge}
       \end{array}
 ```
 

@@ -152,7 +152,7 @@ questions:
       - note: Only the part of a current that crosses a field can feel a force from it, so a current running parallel to the field feels none at all.
 ```
 
-A coil built from two sides crossing the field and two sides running along it puts both extremes to work at once.
+A coil built from two sides crossing the field and two sides running along it uses both extremes at once.
 
 ---
 
@@ -201,7 +201,7 @@ questions:
     working:
       - note: Point the fingers to the right, along the field.
       - note: Point the thumb out of the page, along the current.
-      - note: "The palm then faces up the page: the force points vertically upward."
+      - note: "The palm then faces up the page: the force on the wire points up the page."
   - ask: A wire $0.20\ \text{m}$ long, crossing a magnetic field of strength $0.80\ \text{T}$ at right angles, carries a current of $6.0\ \text{A}$. A second wire, the same length and current, runs parallel to the same field instead. Calculate the force on each wire.
     grade: achieved
     working:

@@ -32,7 +32,7 @@ questions:
     grade: achieved
     working:
       - math: W = Fd
-      - math: W = 220 \times 8.0 = 1760\ \text{J}
+      - math: W = 220 \times 8.0 = 1800\ \text{J}
   - ask: A wool bale is dragged in a straight line across a shed floor by a force of $190\ \text{N}$ over $5.0\ \text{m}$. Calculate the work done on the bale.
     grade: achieved
     working:
@@ -339,6 +339,6 @@ questions:
 
 ## Summary
 
-Work is force through distance, $W=Fd$ or $W=Fd\cos\theta$ where the two are not aligned. It sets a kinetic energy in motion, $E_k = \tfrac12mv^2$, or stores as potential energy — gravitational, $\Delta E_p = mg\Delta h$, or elastic, $E_p = \tfrac12kx^2$, carried in from B4. The total is conserved wherever nothing removes it, and the account only balances once whatever left as heat, sound, or deformation is written back in — the answer C2 deferred. Power is the rate of all of it, $P = \dfrac{W}{t}$.
+Work is force through distance, $W=Fd$ or $W=Fd\cos\theta$ where the two are not aligned. Work done on an object becomes its kinetic energy, $E_k = \tfrac12mv^2$, or is stored as potential energy — gravitational, $\Delta E_p = mg\Delta h$, or elastic, $E_p = \tfrac12kx^2$, carried in from B4. The total is conserved wherever nothing removes it, and the account only balances once whatever left as heat, sound, or deformation is written back in — the answer C2 deferred. Power is the rate of all of it, $P = \dfrac{W}{t}$.
 
 That is the whole of AS91171: motion, force, and now energy, three ways of describing the one physical world, cross-checked against each other wherever a question lets one confirm another. From here the preparation is the papers themselves — 2023, 2024, and 2025 — sat under timed conditions and marked against the schedule for the year each one belongs to.

@@ -188,7 +188,7 @@ steps:
 caption: Two perpendicular forces, one acceleration
 steps:
   - math: F_{net} = \sqrt{3000^2 + 4000^2} = 5000\ \text{N}
-    note: Two tugboats tow a barge of mass $5000\ \text{kg}$. One pulls with $3000\ \text{N}$; the other, perpendicular to the first, pulls with $4000\ \text{N}$. The barge feels the resultant, not the two forces separately.
+    note: Two tugboats tow a barge of mass $5000\ \text{kg}$. One pulls with $3000\ \text{N}$; the other, perpendicular to the first, pulls with $4000\ \text{N}$. The two forces act on the barge as a single resultant.
   - math: a = \frac{F_{net}}{m} = \frac{5000}{5000} = 1.0\ \text{m s}^{-2}
 ```
 
@@ -221,8 +221,8 @@ Every object near Earth's surface is pulled downward by gravity, with a force ca
 ```figure
 caption: Weight and mass
 steps:
-  - math: F_w = mg = 12 \times 9.8 = 118\ \text{N}
-    note: Weight is the pull of gravity on a $12\ \text{kg}$ crate's mass. Mass is a property of the crate; weight is the force that mass feels in a gravitational field — a kitchen scale measures one, a spring scale the other.
+  - math: F_w = mg = 12 \times 9.8 = 120\ \text{N}
+    note: Weight is the pull of gravity on a $12\ \text{kg}$ crate's mass. Mass is a property of the crate; weight is the force gravity exerts on that mass — a beam balance measures one, a spring scale the other.
   - graph:
       domain: [-100, 100]
       range: [-150, 150]
@@ -230,7 +230,7 @@ steps:
         - from: [0, 0]
           to: [0, -120]
           arrow: true
-          label: weight, 118 N
+          label: weight, 120 N
         - from: [0, 0]
           to: [0, 120]
           arrow: true
@@ -278,7 +278,7 @@ questions:
   - ask: A crate slides to the right across a rough floor. State the direction friction acts on the crate.
     grade: achieved
     working:
-      - note: Friction always opposes the object's motion, so it acts to the left, opposite the direction of sliding.
+      - note: Friction opposes the sliding, so it acts to the left, opposite the direction the crate moves across the floor.
   - ask: A toboggan of mass $60\ \text{kg}$ is pulled by a rope with a force of $300\ \text{N}$ and accelerates at $3.0\ \text{m s}^{-2}$. Calculate the friction force acting on it.
     grade: merit
     working:
@@ -291,8 +291,6 @@ questions:
       - math: F_{net} = ma = 15 \times 2.0 = 30\ \text{N}
       - math: F_f = 90 - 30 = 60\ \text{N}
 ```
-
-Friction always opposes the object's motion, never assists it — a detail worth checking whenever a force diagram is drawn, whatever else the question asks.
 
 ---
 
@@ -368,4 +366,4 @@ questions:
 
 Any group of forces acting on one object reduces to a single net force, $F_{net}$: tip to tail in general, by Pythagoras and the tangent ratio when two are perpendicular, and by addition and subtraction alone when they share a line. A force splits into components the same way a velocity does, $F\cos\theta$ and $F\sin\theta$, which is how a force at an angle joins forces already lying along an axis. $F_{net} = ma$ turns that net force into an acceleration — the resource sheet's $F = ma$, with the sum made explicit. Weight, $F_w = mg$, and friction, opposing whichever way an object slides, are two forces nearly every diagram needs, alongside whatever pushes or pulls the object on purpose.
 
-Where the net force works out to zero, nothing here changes — B2 studies that balance directly, for forces and for the torques they exert about a pivot. Where it does not, the acceleration found from $F_{net} = ma$ is exactly the acceleration A1's four equations already know how to use — the same quantity, arrived at from force rather than given outright.
+Where the net force works out to zero, nothing here changes — B2 studies that balance directly, for forces and for the torques they exert about a pivot. Where it does not, the acceleration found from $F_{net} = ma$ is exactly the acceleration A1's four equations use — the same quantity, arrived at from force rather than given outright.

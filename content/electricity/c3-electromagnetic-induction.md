@@ -99,7 +99,7 @@ steps:
     note: A1's $E = \dfrac{V}{d}$ becomes $E = \dfrac{V}{L}$ here, with the rod's own length standing in for the plate separation. Rearranged, this is the voltage the rod has induced across itself.
 ```
 
-$V = BvL$ grows in direct proportion to the field, the speed, and the length in the field — double any one of the three and the voltage doubles. Nothing in the derivation was new: it used C2's force on a moving charge and A1's field between separated charge, meeting in the one object that is both a mover of charge and a container of it.
+$V = BvL$ grows in direct proportion to the field, the speed, and the length in the field — double any one of the three and the voltage doubles. Nothing in the derivation was new: it combined C2's force on a moving charge with A1's field between separated charge.
 
 ```figure
 caption: Calculating an induced voltage
@@ -108,7 +108,6 @@ steps:
     note: A rod $1.5\ \text{m}$ long moves at $6.0\ \text{m s}^{-1}$ across a field of $0.20\ \text{T}$.
   - math: V = 0.20 \times 6.0 \times 1.5
   - math: V = 1.8\ \text{V}
-    note: A modest field and an ordinary speed still induce a voltage worth measuring — the order of magnitude a hand-cranked generator produces.
 ```
 
 ```practice

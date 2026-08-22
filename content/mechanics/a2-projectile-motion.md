@@ -2,7 +2,7 @@
 
 ---
 
-A1 modelled motion along a single line: one distance, one velocity, one acceleration, and free fall as the case where that acceleration is fixed at $g$. A projectile — a ball kicked, thrown, or hit into the air — moves along two directions at once, and neither affects the other: what happens to it sideways has nothing to do with what happens to it up and down. The angle of the launch decides how much of the speed goes each way, and separating the two is a right-angled triangle away from A1's equations, which do the rest of the work exactly as they did in one dimension.
+A1 modelled motion along a single line: one distance, one velocity, one acceleration, and free fall as the case where that acceleration is fixed at $g$. A projectile — a ball kicked, thrown, or hit into the air — moves along two directions at once, and neither affects the other: what happens to it sideways has nothing to do with what happens to it up and down. The angle of the launch decides how much of the speed goes each way; a right-angled triangle separates the two, and A1's equations then apply along each direction exactly as they did in one dimension.
 
 ---
 

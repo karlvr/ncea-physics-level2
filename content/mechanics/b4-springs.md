@@ -78,8 +78,6 @@ steps:
     note: The gradient of the line is the spring constant, $k = \dfrac{12}{0.3} = 40\ \text{N m}^{-1}$. The triangle beneath the line, up to that extension, has an area equal to the elastic potential energy $E_p$ stored in the spring there.
 ```
 
-The triangle's area is worth writing as a formula, not just reading off a sketch.
-
 ```figure
 caption: The area under the line
 steps:

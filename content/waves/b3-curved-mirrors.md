@@ -172,7 +172,7 @@ questions:
       - note: A radius meets a spherical surface at a right angle, so the ray strikes the mirror square-on and reflects directly back the way it came.
 ```
 
-Two rays, correctly reflected, are enough to place an image exactly — the mirror equation in a later section does the same job with numbers instead of a ruler. First, the other case a concave mirror can produce, and the case a convex mirror always does.
+Two rays, correctly reflected, are enough to place an image exactly — the mirror equation in a later section does the same job with numbers instead of a ruler.
 
 ---
 
@@ -361,13 +361,13 @@ Magnification compares the image's height with the object's, and follows the sam
 ```figure
 caption: A virtual image
 steps:
-  - math: f = 18\ \text{cm} \qquad d_o = 12\ \text{cm}
+  - math: f = 20\ \text{cm} \qquad d_o = 12\ \text{cm}
     note: The same mirror, held $12\ \text{cm}$ from a face — inside its focal length.
-  - math: \dfrac{1}{18} = \dfrac{1}{12} + \dfrac{1}{d_i}
-  - math: d_i = -36\ \text{cm}
+  - math: \dfrac{1}{20} = \dfrac{1}{12} + \dfrac{1}{d_i}
+  - math: d_i = -30\ \text{cm}
     note: Negative, so the image is virtual, forming behind the mirror.
-  - math: m = \dfrac{d_i}{d_o} = \dfrac{-36}{12} = -3
-    note: Magnitude $3$ — the image is three times the height of the face, and, being virtual, upright.
+  - math: m = \dfrac{d_i}{d_o} = \dfrac{-30}{12} = -2.5
+    note: Magnitude $2.5$ — the image is two and a half times the height of the face, and, being virtual, upright.
 ```
 
 ```practice
@@ -378,13 +378,13 @@ questions:
     working:
       - math: \dfrac{1}{15} = \dfrac{1}{40} + \dfrac{1}{d_i}
       - math: d_i = 24\ \text{cm}
-  - ask: A convex mirror fitted at a blind driveway corner has a focal length of $20\ \text{cm}$. A ute parked $60\ \text{cm}$ from it forms an image. Calculate the image distance and the magnification.
+  - ask: A convex mirror fitted at a blind driveway corner has a focal length of $2.0\ \text{m}$. A ute parked $6.0\ \text{m}$ from it forms an image. Calculate the image distance and the magnification.
     grade: merit
     working:
-      - math: \dfrac{1}{-20} = \dfrac{1}{60} + \dfrac{1}{d_i}
+      - math: \dfrac{1}{-2.0} = \dfrac{1}{6.0} + \dfrac{1}{d_i}
         note: The convex focal length is substituted as negative.
-      - math: d_i = -15\ \text{cm}
-      - math: m = \dfrac{-15}{60} = -0.25
+      - math: d_i = -1.5\ \text{m}
+      - math: m = \dfrac{-1.5}{6.0} = -0.25
         note: Diminished to a quarter of the ute's height, and virtual — so upright, as every convex image is.
 ```
 
@@ -436,17 +436,17 @@ questions:
   - ask: A dentist holds a small concave mirror close to a tooth, seeing an enlarged image of it. Explain why the image is enlarged, and explain what would happen to the image if the mirror were slowly pulled back until it was well beyond its focal length from the tooth.
     grade: excellence
     working:
-      - note: Held closer than the focal length, the mirror forms a virtual image, and a virtual image from a concave mirror is always upright and larger than the object — the closer to the mirror inside the focal length, the more enlarged it is.
+      - note: Held closer than the focal length, the mirror forms a virtual image, and a virtual image from a concave mirror is always upright and larger than the object — the closer the tooth lies to the focal point, the more enlarged the image.
       - note: Pulled back past the focal length, the object is no longer inside it, and the mirror now forms a real image instead of a virtual one.
       - note: A real image is always inverted, so the dentist would see the tooth flip upside down as the mirror crosses the focal length, rather than continuing to enlarge upright.
-  - ask: A convex mirror has a focal length of $25\ \text{cm}$. An object is placed $75\ \text{cm}$ from it. Calculate the image distance and the magnification, and state the three properties of the image.
+  - ask: A convex mirror has a focal length of $25\ \text{cm}$. An object is placed $100\ \text{cm}$ from it. Calculate the image distance and the magnification, and state the three properties of the image.
     grade: excellence
     working:
-      - math: \dfrac{1}{-25} = \dfrac{1}{75} + \dfrac{1}{d_i}
+      - math: \dfrac{1}{-25} = \dfrac{1}{100} + \dfrac{1}{d_i}
         note: The convex focal length is negative before it is substituted.
-      - math: d_i = -18.75\ \text{cm}
-      - math: m = \dfrac{-18.75}{75} = -0.25
-      - note: Virtual, upright, and diminished to a quarter of the object's height.
+      - math: d_i = -20\ \text{cm}
+      - math: m = \dfrac{-20}{100} = -0.20
+      - note: Virtual, upright, and diminished to a fifth of the object's height.
 ```
 
 ---

@@ -40,7 +40,7 @@ questions:
     from: "2023"
     working:
       - math: \sin\theta_c = \dfrac{n_2}{n_1} = \dfrac{1.00}{2.00} = 0.500
-        note: A show that answer states the substitution before the angle it produces.
+        note: A "show that" answer states the substitution before the angle it produces.
       - math: \theta_c = 30°
   - ask: State whether the critical angle for a glass-air boundary changes as the angle of incidence changes, and explain your answer.
     grade: achieved

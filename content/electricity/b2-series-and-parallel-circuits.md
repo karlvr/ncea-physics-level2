@@ -8,7 +8,7 @@ B1 gave the relationship between voltage, current and resistance for one compone
 
 ## Series circuits
 
-Resistors in **series** sit one after another in a single loop, so there is only one path for charge to follow. Every charge that leaves the source passes through every resistor in turn, and none of it can peel off anywhere else — so the rate at which charge passes any point in the loop, the current, is the same at every point. Current is not a fluid that a resistor uses up; a resistor converts the energy the charge carries, not the charge itself, and the charge flows on unchanged in number per second. An answer that treats current as smaller after a resistor earns nothing: the 2024 report names exactly this as a Not Achieved response, candidates who *"stated that current was used up in series."*
+Resistors in **series** sit one after another in a single loop, so there is only one path for charge to follow. Every charge that leaves the source passes through every resistor in turn, and none of it can leave the loop anywhere else — so the rate at which charge passes any point in the loop, the current, is the same at every point. Current is not a fluid that a resistor uses up; a resistor converts the energy the charge carries, not the charge itself, and the charge flows on unchanged in number per second. An answer that treats current as smaller after a resistor earns nothing: the 2024 report names exactly this as a Not Achieved response, candidates who *"stated that current was used up in series."*
 
 Voltage is energy per charge, $V = \dfrac{\Delta E}{q}$. Each charge gives up some of its energy at each resistor it passes through, and by the time it returns to the source it has given up all the energy the source gave it — so the voltages across the resistors add up to the source voltage. Combining that with the same current $I$ at every resistor gives the resource sheet's rule for combining them:
 
@@ -201,7 +201,7 @@ questions:
     from: "2023"
     working:
       - math: \dfrac{1}{R_P} = \dfrac{1}{12} + \dfrac{1}{4.0} = \dfrac{1}{12} + \dfrac{3}{12} = \dfrac{4}{12}
-        note: A show that answer must show the two fractions added, not just the resistance that results.
+        note: A "show that" answer must show the two fractions added, not just the resistance that results.
       - math: R_P = 3.0\ \Omega
       - math: R_T = 5.0 + 3.0 = 8.0\ \Omega
       - math: I = \dfrac{V}{R_T} = \dfrac{16}{8.0} = 2.0\ \text{A}
