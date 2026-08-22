@@ -33,6 +33,24 @@ export interface GraphCurve {
   readonly domain?: readonly [number, number]
 }
 
+/**
+ * One straight line in a sketch, between two stated points: a ray of light, a
+ * force or velocity vector, or a construction line a polynomial cannot draw —
+ * a vertical, or the arm of an angle.
+ */
+export interface GraphSegment {
+  /** One end, as `[x, y]`. An arrow, if drawn, points away from this end. */
+  readonly from: readonly [number, number]
+  /** The other end, as `[x, y]`. */
+  readonly to: readonly [number, number]
+  /** Draw an arrowhead at the `to` end, making the segment a ray or a vector. */
+  readonly arrow?: boolean
+  /** Label, set in plain text beside the segment's midpoint. */
+  readonly label?: string
+  readonly color?: Highlight
+  readonly dashed?: boolean
+}
+
 /** One marked point in a sketch. */
 export interface GraphPoint {
   /** The point, as `[x, y]`. */
@@ -45,16 +63,18 @@ export interface GraphPoint {
 }
 
 /**
- * A sketch: polynomial curves over a stated domain, with marked points. Drawn
- * the way an examination expects a sketch to be drawn — shape, intercepts and
- * turning points, with numbers on the axes only where they say something.
+ * A sketch: polynomial curves and straight segments over a stated domain, with
+ * marked points. Drawn the way an examination expects a sketch to be drawn —
+ * shape, intercepts and turning points, with numbers on the axes only where
+ * they say something.
  */
 export interface Graph {
   /** The x-interval the sketch covers. */
   readonly domain: readonly [number, number]
-  /** The y-interval shown. Derived from the curves when omitted. */
+  /** The y-interval shown. Derived from the curves and segments when omitted. */
   readonly range?: readonly [number, number]
   readonly curves?: readonly GraphCurve[]
+  readonly segments?: readonly GraphSegment[]
   readonly points?: readonly GraphPoint[]
   /** Values marked on each axis. Unmarked axes carry only their arrowheads. */
   readonly xticks?: readonly number[]

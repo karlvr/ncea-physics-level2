@@ -608,6 +608,31 @@ main {
 .sketch .sketch-label.c-c { fill: var(--c-c); }
 .sketch .sketch-label.c-d { fill: var(--c-d); }
 
+.sketch-segment {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.sketch-segment.is-dashed {
+  stroke-dasharray: 6 5;
+}
+
+.sketch-segment.c-a { stroke: var(--c-a); }
+.sketch-segment.c-b { stroke: var(--c-b); }
+.sketch-segment.c-c { stroke: var(--c-c); }
+.sketch-segment.c-d { stroke: var(--c-d); }
+
+.sketch-arrowhead {
+  fill: var(--ink);
+}
+
+.sketch-arrowhead.c-a { fill: var(--c-a); }
+.sketch-arrowhead.c-b { fill: var(--c-b); }
+.sketch-arrowhead.c-c { fill: var(--c-c); }
+.sketch-arrowhead.c-d { fill: var(--c-d); }
+
 .worked-controls {
   display: flex;
   align-items: center;
@@ -1048,3 +1073,4 @@ h4.sheet-heading {
     padding: 0.5rem 0;
   }
 }
+

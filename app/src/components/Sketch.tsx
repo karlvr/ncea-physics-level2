@@ -1,15 +1,16 @@
 /**
- * A sketch graph: polynomial curves drawn over a stated domain, with axes,
- * marked points and axis numbers where they say something.
+ * A sketch graph: polynomial curves and straight segments drawn over a stated
+ * domain, with axes, marked points and axis numbers where they say something.
  *
  * Use this for the graphs an examination expects to be sketched rather than
  * plotted — shape, intercepts and turning points matter; scale does not, so
- * axes carry numbers only where a value is worth reading. Curves take their
- * colours from the same palette as the `\ca`–`\cd` highlight macros, so a
- * curve can be matched to the expression it came from.
+ * axes carry numbers only where a value is worth reading. Segments carry an
+ * optional arrowhead, which is how rays and vectors are drawn. Curves and
+ * segments take their colours from the same palette as the `\ca`–`\cd`
+ * highlight macros, so a line can be matched to the expression it came from.
  */
 import { useId } from 'react'
-import type { Graph, GraphCurve } from '../lesson-body'
+import type { Graph, GraphCurve, GraphSegment } from '../lesson-body'
 
 const W = 360
 const H = 270
@@ -42,6 +43,10 @@ function rangeOf(graph: Graph): readonly [number, number] {
       low = Math.min(low, y)
       high = Math.max(high, y)
     }
+  }
+  for (const segment of graph.segments ?? []) {
+    low = Math.min(low, segment.from[1], segment.to[1])
+    high = Math.max(high, segment.from[1], segment.to[1])
   }
   for (const point of graph.points ?? []) {
     low = Math.min(low, point.at[1])
@@ -84,6 +89,31 @@ export function Sketch({ graph }: { graph: Graph }) {
     const at = curve.labelAt ?? c0 + (c1 - c0) * 0.88
     const x = Math.min(Math.max(at, c0), c1)
     return { x: sx(x) + 6, y: sy(value(curve.poly, x)) - 8 }
+  }
+
+  /**
+   * A segment on screen: the line, drawn short of an arrowed end so the cap
+   * does not poke past the tip, and the arrowhead's corners.
+   */
+  const segmentShape = (segment: GraphSegment) => {
+    const x1 = sx(segment.from[0])
+    const y1 = sy(segment.from[1])
+    const x2 = sx(segment.to[0])
+    const y2 = sy(segment.to[1])
+    const length = Math.hypot(x2 - x1, y2 - y1) || 1
+    const ux = (x2 - x1) / length
+    const uy = (y2 - y1) / length
+    const reach = 9
+    const flare = 3.5
+    const bx = x2 - ux * reach
+    const by = y2 - uy * reach
+    return {
+      line: segment.arrow
+        ? { x1, y1, x2: x2 - ux * reach * 0.6, y2: y2 - uy * reach * 0.6 }
+        : { x1, y1, x2, y2 },
+      head: `${x2},${y2} ${bx - uy * flare},${by + ux * flare} ${bx + uy * flare},${by - ux * flare}`,
+      middle: { x: (x1 + x2) / 2 + 6, y: (y1 + y2) / 2 - 6 },
+    }
   }
 
   return (
@@ -182,6 +212,31 @@ export function Sketch({ graph }: { graph: Graph }) {
           />
         ))}
       </g>
+
+      {(graph.segments ?? []).map((segment, index) => {
+        const shape = segmentShape(segment)
+        const colour = segment.color ? ` c-${segment.color}` : ''
+        return (
+          <g key={index}>
+            <line
+              className={`sketch-segment${colour}${segment.dashed ? ' is-dashed' : ''}`}
+              {...shape.line}
+            />
+            {segment.arrow && (
+              <polygon className={`sketch-arrowhead${colour}`} points={shape.head} />
+            )}
+            {segment.label && (
+              <text
+                className={`sketch-label${colour}`}
+                x={shape.middle.x}
+                y={shape.middle.y}
+              >
+                {segment.label}
+              </text>
+            )}
+          </g>
+        )
+      })}
 
       {(graph.points ?? []).map((point, index) => {
         const [px, py] = point.at

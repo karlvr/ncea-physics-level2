@@ -109,7 +109,7 @@ const isInterval = (pair) =>
 
 /**
  * Validates the shape of a sketch: intervals ordered, polynomials numeric,
- * points in coordinate pairs. Labels are plain text — notation would arrive in
+ * segments and points in coordinate pairs. Labels are plain text — notation would arrive in
  * the browser as its own source, so a `$` in one is reported here.
  */
 function checkGraph(graph, where) {
@@ -131,6 +131,21 @@ function checkGraph(graph, where) {
       problems.push(`${at}: domain must be [low, high]`)
     }
     if (typeof curve?.label === 'string' && curve.label.includes('$')) {
+      problems.push(`${at}: labels are plain text, not notation`)
+    }
+  }
+  for (const [index, segment] of (graph.segments ?? []).entries()) {
+    const at = `${where} segment ${index + 1}`
+    for (const end of ['from', 'to']) {
+      const pair = segment?.[end]
+      if (!Array.isArray(pair) || pair.length !== 2 || pair.some((n) => typeof n !== 'number')) {
+        problems.push(`${at}: ${end} must be [x, y]`)
+      }
+    }
+    if (segment?.color !== undefined && !HIGHLIGHTS.includes(segment.color)) {
+      problems.push(`${at}: color must be one of ${HIGHLIGHTS.join(', ')}`)
+    }
+    if (typeof segment?.label === 'string' && segment.label.includes('$')) {
       problems.push(`${at}: labels are plain text, not notation`)
     }
   }

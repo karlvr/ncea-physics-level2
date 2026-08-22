@@ -112,8 +112,9 @@ steps:
 | Field | Meaning |
 |---|---|
 | `domain` | The x-interval the sketch covers, as `[low, high]`. Required. |
-| `range` | The y-interval shown. Derived from the curves when omitted. |
+| `range` | The y-interval shown. Derived from the curves and segments when omitted. |
 | `curves` | Each has `poly`, the polynomial's coefficients highest power first — `[1, 0, -3]` is $x^2-3$ — and optionally `color` (`a`–`d`, the highlight palette), `label`, `labelAt` (the x to set the label at), `dashed`, and its own `domain`. |
+| `segments` | Straight lines between stated points. Each has `from: [x, y]` and `to: [x, y]`, and optionally `arrow` (an arrowhead at the `to` end — a ray or a vector), `label`, `color` and `dashed`. This is how anything a polynomial cannot draw is drawn: verticals, rays of light, force and velocity vectors. |
 | `points` | Each has `at: [x, y]`, and optionally `label`, `color`, and `guides`, which draws dashed lines from the point to each axis. |
 | `xticks`, `yticks` | Values marked on an axis. An unmarked axis carries only its arrowhead. |
 | `xlabel`, `ylabel` | Axis labels, where the context names them something other than `x` and `y`. |
