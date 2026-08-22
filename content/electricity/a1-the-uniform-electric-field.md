@@ -141,7 +141,7 @@ steps:
   - math: F = 1.2 \times 10^{-3}\ \text{N}
 ```
 
-The direction depends on the sign of the charge, not on the field alone. A positive charge feels a force in the same direction as the field — from the positive plate towards the negative one. A negative charge feels the reverse: a force back towards the positive plate, against the field's own direction.
+The direction depends on the sign of the charge, not on the field alone. A positive charge feels a force in the same direction as the field — from the positive plate towards the negative one. A negative charge feels the reverse: a force back towards the positive plate, against the field's own direction. An object with no charge feels no force at all, however strong the field: $F = Eq$ with $q = 0$ is zero. The 2025 report's Not Achieved list includes candidates who *stated that an object with no charge experienced an electrostatic force when in a uniform electric field*.
 
 Field strength and force on a charge answer two separate questions — what the field is, and what it does to something placed inside it — and a problem that gives only a voltage and a charge is really asking both in sequence.
 
@@ -157,6 +157,10 @@ questions:
     grade: achieved
     working:
       - note: From right to left, opposite the field, because the charge is negative.
+  - ask: A speck of dust carrying no charge drifts between the plates. State the electric force on it, and explain.
+    grade: achieved
+    working:
+      - note: Zero — $F = Eq$, and with $q = 0$ the field has nothing to push on, however strong it is.
   - ask: Two plates $0.40\ \text{m}$ apart are connected to a $120\ \text{V}$ supply. Calculate the force on a charge of $5.0 \times 10^{-9}\ \text{C}$ placed between them.
     grade: merit
     working:

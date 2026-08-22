@@ -18,6 +18,8 @@ The sign of $m$ always matches $d_i$'s, and orientation follows from real or vir
 
 An image forms where two rays leaving the same point on the object meet again, and three rays are simple enough to trace by eye: one parallel to the axis, which a converging lens bends through the focal point on the far side and a diverging lens bends as if it had come from the focal point on the near side; one aimed at the centre of the lens, which passes through undeviated; and one through the near focal point of a converging lens, or aimed at the far focal point of a diverging lens, which the lens bends parallel to the axis. Any two of the three fix the image, and every diagram below uses the same two: the parallel ray and the central ray.
 
+Every ray here continues through the lens and onward — nothing returns the way it came, which is exactly where a lens diagram differs from B3's mirror diagrams. The 2024 report puts candidates who *could draw ray diagrams for lenses and mirrors correctly and not mix up the two* on its Merit list; the mixing it describes is drawing a lens's rays bouncing back, or a mirror's passing through.
+
 ---
 
 ## The object outside the focal length
