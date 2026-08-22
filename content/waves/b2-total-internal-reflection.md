@@ -112,7 +112,7 @@ Total internal reflection is not partial reflection grown larger. Once the angle
 ```practice
 caption: conditions for total internal reflection
 questions:
-  - ask: A ray of light inside a glass block increasingly steepens its angle of incidence at the glass-air boundary. Past a certain angle, the ray no longer crosses into the air at all — it bounces off the inner surface completely. Name the phenomenon, and describe the two conditions needed for it to occur.
+  - ask: A ray of light inside a glass block meets the glass-air boundary at a steadily increasing angle of incidence. Past a certain angle, the ray no longer crosses into the air at all — it reflects completely off the inner surface. Name the phenomenon, and describe the two conditions needed for it to occur.
     grade: merit
     from: "2025"
     working:
@@ -161,8 +161,6 @@ questions:
 ---
 
 ## Practice
-
-Work these on paper before revealing anything. They are ordered easiest first, and the band each one is pitched at is the band the marker would award for doing it well.
 
 ```practice
 questions:

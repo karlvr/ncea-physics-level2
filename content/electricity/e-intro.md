@@ -21,7 +21,7 @@ The definitions decide the units, and they decide most of the relationships too 
 
 ## Direction is half the answer
 
-Electric fields point from positive to negative; conventional current flows from the positive terminal; the force on a wire in a magnetic field is perpendicular to both. The reports return to direction every year: candidates who *did not provide directions to accompany calculations when asked for them*, who *drew electric field lines from negative to positive*, who *incorrectly applied right hand rules to determine direction* — all on the Not Achieved lists of 2024 and 2025. Where a question asks for a direction, the direction is marked.
+Electric fields point from positive to negative; conventional current flows from the positive terminal; the force on a wire in a magnetic field is perpendicular to both. The reports return to direction every year: the 2025 Not Achieved list includes candidates who *drew electric field lines from negative to positive* and who *did not provide directions to accompany calculations when asked for them*, and both years' lists include candidates who *incorrectly applied right hand rules to determine direction*. Where a question asks for a direction, the direction is marked.
 
 ---
 
@@ -41,9 +41,9 @@ Six credits, **external** — sat in the November exam. Three questions: in rece
 
 > Habits the reports name:
 >
-> - **State the formula, show the substitution, then calculate.** Named in the 2024 and 2025 commentaries as what earns partial credit when arithmetic slips. Its opposite is also named: *numbers and calculations everywhere with no indication what they were calculating*.
+> - **State the formula, show the substitution, then calculate.** Named in the 2024 and 2025 commentaries as what earns partial credit when arithmetic slips. Its opposite is on both years' Not Achieved lists: candidates who *wrote numbers and calculations everywhere with no indication what they were calculating*.
 > - **Powers of ten.** Use the calculator's exponent key for scientific notation, and write the answer as $2.6 \times 10^{-4}$, never as the calculator's `2.6E-04`. Both instructions are the examiner's own.
-> - **Convert units before calculating.** Millimetres to metres, minutes to seconds, centimetres to metres — converting first appears on the Merit and Excellence lists in both years.
+> - **Convert units before calculating.** Millimetres to metres, minutes to seconds, centimetres to metres — converting first is named in the Merit and Excellence lists across 2024 and 2025.
 > - **When something in a circuit changes, other things change too.** The belief that all other quantities stay the same is on the Not Achieved list in both years. The circuits lessons build the habit of tracking what a change does, in order.
 > - **Answer every bullet point.** The 2025 commentary asks candidates to answer all parts of a question, particularly where it is separated into bullet points.
 

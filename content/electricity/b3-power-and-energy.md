@@ -2,7 +2,7 @@
 
 ---
 
-B2 solved a combined circuit by collapsing its parallel section to one resistance, finding the total current, and walking the voltages back out to every component. B3 asks what those currents and voltages cost: the rate each component converts electrical energy, which is power — the quantity brightness names, and the one that decides who gets brighter and who gets dimmer when a lamp blows or a switch opens.
+B2 solved a combined circuit by collapsing its parallel section to one resistance, finding the total current, and walking the voltages back out to every component. B3 asks what those currents and voltages cost: the rate each component converts electrical energy, which is power — the quantity brightness names, and the one that decides which lamp gets brighter and which dimmer when a lamp blows or a switch opens.
 
 ---
 
@@ -132,27 +132,25 @@ questions:
       - math: R = \dfrac{V^2}{P} = \dfrac{12^2}{24} = 6.0\ \Omega
 ```
 
-A lamp's rating is the power it converts at one particular voltage. Run it at a different voltage, and its power changes with it — which is exactly what a fault or a failed neighbour does to every remaining component in a circuit.
+A lamp's rating is the power it converts at one particular voltage. Run it at a different voltage, and its power changes with it — which is exactly what a fault elsewhere in the circuit does to every remaining component.
 
 ---
 
 ## When a lamp blows or a switch opens
 
-An explanation question about a lamp blowing or a switch opening is answered in a fixed order: name what the supply voltage fixes, find what the change does to the total resistance, then to the current, then to each remaining component's own power. The 2024 report names a mistake the 2025 report repeats word for word: candidates "thought that if a component in a circuit changed that all other quantities remained unchanged." Working through the order above is what rules that out — each quantity is found from the one before it, never assumed. The same two reports single out the candidates who get furthest as the ones who "started by correctly stating what happened to the total resistance of a circuit when a component in a circuit was changed" — the second step in the order, taken first.
+An explanation question about a lamp blowing or a switch opening is answered in a fixed order: name what the supply voltage fixes, find what the change does to the total resistance, then to the current, then to each remaining component's own power. The 2024 report names a mistake the 2025 report repeats word for word: candidates "thought that if a component in a circuit changed that all other quantities remained unchanged." Working through the order above is what rules that out — each quantity is found from the one before it, never assumed. Both reports' Merit lists name the candidates who "started by correctly stating what happened to the total resistance of a circuit when a component in a circuit was changed" — the second step in the order, taken first.
 
 In a series circuit every component shares one current, so a change to one resistance changes the total, and the current everywhere with it.
 
 ```figure
 caption: A lamp's resistance drops, in series
 steps:
-  - math: V\ \textsf{is fixed}
-    note: Nothing in the circuit can change what the supply itself provides.
-  - math: R_T\ \textsf{decreases}
-    note: The faulty lamp's resistance drops, and the series total is the sum of every resistance, so the total drops too.
-  - math: I = \dfrac{V}{R_T} \implies I\ \textsf{increases}
-    note: The fixed voltage over a smaller total resistance drives more current everywhere around the one loop.
-  - math: P = I^2R \implies P\ \textsf{increases for the other lamp}
-    note: Its own resistance has not changed, so the larger current alone raises its power — it is brighter.
+  - note: The supply voltage $V$ is fixed — nothing in the circuit can change what the supply itself provides.
+  - note: The total resistance $R_T$ decreases — the faulty lamp's resistance drops, and the series total is the sum of every resistance.
+  - math: I = \dfrac{V}{R_T}
+    note: The fixed voltage over a smaller total resistance drives more current everywhere around the one loop — the current increases.
+  - math: P = I^2R
+    note: The other lamp's own resistance has not changed, so the larger current alone raises its power — it is brighter.
 ```
 
 In a parallel section fed through a resistor in series with the source — B2's named shape — losing a branch changes the parallel section's own resistance, and everything downstream of that follows.
@@ -160,17 +158,16 @@ In a parallel section fed through a resistor in series with the source — B2's 
 ```figure
 caption: A lamp fails open, in a parallel section
 steps:
-  - math: V\ \textsf{is fixed}
-  - math: R_T\ \textsf{increases}
-    note: One branch of the parallel section opens, raising that section's own resistance, and the total resistance with it.
-  - math: I = \dfrac{V}{R_T} \implies I\ \textsf{decreases}
-    note: Less current is drawn from the supply overall.
-  - math: V_R = IR \implies V_R\ \textsf{decreases}
-    note: A smaller current means a smaller drop across the series resistor.
-  - math: V_P = V - V_R \implies V_P\ \textsf{increases}
-    note: Whatever the resistor no longer takes is left for the parallel section.
-  - math: P = \dfrac{V_P^2}{R} \implies P\ \textsf{increases for the remaining lamp}
-    note: Its own resistance is unchanged, so the larger voltage alone raises its power — brighter.
+  - note: The supply voltage $V$ is fixed — nothing in the circuit can change it.
+  - note: The total resistance $R_T$ increases — one branch of the parallel section opens, raising that section's own resistance, and the total resistance with it.
+  - math: I = \dfrac{V}{R_T}
+    note: The fixed voltage over a larger total resistance means less current is drawn from the supply overall.
+  - math: V_R = IR
+    note: A smaller current means a smaller voltage across the series resistor.
+  - math: V_P = V - V_R
+    note: Whatever the series resistor no longer takes is left for the parallel section — its voltage increases.
+  - math: P = \dfrac{V_P^2}{R}
+    note: The remaining lamp's own resistance is unchanged, so the larger voltage alone raises its power — brighter.
 ```
 
 A component wired directly across the supply, with nothing else in series to take a share of it, behaves differently again.
@@ -178,19 +175,16 @@ A component wired directly across the supply, with nothing else in series to tak
 ```figure
 caption: A lamp fails open, directly across the supply
 steps:
-  - math: V\ \textsf{is fixed, and every branch is connected directly across it}
-    note: With nothing else in series, each branch's own voltage is the supply voltage itself.
-  - math: R_T\ \textsf{increases}
-    note: One branch opens, removing a path, so the combined resistance of what remains is larger.
-  - math: I = \dfrac{V}{R_T} \implies I\ \textsf{decreases}
-    note: Less total current is drawn from the supply.
-  - math: V_{other}\ \textsf{unchanged} \qquad R_{other}\ \textsf{unchanged}
-    note: The surviving branch is still connected across the same fixed voltage, and its own resistance has not changed.
-  - math: P = \dfrac{V_{other}^2}{R_{other}} \implies P\ \textsf{unchanged}
-    note: Neither quantity in its own power changed, so its brightness does not either — only the total current drawn from the supply fell.
+  - note: The supply voltage $V$ is fixed, and every branch is connected directly across it — with nothing else in series, each branch's own voltage is the supply voltage itself.
+  - note: The total resistance $R_T$ increases — one branch opens, removing a path, so the combined resistance of what remains is larger.
+  - math: I = \dfrac{V}{R_T}
+    note: The fixed voltage over a larger total resistance means less total current is drawn from the supply.
+  - note: The surviving branch is still connected across the same fixed voltage, and its own resistance has not changed.
+  - math: P = \dfrac{V_{other}^2}{R_{other}}
+    note: Neither quantity in the surviving branch's own power changed, so its brightness does not either — only the total current drawn from the supply fell.
 ```
 
-The three cases share their first two steps and part company at the third. In series, every component shares the one current, so a change anywhere changes the current everywhere. In a parallel section behind a shared series resistor, the components share a voltage that itself depends on the total current, so it moves when a branch fails. Only a branch wired directly across a supply that nothing else shares keeps its own voltage, and its own power, untouched by what happens elsewhere in the circuit.
+The three cases share their first two steps and differ at the third. In series, every component shares the one current, so a change anywhere changes the current everywhere. In a parallel section behind a shared series resistor, the components share a voltage that itself depends on the total current, so it moves when a branch fails. Only a branch wired directly across a supply that nothing else shares keeps its own voltage, and its own power, untouched by what happens elsewhere in the circuit.
 
 ```practice
 caption: what changes and what does not
@@ -203,25 +197,23 @@ questions:
   - ask: A resistor of resistance $R$ is connected in series with a lamp, across a supply of fixed voltage. The lamp is replaced with one of smaller resistance. Use physics principles to explain what happens to the power converted in the resistor.
     grade: merit
     working:
-      - math: R_T\ \textsf{decreases}
-        note: The lamp's own resistance is smaller, and the series total is the sum of both.
-      - math: I = \dfrac{V}{R_T} \implies I\ \textsf{increases}
+      - note: The total resistance $R_T$ decreases — the new lamp's own resistance is smaller, and the series total is the sum of both.
+      - math: I = \dfrac{V}{R_T}
         note: The supply voltage is fixed, so a smaller total resistance drives more current around the loop.
-      - math: P = I^2R \implies P\ \textsf{increases in the resistor}
+      - math: P = I^2R
         note: The resistor's own resistance has not changed, so the larger current alone raises the power it converts.
   - ask: A dimmer resistor is connected in series with two identical headlamps that are connected in parallel with each other, across a ute's $12\ \text{V}$ battery. One headlamp fails and stops working. Use physics principles to explain what happens to the brightness of the other headlamp.
     grade: excellence
     from: "2024"
     working:
-      - math: R_T\ \textsf{increases}
-        note: One parallel branch is lost, so the parallel section's own resistance rises, and the total resistance rises with it.
-      - math: I = \dfrac{V}{R_T} \implies I\ \textsf{decreases}
+      - note: The total resistance $R_T$ increases — one parallel branch is lost, so the parallel section's own resistance rises, and the total resistance rises with it.
+      - math: I = \dfrac{V}{R_T}
         note: The battery voltage is fixed, so a larger total resistance draws less current overall.
-      - math: V_{dimmer} = IR \implies V_{dimmer}\ \textsf{decreases}
-        note: Less current means a smaller drop across the dimmer resistor.
-      - math: V_{lamp} = V - V_{dimmer} \implies V_{lamp}\ \textsf{increases}
-        note: What the dimmer resistor no longer takes is left for the remaining headlamp.
-      - math: P = \dfrac{V_{lamp}^2}{R} \implies P\ \textsf{increases}
+      - math: V_{dimmer} = IR
+        note: Less current means a smaller voltage across the dimmer resistor.
+      - math: V_{lamp} = V - V_{dimmer}
+        note: What the dimmer resistor no longer takes is left for the remaining headlamp, so its voltage increases.
+      - math: P = \dfrac{V_{lamp}^2}{R}
         note: The headlamp's own resistance is unchanged, so the larger voltage alone raises its power — it is brighter.
 ```
 
@@ -257,11 +249,10 @@ questions:
   - ask: A bach's veranda lighting has two lamps connected in parallel with each other, and this parallel pair connected in series with a single switch to the battery. Explain what happens to the lamps when the switch is opened.
     grade: merit
     working:
-      - math: \textsf{switch open} \implies \textsf{circuit broken}
-        note: The switch is in series with the whole lighting circuit, not with just one lamp.
-      - math: I = 0\ \textsf{everywhere in the circuit}
-        note: No closed path means no current, in every branch at once.
-      - math: \textsf{both lamps go out}
+      - note: Opening the switch breaks the circuit — the switch is in series with the whole lighting circuit, not with just one lamp.
+      - math: I = 0
+        note: No closed path means no current everywhere in the circuit, in every branch at once.
+      - note: Both lamps go out.
   - ask: A $12\ \Omega$ resistor and a $6.0\ \Omega$ resistor are connected in parallel with each other. This parallel pair is connected in series with a $5.0\ \Omega$ resistor and an $18\ \text{V}$ supply. Calculate the energy converted to heat by the $5.0\ \Omega$ resistor in $3.0$ minutes.
     grade: excellence
     from: "2023"
@@ -278,14 +269,12 @@ questions:
     grade: excellence
     from: "2025"
     working:
-      - math: R_T\ \textsf{increases}
-        note: Losing the lamp's branch removes a path for current, so the combined resistance of the two components rises.
-      - math: I = \dfrac{V}{R_T} \implies I\ \textsf{decreases}
+      - note: The total resistance $R_T$ increases — losing the lamp's branch removes a path for current, so the combined resistance rises.
+      - math: I = \dfrac{V}{R_T}
         note: The mains voltage is fixed, so a larger combined resistance draws less total current from the supply.
-      - math: V_{heater}\ \textsf{unchanged} \qquad R_{heater}\ \textsf{unchanged}
-        note: The heater is still connected directly across the same $230\ \text{V}$ supply, with nothing else in series to take a share of it.
-      - math: P = \dfrac{V_{heater}^2}{R_{heater}} \implies P\ \textsf{unchanged for the heater}
-        note: The current drawn from the supply falls, but the heater itself keeps converting energy at the same rate.
+      - note: The heater's own voltage and resistance are unchanged — it is still connected directly across the same $230\ \text{V}$ supply, with nothing else in series to take a share of it.
+      - math: P = \dfrac{V_{heater}^2}{R_{heater}}
+        note: Neither quantity in the heater's own power changed, so the heater keeps converting energy at the same rate, even as the total current falls.
 ```
 
 ---

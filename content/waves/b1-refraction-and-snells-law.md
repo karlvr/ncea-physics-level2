@@ -21,13 +21,12 @@ questions:
     working:
       - math: n_{acrylic} = 1.4
         note: A refractive index greater than air's means the wave travels more slowly in the medium than it does in air.
-      - math: \textsf{light travels more slowly in the acrylic than in air}
+      - note: Light travels more slowly in the acrylic than it does in air.
   - ask: Explain why a medium with a refractive index of $2.4$ is described as optically denser than a medium with a refractive index of $1.5$.
     grade: achieved
     working:
-      - math: \textsf{the larger refractive index means the slower wave speed}
-      - math: \textsf{light travels more slowly in the medium of index } 2.4 \textsf{ than in the medium of index } 1.5
-        note: Optically denser names the slower medium, independent of the two materials' physical densities.
+      - note: The larger refractive index means the slower wave speed.
+      - note: Light travels more slowly in the medium of index $2.4$ than in the medium of index $1.5$ — optically denser names the slower medium, independent of the two materials' physical densities.
 ```
 
 The refractive index is a comparison between two media. Snell's law is what that comparison buys: an exact angle, wherever the boundary is met.
@@ -51,22 +50,28 @@ steps:
   - graph:
       domain: [-1, 5]
       segments:
+        - from: [-1, 0]
+          to: [5, 0]
+          label: boundary
         - from: [2, -2.4]
           to: [2, 2.4]
           dashed: true
+          label: normal
         - from: [0.2, 2.4]
           to: [2, 0]
           arrow: true
           label: incident ray
-      xlabel: boundary
-      ylabel: normal
     note: A ray travels through a medium and meets the boundary of a denser medium.
   - graph:
       domain: [-1, 5]
       segments:
+        - from: [-1, 0]
+          to: [5, 0]
+          label: boundary
         - from: [2, -2.4]
           to: [2, 2.4]
           dashed: true
+          label: normal
         - from: [0.2, 2.4]
           to: [2, 0]
           arrow: true
@@ -75,9 +80,7 @@ steps:
           to: [2.9, -2.3]
           arrow: true
           label: refracted ray
-      xlabel: boundary
-      ylabel: normal
-    note: Entering the denser medium the wave slows, and the ray bends toward the normal — the refracted ray sits at a smaller angle from the dashed line than the incident ray does.
+    note: Entering the denser medium the wave slows, and the ray bends toward the normal — the refracted ray sits at a smaller angle from the normal than the incident ray does.
 ```
 
 ```figure
@@ -86,22 +89,28 @@ steps:
   - graph:
       domain: [-1, 5]
       segments:
+        - from: [-1, 0]
+          to: [5, 0]
+          label: boundary
         - from: [2, -2.4]
           to: [2, 2.4]
           dashed: true
+          label: normal
         - from: [1.5, 2.4]
           to: [2, 0]
           arrow: true
           label: incident ray
-      xlabel: boundary
-      ylabel: normal
     note: A ray travels through a denser medium and meets the boundary of a less dense one.
   - graph:
       domain: [-1, 5]
       segments:
+        - from: [-1, 0]
+          to: [5, 0]
+          label: boundary
         - from: [2, -2.4]
           to: [2, 2.4]
           dashed: true
+          label: normal
         - from: [1.5, 2.4]
           to: [2, 0]
           arrow: true
@@ -110,9 +119,7 @@ steps:
           to: [3.4, -2.0]
           arrow: true
           label: refracted ray
-      xlabel: boundary
-      ylabel: normal
-    note: Leaving the denser medium the wave speeds up, and the ray bends away from the normal — the refracted ray sits at a larger angle from the dashed line than the incident ray does.
+    note: Leaving the denser medium the wave speeds up, and the ray bends away from the normal — the refracted ray sits at a larger angle from the normal than the incident ray does.
 ```
 
 Snell's law gives the reason. If the second medium is denser, $n_2$ is larger, so $\sin\theta_2$ has to be smaller than $\sin\theta_1$ for the equation to stay balanced — the ray bends toward the normal. Leaving a denser medium, $n_2$ is smaller, and $\sin\theta_2$ grows — the ray bends away. Both are the same equation, read for whichever side has the larger index.
@@ -143,10 +150,8 @@ questions:
   - ask: A ray of light passes from a sheet of glass ($n = 1.50$) into air. State whether the ray bends toward or away from the normal, and explain why.
     grade: merit
     working:
-      - math: \textsf{leaving glass for air, the wave speeds up}
-        note: Name the principle — the change in speed is what bends the ray.
-      - math: \textsf{the ray bends away from the normal}
-        note: A larger speed in the second medium means a larger $\sin\theta_2$, and so a larger angle, by Snell's law.
+      - note: Leaving glass for air, the wave speeds up — the change in speed is what bends the ray.
+      - note: The ray bends away from the normal — a larger speed in the second medium means a larger $\sin\theta_2$, and so a larger angle, by Snell's law.
   - ask: A ray of light in air strikes a block of an unknown material at $55°$ from the normal and refracts to $30°$. Find the refractive index of the material.
     grade: merit
     working:
@@ -161,7 +166,7 @@ Snell's law fixes the angle exactly. The speed and the wavelength a ray carries 
 
 ## Speed and wavelength across a boundary
 
-The resource sheet gives a second relationship alongside Snell's law, tying the same two refractive indices to the speed and the wavelength either side of the boundary. The refractive index ratio and the speed ratio run opposite ways. It is tempting to write $n_1/n_2 = v_1/v_2$, matching the subscripts straight across, but the medium with the larger refractive index has the smaller speed, so the ratio has to flip — $n_1/n_2 = v_2/v_1$. The wavelength ratio follows the speed ratio exactly, because frequency never changes at a boundary and $v = f\lambda$: a slower wave has a shorter wavelength at the same frequency.
+The resource sheet gives a second relationship alongside Snell's law, tying the same two refractive indices to the speed and the wavelength either side of the boundary. The refractive index ratio and the speed ratio run opposite ways. Matching the subscripts straight across — $n_1/n_2 = v_1/v_2$ — is the standard error: the medium with the larger refractive index has the smaller speed, so the ratio has to flip, $n_1/n_2 = v_2/v_1$. The wavelength ratio follows the speed ratio exactly, because frequency never changes at a boundary and $v = f\lambda$: a slower wave has a shorter wavelength at the same frequency.
 
 ```figure
 caption: The ratio form
@@ -202,8 +207,7 @@ questions:
     working:
       - math: \dfrac{1.4}{1.00} = \dfrac{3.00 \times 10^8}{v_{acrylic}}
       - math: v_{acrylic} = 2.1 \times 10^8\ \text{m s}^{-1}
-      - math: \textsf{the light slows on entering the acrylic, which is why the ray bends at the boundary}
-        note: The consequence, stated in words, completes the explanation.
+      - note: The light slows on entering the acrylic, and the change of speed at the boundary is what bends the ray.
 ```
 
 Every quantity a boundary changes now has a route to a number: the angle from Snell's law, the speed and wavelength from the ratio that crosses against it.
@@ -224,7 +228,7 @@ questions:
   - ask: Light passes from a swimming pool's water into the air above it. State whether the ray bends toward or away from the normal.
     grade: achieved
     working:
-      - math: \textsf{the ray bends away from the normal}
+      - note: The ray bends away from the normal — leaving the denser medium, the wave speeds up.
   - ask: A ray of light inside the acrylic viewing panel of an aquarium tank strikes the outer surface at $20°$ from the normal and refracts into the air at $33°$. Find the refractive index of the acrylic.
     grade: merit
     working:
@@ -246,9 +250,8 @@ questions:
       - math: n_{diamond} > n_{glass}
         note: Diamond's refractive index is the larger of the two, so light travels more slowly in diamond than in glass.
       - math: n_{glass}\sin\theta_1 = n_{diamond}\sin\theta_2
-      - math: \therefore\ \sin\theta_2 \textsf{ is smaller than } \sin\theta_1
-        note: The larger index on the diamond side of the equation forces the smaller sine, and so the smaller angle.
-      - math: \textsf{the ray bends toward the normal entering the diamond}
+      - note: The larger index on the diamond side of the equation forces $\sin\theta_2$ smaller than $\sin\theta_1$, and so the smaller angle.
+      - note: The ray bends toward the normal entering the diamond.
   - ask: A swimmer's underwater torch shines up towards the surface of a lake at $32°$ from the normal. The speed of light in the lake water is $2.26 \times 10^8\ \text{m s}^{-1}$ and in air is $3.00 \times 10^8\ \text{m s}^{-1}$. Calculate the angle at which the beam leaves the water.
     grade: excellence
     from: "2024"

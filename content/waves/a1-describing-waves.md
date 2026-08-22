@@ -223,8 +223,8 @@ questions:
   - ask: State how a ray is drawn in relation to the wavefronts it belongs to, and what it shows.
     grade: achieved
     working:
-      - math: \textsf{A ray is drawn perpendicular to the wavefronts it crosses.}
-      - math: \textsf{It shows the direction the wave travels.}
+      - note: A ray is drawn perpendicular to the wavefronts it crosses.
+      - note: It shows the direction the wave travels.
   - ask: A diagram shows wavefronts of a water wave drawn $0.40\ \text{m}$ apart. State the wavelength of the wave.
     grade: achieved
     working:
@@ -260,18 +260,16 @@ questions:
   - ask: State one way in which an electromagnetic wave differs from a mechanical wave.
     grade: achieved
     working:
-      - math: \textsf{A mechanical wave needs a medium to travel through; an electromagnetic wave does not.}
+      - note: A mechanical wave needs a medium to travel through; an electromagnetic wave does not.
   - ask: Explain why an astronaut outside a spacecraft cannot hear another astronaut shout, even close by, but can still see them and receive their radio call.
     grade: merit
     working:
-      - math: \textsf{Sound is a mechanical wave and needs a medium to travel through.}
-        note: The principle.
-      - math: \textsf{Space is a vacuum, with no particles for a sound wave to disturb.}
-        note: Applied to the situation.
-      - math: \textsf{Light and radio are electromagnetic waves, needing no medium, so they cross the vacuum unaffected.}
-      - math: \therefore\;\textsf{the shout is not heard, but the astronaut is still seen and heard by radio.}
+      - note: Sound is a mechanical wave and needs a medium to travel through — the principle the situation turns on.
+      - note: Space is a vacuum, with no particles for a sound wave to disturb, so the shout cannot cross it.
+      - note: Light and radio are electromagnetic waves, needing no medium, so they cross the vacuum unaffected.
+      - note: The shout is not heard, but the astronaut is still seen and heard by radio.
   - ask: A weather satellite transmits data to a ground station as a radio wave of wavelength $0.030\ \text{m}$. Calculate how many complete waves reach the ground station in $3.0$ minutes.
-    grade: excellence
+    grade: merit
     from: "2025"
     working:
       - math: f = \dfrac{v}{\lambda} = \dfrac{3.00 \times 10^8}{0.030}
@@ -279,7 +277,7 @@ questions:
       - math: f = 1.0 \times 10^{10}\ \text{Hz}
       - math: t = 3.0 \times 60 = 180\ \text{s}
       - math: N = ft = 1.0 \times 10^{10} \times 180
-      - math: N = 1.8 \times 10^{12}\ \textsf{complete waves}
+      - math: N = 1.8 \times 10^{12}
 ```
 
 ---
@@ -291,8 +289,7 @@ questions:
   - ask: A guitar string vibrates side to side as it is plucked, perpendicular to its own length. State whether the wave produced on the string is transverse or longitudinal.
     grade: achieved
     working:
-      - math: \therefore\;\textsf{the wave on the string is transverse.}
-        note: The string moves perpendicular to the direction the wave travels along it.
+      - note: The string moves perpendicular to the direction the wave travels along its length, so the wave is transverse.
   - ask: A wave has a period of $0.050\ \text{s}$. Calculate its frequency.
     grade: achieved
     working:
@@ -306,7 +303,7 @@ questions:
   - ask: A diagram shows three wavefronts crossed by a single ray. State what stays constant about the ray as it crosses each wavefront.
     grade: achieved
     working:
-      - math: \textsf{The ray stays perpendicular to every wavefront it crosses.}
+      - note: The ray stays perpendicular to every wavefront it crosses.
   - ask: A jet boat's wake produces ripples that pass a marker buoy $18$ times in $6.0\ \text{s}$. The ripples are $0.60\ \text{m}$ apart. Calculate the speed of the ripples.
     grade: merit
     working:
@@ -326,16 +323,14 @@ questions:
   - ask: State two ways in which electromagnetic waves differ from mechanical waves.
     grade: merit
     working:
-      - math: \textsf{An electromagnetic wave needs no medium; a mechanical wave does.}
-      - math: \textsf{Every electromagnetic wave travels at the same speed in a vacuum; a mechanical wave's speed depends on the medium it moves through.}
+      - note: An electromagnetic wave needs no medium; a mechanical wave does.
+      - note: Every electromagnetic wave travels at the same speed in a vacuum; a mechanical wave's speed depends on the medium it moves through.
   - ask: A flash of lightning is seen at the instant it happens, but the thunder that goes with it is heard $4.5\ \text{s}$ later. Explain why there is a delay, then calculate the distance to the lightning strike, using $3.4 \times 10^{2}\ \text{m s}^{-1}$ for the speed of sound in air.
     grade: excellence
     working:
-      - math: \textsf{Light is an electromagnetic wave, travelling so much faster than sound that it reaches an observer effectively at the instant the lightning happens.}
-        note: The principle behind the delay.
-      - math: \textsf{Sound is a mechanical wave, travelling through the air at only hundreds of metres per second.}
-        note: Applied to the situation.
-      - math: \therefore\;\textsf{the thunder arrives noticeably later, and the delay is the time sound takes to cover the distance the light crossed at once.}
+      - note: Light is an electromagnetic wave, travelling so much faster than sound that it reaches an observer effectively at the instant the lightning happens.
+      - note: Sound is a mechanical wave, travelling through the air at only hundreds of metres per second.
+      - note: The thunder arrives noticeably later, and the delay is the time sound takes to cover the distance the light crossed at once.
       - math: d = vt = 3.4 \times 10^{2} \times 4.5
       - math: d = 1.5 \times 10^{3}\ \text{m}
 ```

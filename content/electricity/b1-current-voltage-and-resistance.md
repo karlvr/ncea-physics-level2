@@ -47,9 +47,9 @@ questions:
   - ask: Conventional current in a circuit is defined as the direction positive charge would move. Explain why this is not the direction the electrons carrying the current actually move, in a metal wire.
     grade: merit
     working:
-      - math: '\textsf{Conventional current is a convention fixed before the electron was discovered — positive charge flowing from the positive terminal, around the loop, to the negative terminal.}'
-      - math: '\textsf{The charge that actually moves in a metal wire is carried by electrons, and an electron is negative.}'
-      - math: '\textsf{A negative charge moves the opposite way to that convention, so electrons travel from the negative terminal to the positive terminal.}'
+      - note: Conventional current is a convention fixed before the electron was discovered — positive charge flowing from the positive terminal, around the loop, to the negative terminal.
+      - note: The charge that actually moves in a metal wire is carried by electrons, and an electron is negative.
+      - note: A negative charge moves the opposite way to that convention, so electrons travel from the negative terminal to the positive terminal.
 ```
 
 Current settles two facts about a circuit: how much charge passes a point each second, and which way it is agreed to be moving.
@@ -111,7 +111,7 @@ steps:
   - math: V = IR
     note: A ute's rear-window demister element has a resistance of $20\ \text{Ω}$, connected to the $12\ \text{V}$ battery.
   - math: 12\ \text{V} = I \times 20\ \text{Ω}
-  - math: I = 0.6\ \text{A}
+  - math: I = 0.60\ \text{A}
 ```
 
 $V = IR$ holds for one component at a time. Given any two of voltage, current and resistance, the third follows directly.
@@ -168,15 +168,15 @@ questions:
   - ask: A single loop contains a battery, a switch and a lamp, connected one after another with no branches. State what happens to the current everywhere in the loop when the switch is opened, and why.
     grade: achieved
     working:
-      - math: '\textsf{Opening the switch breaks the loop, so there is no longer a complete path for charge to follow.}'
-      - math: '\textsf{The current becomes zero everywhere in the loop, not only at the switch.}'
+      - note: Opening the switch breaks the loop, so there is no longer a complete path for charge to follow.
+      - note: The current becomes zero everywhere in the loop, not only at the switch.
   - ask: A circuit has a battery, a resistor and a lamp connected in one loop. Explain why an ammeter measuring the current in the lamp must be connected in series with it, while a voltmeter measuring the voltage across the lamp must be connected in parallel with it.
     grade: merit
     working:
-      - math: '\textsf{An ammeter reads the current passing through it, so it must carry the same current as the lamp.}'
-      - math: '\textsf{Wiring it in series makes it part of the loop, so all of the current through the lamp also passes through the meter.}'
-      - math: '\textsf{A voltmeter reads the difference in energy per charge between two points, so it only needs to touch the two ends of the lamp.}'
-      - math: '\textsf{Wiring it in parallel does this without becoming part of the loop, so the loop stays complete with or without the meter.}'
+      - note: An ammeter reads the current passing through it, so it must carry the same current as the lamp.
+      - note: Wiring it in series makes it part of the loop, so all of the current through the lamp also passes through the meter.
+      - note: A voltmeter reads the difference in energy per charge between two points, so it only needs to touch the two ends of the lamp.
+      - note: Wiring it in parallel does this without becoming part of the loop, so the loop stays complete with or without the meter.
 ```
 
 A circuit diagram fixes what a current or a voltage measurement means: current is read from a meter built into the path, voltage from a meter bridging two points on it.
@@ -215,7 +215,7 @@ questions:
       - math: q = It
       - math: q = 10 \times 240 = 2400\ \text{C}
         note: Four minutes is $240\ \text{s}$.
-  - ask: A marae hall's heat pump element has a resistance of $46\ \text{Ω}$, connected to the $230\ \text{V}$ mains. Calculate the charge that flows through it in $5.0$ minutes.
+  - ask: A marae hall's fan heater element has a resistance of $46\ \text{Ω}$, connected to the $230\ \text{V}$ mains. Calculate the charge that flows through it in $5.0$ minutes.
     grade: merit
     working:
       - math: I = \dfrac{V}{R}
@@ -228,15 +228,15 @@ questions:
     working:
       - math: V = IR
         note: The battery's voltage stays fixed, so current and resistance move in opposite directions.
-      - math: '\textsf{The new resistor has a greater resistance than the old one, and the voltage across it is still set by the battery.}'
-      - math: '\textsf{The current in the circuit decreases.}'
+      - note: The new resistor has a greater resistance than the old one, and the voltage across it is still set by the battery.
+      - note: The current in the circuit decreases.
   - ask: A single lamp is connected to a battery of fixed voltage. Explain what happens to the current in the circuit if the lamp is replaced with one of lower resistance.
     grade: merit
     working:
       - math: V = IR
         note: The battery's voltage stays fixed, so current and resistance move in opposite directions.
-      - math: '\textsf{The new lamp has a lower resistance than the old one, and the voltage across it is still set by the battery.}'
-      - math: '\textsf{The current in the circuit increases.}'
+      - note: The new lamp has a lower resistance than the old one, and the voltage across it is still set by the battery.
+      - note: The current in the circuit increases.
   - ask: A camper van's water pump motor has a resistance of $6.0\ \text{Ω}$, connected to the $12\ \text{V}$ battery, and runs for $5.0$ minutes. Calculate the energy transferred to the pump.
     grade: excellence
     working:

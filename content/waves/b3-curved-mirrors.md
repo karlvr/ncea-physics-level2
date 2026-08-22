@@ -4,7 +4,7 @@
 
 B1 and B2 both worked at a boundary between two media, where a ray splits into a reflected part and a refracted part. A mirror's surface refracts nothing — every ray it meets, it reflects, by the same law A2 gave for a flat surface: the angle of incidence equals the angle of reflection, both measured from the normal. A flat mirror applies that law at every point the same way, so it can only ever form one image, upright and the same size, directly behind itself. A curved mirror applies the same law, but the normal points in a different direction at every point along the curve, so rays leaving one point of an object are bent back to meet again — or only appear to — at one particular point in space. Finding that point, and saying precisely what kind of image stands there, is this lesson.
 
-Two shapes of mirror do this: concave, curving toward the object, and convex, curving away from it. Both are built from the same three ideas — a focal point, a pair of principal rays, and one equation relating object and image — and B4 reuses every one of them for lenses.
+Two shapes of mirror do this: concave, curving toward the object, and convex, curving away from it. Both are built from the same three ideas — a focal point, the principal rays, and one equation relating object and image — and B4 reuses every one of them for lenses.
 
 ---
 
@@ -90,7 +90,7 @@ steps:
           label: F
         - at: [-4, 0]
           label: C
-    note: A concave mirror, focal length $2$, with an object standing beyond $C$.
+    note: A concave mirror with an object standing beyond its centre of curvature $C$.
   - graph:
       domain: [-7, 2]
       segments:
@@ -100,10 +100,12 @@ steps:
         - from: [-6, 0]
           to: [-6, 2]
           arrow: true
+          label: object
         - from: [-6, 2]
           to: [0, 2]
           arrow: true
           color: a
+          label: parallel ray
         - from: [0, 2]
           to: [-3, -1]
           arrow: true
@@ -123,10 +125,12 @@ steps:
         - from: [-6, 0]
           to: [-6, 2]
           arrow: true
+          label: object
         - from: [-6, 2]
           to: [0, 2]
           arrow: true
           color: a
+          label: parallel ray
         - from: [0, 2]
           to: [-3, -1]
           arrow: true
@@ -135,6 +139,7 @@ steps:
           to: [0, -1]
           arrow: true
           color: b
+          label: ray through F
         - from: [0, -1]
           to: [-3, -1]
           arrow: true
@@ -173,7 +178,7 @@ Two rays, correctly reflected, are enough to place an image exactly — the mirr
 
 ## Real and virtual images
 
-Moved close enough to a concave mirror — nearer than $F$ — an object no longer has a real image at all. The rays leaving it strike the mirror at too shallow an angle to be brought back together in front of it; reflected, they still diverge, just less steeply than before. Extended backward, behind the mirror, those diverging rays meet at a point no light has actually reached — a **virtual image**: upright, larger than the object, and impossible to catch on a screen, because nothing is really there.
+Moved close enough to a concave mirror — nearer than $F$ — an object no longer has a real image at all. The rays leaving it diverge too steeply for the mirror to bring back together in front of it; reflected, they still diverge, just less steeply than before. Extended backward, behind the mirror, those diverging rays meet at a point no light has actually reached — a **virtual image**: upright, larger than the object, and impossible to catch on a screen, because nothing is really there.
 
 ```figure
 caption: Locating the image of an object inside F
@@ -193,7 +198,7 @@ steps:
           label: F
         - at: [-4, 0]
           label: C
-    note: The same concave mirror, focal length $2$, with the object now standing inside $F$.
+    note: The same concave mirror, with the object now standing inside its focal point $F$.
   - graph:
       domain: [-5, 3]
       segments:
@@ -203,10 +208,12 @@ steps:
         - from: [-1, 0]
           to: [-1, 1]
           arrow: true
+          label: object
         - from: [-1, 1]
           to: [0, 1]
           arrow: true
           color: a
+          label: parallel ray
         - from: [0, 1]
           to: [-2, 0]
           arrow: true
@@ -220,6 +227,7 @@ steps:
           to: [0, 1.3]
           arrow: true
           color: b
+          label: ray aimed at C
         - from: [0, 1.3]
           to: [2, 2]
           arrow: true
@@ -258,7 +266,7 @@ steps:
           label: F
         - at: [6, 0]
           label: C
-    note: A convex mirror, focal length $3$, with an object at any distance in front of it.
+    note: A convex mirror, with an object in front of it.
   - graph:
       domain: [-7, 7]
       segments:
@@ -268,10 +276,12 @@ steps:
         - from: [-6, 0]
           to: [-6, 3]
           arrow: true
+          label: object
         - from: [-6, 3]
           to: [0, 3]
           arrow: true
           color: a
+          label: parallel ray
         - from: [0, 3]
           to: [-1, 4]
           arrow: true
@@ -285,6 +295,7 @@ steps:
           to: [0, 1.5]
           arrow: true
           color: b
+          label: ray aimed at C
         - from: [0, 1.5]
           to: [2, 1]
           arrow: true

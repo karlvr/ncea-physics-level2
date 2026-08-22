@@ -59,10 +59,10 @@ questions:
     working:
       - math: F_w = 180 + 220
       - math: F_w = 400\ \text{N}
-  - ask: A parcel weighing $45\ \text{N}$ hangs at rest from a spring balance, while a steady breeze pushes down on it with a force of $6.0\ \text{N}$. Calculate the reading on the spring balance.
+  - ask: A parcel weighing $45\ \text{N}$ hangs at rest from a spring balance, while a child pulls down on it with a steady force of $6.0\ \text{N}$. Calculate the reading on the spring balance.
     grade: achieved
     working:
-      - math: T = F_w + F_{breeze}
+      - math: T = F_w + F_{child}
       - math: T = 45 + 6.0
       - math: T = 51\ \text{N}
   - ask: A hammock of total weight $420\ \text{N}$ hangs between two trees, held by a rope at each end. One rope is measured to provide $260\ \text{N}$ of tension. Calculate the tension in the second rope.

@@ -46,15 +46,15 @@ questions:
     working:
       - math: E = \dfrac{V}{d} = \dfrac{300}{0.040} = 7500\ \text{V m}^{-1}
       - math: \Delta E_p = Eqd = 7500 \times 2.0\times10^{-6} \times 0.040 = 6.0\times10^{-4}\ \text{J}
-      - math: \textsf{Moving parallel to the plates, the distance along the field does not change}
+      - note: Moving parallel to the plates, the distance along the field does not change.
       - math: \Delta E_p = 0\ \text{J}
         note: No displacement along the field means no work done, whatever distance the charge travels sideways.
   - ask: A positive charge is pushed from the negative plate toward the positive plate, against the force on it. Explain whether its electric potential energy increases or decreases.
     grade: merit
     working:
-      - math: \textsf{The force on a positive charge acts along the field, from the positive plate toward the negative plate}
-      - math: \textsf{Pushing the charge toward the positive plate moves it against that force}
-      - math: \textsf{Work must be done on it from outside, so its electric potential energy increases}
+      - note: The force on a positive charge acts along the field, from the positive plate toward the negative plate.
+      - note: Pushing the charge toward the positive plate moves it against that force.
+      - note: Work must be done on it from outside, so its electric potential energy increases.
 ```
 
 ---
@@ -136,13 +136,13 @@ steps:
 caption: the electron gun
 questions:
   - ask: An electron gun accelerates an electron from rest through a voltage of $200\ \text{V}$. Calculate its speed when it reaches the positive plate.
-    grade: achieved
+    grade: merit
     working:
       - math: \Delta E_p = qV = 1.60\times10^{-19} \times 200 = 3.2\times10^{-17}\ \text{J}
       - math: E_k = \Delta E_p = 3.2\times10^{-17}\ \text{J}
       - math: v = \sqrt{\dfrac{2\times3.2\times10^{-17}}{9.11\times10^{-31}}} = 8.4\times10^{6}\ \text{m s}^{-1}
   - ask: An electron gun accelerates an electron from rest through a voltage of $3000\ \text{V}$. Calculate its speed when it reaches the positive plate.
-    grade: achieved
+    grade: merit
     working:
       - math: \Delta E_p = qV = 1.60\times10^{-19} \times 3000 = 4.8\times10^{-16}\ \text{J}
       - math: E_k = \Delta E_p = 4.8\times10^{-16}\ \text{J}
@@ -174,9 +174,9 @@ questions:
   - ask: An electron is pushed from the positive plate toward the negative plate. Explain whether its electric potential energy increases or decreases as it moves.
     grade: merit
     working:
-      - math: \textsf{The force on a negative charge acts opposite to the field, from the negative plate toward the positive plate}
-      - math: \textsf{Pushing the electron toward the negative plate moves it against that force}
-      - math: \textsf{Work must be done on it from outside, so its electric potential energy increases}
+      - note: The force on a negative charge acts opposite to the field, from the negative plate toward the positive plate.
+      - note: Pushing the electron toward the negative plate moves it against that force.
+      - note: Work must be done on it from outside, so its electric potential energy increases.
   - ask: An electron gun accelerates an electron from rest through a voltage of $2.4\ \text{kV}$. Calculate the electron's speed when it reaches the positive plate.
     grade: merit
     working:
@@ -196,9 +196,8 @@ questions:
     grade: excellence
     from: "2024"
     working:
-      - math: E = \dfrac{V}{d} = \dfrac{500}{0.040} = 1.25\times10^{4}\ \text{V m}^{-1}
-        note: The voltage and the plate separation are given instead of the voltage crossed directly, so the field strength has to be found first.
-      - math: \Delta E_p = Eqd = 1.25\times10^{4} \times 1.60\times10^{-19} \times 0.040 = 8.0\times10^{-17}\ \text{J}
+      - math: \Delta E_p = qV = 1.60\times10^{-19} \times 500 = 8.0\times10^{-17}\ \text{J}
+        note: Released at the negative plate, the electron crosses the full voltage across the plates — the separation is given, but the energy does not need it.
       - math: E_k = \Delta E_p = 8.0\times10^{-17}\ \text{J}
       - math: v = \sqrt{\dfrac{2\times8.0\times10^{-17}}{9.11\times10^{-31}}} = 1.3\times10^{7}\ \text{m s}^{-1}
   - ask: A charged droplet in an inkjet printer has a mass of $2.00 \times 10^{-11}\ \text{kg}$ and carries $5.00 \times 10^{9}$ excess electrons. Released from rest at the negative plate, it crosses a voltage of $2.00 \times 10^{3}\ \text{V}$ to the positive plate. Calculate its speed as it reaches the positive plate.

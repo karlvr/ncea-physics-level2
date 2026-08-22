@@ -58,7 +58,7 @@ Fields pushing on currents and charges, and motion generating voltage.
 
 **C1—The motor effect.** A current pushed sideways.
 
-- $F = BIL$, with the tesla defined by it
+- $F = BIL$, with $B$ in tesla and $L$ the length inside the field
 - the right-hand rule, stated once and reused everywhere
 - maximum force perpendicular, zero force parallel
 - motors as context: opposite currents, opposite forces, so the coil turns

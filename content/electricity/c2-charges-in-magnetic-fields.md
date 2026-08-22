@@ -97,9 +97,9 @@ steps:
     note: A positive charge moves east through a field that points south, viewed from above. Point the fingers south, along the field, the thumb east, along the charge's velocity—the palm faces down, so the force pushes the charge into the page.
 ```
 
-A negative charge feels the same size of force, from the same construction of the hand—but reversed. Fingers along the field, thumb along the direction the charge itself is moving, exactly as before; the actual push on a negative charge is the opposite way to what the palm shows. An electron is the charge this comes up most often: its own velocity stands in for the thumb precisely as a positive charge's would, and the force it feels is the mirror of the rule's answer.
+A negative charge feels the same size of force, from the same construction of the hand—but reversed. Fingers along the field, thumb along the direction the charge itself is moving, exactly as before; the actual push on a negative charge is the opposite way to what the palm shows. The electron is the charge the questions set most often: its own velocity stands in for the thumb exactly as a positive charge's would, and the force it feels is the reverse of the rule's answer.
 
-Every direction question in this module reduces to the same construction: fingers on the field, thumb on the charge's own velocity, and—for a negative charge only—a final flip of the answer.
+Every direction question in this module reduces to the same construction: fingers on the field, thumb on the charge's own velocity, and—for a negative charge only—a final reversal of the answer.
 
 ```practice
 caption: direction
@@ -153,7 +153,7 @@ steps:
     note: The same charge moving along the field lines instead. No force at all, however fast it travels.
 ```
 
-Between these two, the force takes every size in between, largest when the crossing is square and shrinking to nothing as the charge's path turns toward the field lines. Every circular path in this module crosses the field at right angles for exactly this reason—only there does the charge feel the full force the field can give.
+Between these two extremes the force takes every intermediate size, largest when the charge crosses at right angles and shrinking to nothing as its path turns toward the field lines. Every circular path in this module crosses the field at right angles for exactly this reason—only there does the charge feel the full force the field can give.
 
 ```practice
 caption: maximum and zero
@@ -178,7 +178,7 @@ questions:
 
 The force $F = Bqv$ points wherever the right-hand rule's palm faces, and that direction is always perpendicular to the charge's own velocity—whatever angle the velocity makes with the field, the fingers-and-thumb construction can never point the palm along the thumb itself. A force perpendicular to a velocity cannot add speed to it or take speed away: it can only turn it. A charge crossing a uniform field at a constant speed, with nothing else acting on it, keeps that same speed forever, turning without ever slowing down or speeding up.
 
-B3 has one name for a net force that keeps turning a constant speed toward one centre without changing its size—centripetal—and the path it produces is a circle. The magnetic force is the only force acting on an isolated charge in a field, so it alone supplies that centripetal force: one force, read by two different relationships at once.
+Mechanics has one name for a net force that stays the same size and always points at one centre—centripetal—and the path it produces is a circle. The magnetic force is the only force acting on an isolated charge in a field, so it alone supplies that centripetal force: one force, read by two different relationships at once.
 
 ```figure
 caption: One instant of a charge's circular path
@@ -210,7 +210,7 @@ steps:
     note: The magnetic force points toward the centre of the circle at every instant, always perpendicular to the velocity it is turning.
 ```
 
-Two relationships now describe the same force: $F = Bqv$ from the field, and $F_c = \dfrac{mv^2}{r}$ from B3's own account of circular motion, where $m$ is the mass of the charge. Setting them equal connects this module to mechanics directly.
+Two relationships now describe the same force: $F = Bqv$ from the field, and $F_c = \dfrac{mv^2}{r}$ from mechanics' own account of circular motion, where $m$ is the mass of the charge. Setting them equal connects this module to mechanics directly.
 
 ```figure
 caption: From force to radius
@@ -218,7 +218,7 @@ steps:
   - math: F = Bqv
     note: The magnetic force, providing the centripetal force for the charge's circular path.
   - math: F_c = \dfrac{mv^2}{r}
-    note: Mechanics' own expression for the size of a centripetal force, from B3.
+    note: Mechanics' own expression for the size of a centripetal force.
   - math: Bqv = \dfrac{mv^2}{r}
     note: One force, described two ways—the magnetic force is the only force acting, so the two expressions are equal.
   - math: Bq = \dfrac{mv}{r}
@@ -227,7 +227,7 @@ steps:
     note: Rearranged for the radius—a faster or heavier charge traces a wider circle; a stronger field or a bigger charge pulls it into a tighter one.
 ```
 
-$r = \dfrac{mv}{Bq}$ uses no relationship this module has not already supplied on its own—it exists only where C2's force and B3's centripetal force meet.
+$r = \dfrac{mv}{Bq}$ appears on no resource sheet—it exists only where C2's force and mechanics' centripetal force meet.
 
 ```figure
 caption: The radius of an electron's path
@@ -303,34 +303,34 @@ questions:
       - math: F = Bqv \qquad\Rightarrow\qquad B = \dfrac{F}{qv}
       - math: B = \dfrac{1.9\times10^{-14}}{1.6\times10^{-19} \times 6.0\times10^5}
       - math: B = 0.20\ \text{T}
-  - ask: A charged particle, carrying $3.2\times10^{-19}\ \text{C}$, moves at $5.0\times10^5\ \text{m s}^{-1}$ in a circular path of radius $0.10\ \text{m}$, inside a magnetic field of $0.020\ \text{T}$. Calculate the mass of the particle.
+  - ask: A charged particle, carrying $3.2\times10^{-19}\ \text{C}$, moves at $5.0\times10^5\ \text{m s}^{-1}$ in a circular path of radius $0.50\ \text{m}$, inside a magnetic field of $0.020\ \text{T}$. Calculate the mass of the particle.
     grade: merit
     working:
       - math: r = \dfrac{mv}{Bq} \qquad\Rightarrow\qquad m = \dfrac{rBq}{v}
-      - math: m = \dfrac{0.10 \times 0.020 \times 3.2\times10^{-19}}{5.0\times10^5}
-      - math: m = 1.3\times10^{-27}\ \text{kg}
+      - math: m = \dfrac{0.50 \times 0.020 \times 3.2\times10^{-19}}{5.0\times10^5}
+      - math: m = 6.4\times10^{-27}\ \text{kg}
   - ask: A charge moves through a uniform magnetic field, leaving it at the same speed it entered with, even though a force acts on it throughout. Use physics principles to explain why the charge's speed never changes.
     grade: merit
     working:
       - note: The magnetic force on a moving charge, $F = Bqv$, is always perpendicular to the charge's own velocity, from the right-hand rule.
       - note: A force perpendicular to a velocity cannot add to it or take away from it along its own direction, so it can only change the charge's direction.
       - note: With no force acting along the direction of travel, the charge's speed stays the same throughout its path.
+  - ask: Two charged particles enter the same magnetic field at right angles, with the same speed and the same mass, but particle X carries twice the charge of particle Y. Use $r = \dfrac{mv}{Bq}$ to explain which particle follows the tighter circular path.
+    grade: merit
+    working:
+      - note: The mass $m$, speed $v$ and field strength $B$ are the same for both particles, so the radius depends only on the charge $q$ in the denominator.
+      - note: A larger charge makes the fraction $\dfrac{mv}{Bq}$ smaller, so particle X, with twice the charge of particle Y, has half its radius.
+      - note: Particle X therefore follows the tighter circular path.
   - ask: An electron, starting from rest, is accelerated through a voltage of $250\ \text{V}$ before entering a magnetic field of $5.0\times10^{-3}\ \text{T}$, at right angles to its motion. Calculate the radius of the electron's circular path in the field.
     grade: excellence
     working:
       - math: qV = \dfrac{1}{2}mv^2
-        note: The field first accelerates the electron from rest, from A2—its speed on entering the magnetic field has to be found before the radius can be.
+        note: The accelerating voltage first gives the electron its speed—A2's electron gun—and that speed has to be found before the radius can be.
       - math: v = \sqrt{\dfrac{2qV}{m}} = \sqrt{\dfrac{2 \times 1.60\times10^{-19} \times 250}{9.11\times10^{-31}}}
       - math: v = 9.4\times10^{6}\ \text{m s}^{-1}
       - math: r = \dfrac{mv}{Bq} = \dfrac{9.11\times10^{-31} \times 9.4\times10^6}{5.0\times10^{-3} \times 1.60\times10^{-19}}
         note: The speed just found becomes the input to the radius relationship.
       - math: r = 1.1\times10^{-2}\ \text{m}
-  - ask: Two charged particles enter the same magnetic field at right angles, with the same speed and the same mass, but particle X carries twice the charge of particle Y. Use $r = \dfrac{mv}{Bq}$ to explain which particle follows the tighter circular path.
-    grade: excellence
-    working:
-      - note: The mass $m$, speed $v$ and field strength $B$ are the same for both particles, so the radius depends only on the charge $q$ in the denominator.
-      - note: A larger charge makes the fraction $\dfrac{mv}{Bq}$ smaller, so particle X, with twice the charge of particle Y, has half its radius.
-      - note: Particle X therefore follows the tighter circular path.
 ```
 
 ---
@@ -339,6 +339,6 @@ questions:
 
 A single moving charge feels the same force a whole current does, $F = Bqv$ in place of $F = BIL$, from the same right-hand rule—fingers along the field, thumb along the direction a positive charge moves, palm giving the force. A negative charge feels that same construction's answer reversed: the rule always gives a positive charge's force first.
 
-The force is greatest when the charge crosses the field at right angles and disappears when it moves along the field lines, exactly as C1 found for a current. Crossing at right angles, and free of any other force, the charge cannot be sped up or slowed by a force that is always perpendicular to its own velocity—only turned, into the circular path B3 already described. Meeting $F = Bqv$ with $F_c = \dfrac{mv^2}{r}$ gives that circle's radius, $r = \dfrac{mv}{Bq}$, the one relationship in this module built from two others rather than handed whole.
+The force is greatest when the charge crosses the field at right angles and disappears when it moves along the field lines, exactly as C1 found for a current. Crossing at right angles, and free of any other force, the charge cannot be sped up or slowed by a force that is always perpendicular to its own velocity—only turned, into the circular path mechanics already described. Meeting $F = Bqv$ with $F_c = \dfrac{mv^2}{r}$ gives that circle's radius, $r = \dfrac{mv}{Bq}$, the one relationship in this module built from two others rather than handed whole.
 
 The next lesson turns the geometry around: instead of a charge free to move on its own, it puts the charge inside a conductor that is itself carried across the field, and reads a new quantity out of the same force.

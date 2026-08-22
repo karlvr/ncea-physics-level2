@@ -315,6 +315,6 @@ questions:
 
 Two parallel plates set up a field that is uniform between them — the same size and the same direction everywhere, from the positive plate to the negative plate — so one number, the field strength $E = \dfrac{V}{d}$, describes it throughout. That field pushes on any charge placed inside it, $F = Eq$, in the field's own direction for a positive charge and against it for a negative one.
 
-A charge's weight never goes away, and where the electric force is made to equal it, $Eq = mg$, the charge hangs still — the balance the standard names, and Millikan's own method for weighing the electron's charge.
+A charge's weight never goes away, and where the electric force is made to equal it, $Eq = mg$, the charge hangs still — the balance the standard names, and Millikan's own method for measuring the electron's charge.
 
 The next lesson asks what the field costs or gives back when a charge is allowed to move through it instead of being held still: energy, not force, from the same field.

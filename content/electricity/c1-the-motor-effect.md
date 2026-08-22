@@ -4,7 +4,7 @@
 
 Module B worked out how current, voltage and resistance behave inside a circuit, closing with power and the combined arrangement the exam sets. This module turns from what happens inside a circuit to what a current can do outside it: run a current through a magnetic field, and the wire carrying it feels a mechanical force. AS91173 calls this the motor effect.
 
-The standard allows motors and generators only as a setting for a question, not as content of their own: the current in, the coil's mounting, how it keeps turning are not examined. What is examined is the force the field puts on a current—how large it is, and which way it points.
+The standard allows motors and generators only as a setting for a question, not as content of their own: how the current is fed in, the coil's mounting, how it keeps turning are not examined. What is examined is the force the field puts on a current—how large it is, and which way it points.
 
 ---
 
@@ -27,26 +27,26 @@ This gives the size of the force. It says nothing about which way it points.
 ```practice
 caption: the force on a current
 questions:
-  - ask: A straight wire 0.40 m long carries a current of 5.0 A, crossing a magnetic field of strength 0.20 T at right angles. Calculate the force on the wire.
+  - ask: A straight wire $0.40\ \text{m}$ long carries a current of $5.0\ \text{A}$, crossing a magnetic field of strength $0.20\ \text{T}$ at right angles. Calculate the force on the wire.
     grade: achieved
     working:
       - math: F = BIL
       - math: F = 0.20 \times 5.0 \times 0.40
       - math: F = 0.40\ \text{N}
-  - ask: A straight wire 0.50 m long carries a current of 8.0 A, crossing a magnetic field of strength 0.15 T at right angles. Calculate the force on the wire.
+  - ask: A straight wire $0.50\ \text{m}$ long carries a current of $8.0\ \text{A}$, crossing a magnetic field of strength $0.15\ \text{T}$ at right angles. Calculate the force on the wire.
     grade: achieved
     working:
       - math: F = BIL
       - math: F = 0.15 \times 8.0 \times 0.50
       - math: F = 0.60\ \text{N}
-  - ask: A wire 0.25 m long, crossing a magnetic field at right angles, carries a current of 8.0 A and feels a force of 0.60 N. Calculate the strength of the field.
+  - ask: A wire $0.25\ \text{m}$ long, crossing a magnetic field at right angles, carries a current of $8.0\ \text{A}$ and feels a force of $0.60\ \text{N}$. Calculate the strength of the field.
     grade: merit
     working:
       - math: F = BIL \qquad\Rightarrow\qquad B = \dfrac{F}{IL}
         note: Rearrange before substituting, rather than substituting into the original form and rearranging after.
       - math: B = \dfrac{0.60}{8.0 \times 0.25}
       - math: B = 0.30\ \text{T}
-  - ask: A wire 0.40 m long, crossing a magnetic field of strength 0.50 T at right angles, feels a force of 2.0 N. Calculate the current in the wire.
+  - ask: A wire $0.40\ \text{m}$ long, crossing a magnetic field of strength $0.50\ \text{T}$ at right angles, feels a force of $2.0\ \text{N}$. Calculate the current in the wire.
     grade: merit
     working:
       - math: F = BIL \qquad\Rightarrow\qquad I = \dfrac{F}{BL}
@@ -58,7 +58,7 @@ questions:
 
 ## Direction: the right-hand rule
 
-A magnetic field has a direction as well as a strength: outside a magnet, by convention, it runs from the north pole to the south. The force on a current crossing that field is perpendicular to both the field and the current—a direction in three dimensions that no flat diagram draws honestly, so it is found with a rule rather than read off a picture.
+A magnetic field has a direction as well as a strength: outside a magnet, by convention, it runs from the north pole to the south. The force on a current crossing that field is perpendicular to both the field and the current—a direction in three dimensions that a flat diagram cannot show directly, so it is found with a rule rather than read off a picture.
 
 Point the fingers of the right hand along the field, the thumb along the conventional current, and the force pushes flat out of the palm.
 
@@ -108,16 +108,16 @@ questions:
       ylabel: north
     grade: achieved
     working:
-      - math: '\textsf{Field and current are perpendicular, so the force is at full strength.}'
-      - math: '\textsf{Point the fingers north, the thumb west, and the palm faces down.}'
-      - math: '\textsf{The force is vertically downward, into the bench.}'
+      - note: Field and current are perpendicular, so the force is at full strength.
+      - note: Point the fingers north, the thumb west, and the palm faces down.
+      - note: The force is vertically downward, into the bench.
   - ask: A horizontal wire passes between two magnetic poles, P on the left and Q on the right, carrying a current directly out of the page. The wire feels a force vertically downward. State which pole is the north pole.
     grade: achieved
     from: "2025"
     working:
-      - math: '\textsf{The current is out of the page and the force is downward.}'
-      - math: '\textsf{Point the thumb out of the page along the current, and turn the hand until the palm faces down: the fingers point from Q toward P.}'
-      - math: '\textsf{The field runs from Q to P, and a field runs from north to south, so Q is the north pole.}'
+      - note: The current is out of the page and the force is downward.
+      - note: "Point the thumb out of the page along the current, and turn the hand until the palm faces down: the fingers point from Q toward P."
+      - note: The field runs from Q to P, and a field runs from north to south, so Q is the north pole.
 ```
 
 ---
@@ -138,18 +138,18 @@ steps:
 ```practice
 caption: maximum and zero
 questions:
-  - ask: A wire 0.20 m long carries a current of 5.0 A, crossing a magnetic field of 0.40 T at right angles. Calculate the force on the wire, and state whether this is the largest or smallest possible force for this current and field.
+  - ask: A wire $0.20\ \text{m}$ long carries a current of $5.0\ \text{A}$, crossing a magnetic field of $0.40\ \text{T}$ at right angles. Calculate the force on the wire, and state whether this is the largest or smallest possible force for this current and field.
     grade: achieved
     working:
       - math: F = BIL = 0.40 \times 5.0 \times 0.20
       - math: F = 0.40\ \text{N}
-      - math: '\textsf{The largest possible force, since the current crosses the field at right angles.}'
+      - note: The largest possible force, since the current crosses the field at right angles.
   - ask: The wire above is turned until the current runs parallel to the field instead. State the size of the force now, and explain why it changes.
     grade: merit
     working:
       - math: F = 0\ \text{N}
-      - math: '\textsf{The current now runs along the field instead of across it.}'
-      - math: '\textsf{Only the part of a current that crosses a field can feel a force from it, so a current running parallel to the field feels none at all.}'
+      - note: The current now runs along the field instead of across it.
+      - note: Only the part of a current that crosses a field can feel a force from it, so a current running parallel to the field feels none at all.
 ```
 
 A coil built from two sides crossing the field and two sides running along it puts both extremes to work at once.
@@ -158,7 +158,7 @@ A coil built from two sides crossing the field and two sides running along it pu
 
 ## Motors as context
 
-A coil of wire, free to turn in a magnetic field, is a motor—and the standard allows it only as a setting for a question, not as its construction. What is worth understanding is why the coil turns at all.
+A coil of wire, free to turn in a magnetic field, is a motor—and the question the standard asks about it is why the coil turns, never how it is built.
 
 A coil is a loop, so the current runs one way along one side and the opposite way along the side across from it. Where both sides cross the field at right angles, both feel the full force $F = BIL$—but because the current runs opposite ways along them, the right-hand rule gives opposite directions for the two forces. One side is pushed one way, the other pushed the opposite way, and the coil turns. The sides connecting them usually run along the field instead of across it, so they feel no force at all.
 
@@ -167,21 +167,21 @@ Beyond this, the standard does not ask how the current continues to flow as the 
 ```practice
 caption: coils
 questions:
-  - ask: One side of a coil with 20 turns of wire, each 0.40 m long, lies at right angles to a magnetic field of strength 1.2 T. The whole side feels a total force of 9.6 N. Calculate the current in the coil.
+  - ask: One side of a coil with 20 turns of wire, each $0.40\ \text{m}$ long, lies at right angles to a magnetic field of strength $1.2\ \text{T}$. The whole side feels a total force of $9.6\ \text{N}$. Calculate the current in the coil.
     grade: merit
     from: "2025"
     working:
       - math: F = BIL \qquad\Rightarrow\qquad I_{tot} = \dfrac{F}{BL}
-        note: Every turn adds its own length to the total force, so this current is the total shared across all 20 turns.
+        note: Each of the twenty turns adds its own length to the side, so the current this gives is the combined current of all the turns together.
       - math: I_{tot} = \dfrac{9.6}{1.2 \times 0.40} = 20\ \text{A}
       - math: I = \dfrac{20}{20} = 1.0\ \text{A}
-        note: The current in the coil itself is the total force's current divided by the number of turns.
+        note: The same current flows through every turn, so the coil's own current is the combined current divided by the number of turns.
   - ask: A rectangular coil is free to rotate in a uniform magnetic field. Two opposite sides of the coil lie at right angles to the field. Because the coil forms a loop, the current runs one way along one of these sides and the opposite way along the other. Use physics principles to explain why the coil turns.
     grade: excellence
     working:
-      - math: '\textsf{Both sides cross the field at right angles, so both feel the full force } F = BIL.'
-      - math: '\textsf{The current runs opposite ways along the two sides, so by the right-hand rule the forces on them point in opposite directions.}'
-      - math: '\textsf{Equal forces in opposite directions, on opposite sides of the coil, push it round—so the coil turns.}'
+      - note: Both sides cross the field at right angles, so both feel the full force $F = BIL$.
+      - note: The current runs opposite ways along the two sides, so by the right-hand rule the forces on them point in opposite directions.
+      - note: Equal forces in opposite directions, on opposite sides of the coil, push it round—so the coil turns.
 ```
 
 ---
@@ -190,7 +190,7 @@ questions:
 
 ```practice
 questions:
-  - ask: A straight wire 0.30 m long carries a current of 4.0 A, crossing a magnetic field of strength 0.50 T at right angles. Calculate the force on the wire.
+  - ask: A straight wire $0.30\ \text{m}$ long carries a current of $4.0\ \text{A}$, crossing a magnetic field of strength $0.50\ \text{T}$ at right angles. Calculate the force on the wire.
     grade: achieved
     working:
       - math: F = BIL
@@ -199,16 +199,24 @@ questions:
   - ask: A wire carries a current directly out of the page, crossing a magnetic field that points to the right, drawn in the page. State the direction of the force on the wire.
     grade: achieved
     working:
-      - math: '\textsf{Point the fingers to the right, along the field.}'
-      - math: '\textsf{Point the thumb out of the page, along the current.}'
-      - math: '\textsf{The palm then faces up the page: the force points vertically upward.}'
-  - ask: A wire 0.60 m long, crossing a magnetic field at right angles, carries a current of 3.0 A and feels a force of 0.36 N. Calculate the strength of the field.
+      - note: Point the fingers to the right, along the field.
+      - note: Point the thumb out of the page, along the current.
+      - note: "The palm then faces up the page: the force points vertically upward."
+  - ask: A wire $0.20\ \text{m}$ long, crossing a magnetic field of strength $0.80\ \text{T}$ at right angles, carries a current of $6.0\ \text{A}$. A second wire, the same length and current, runs parallel to the same field instead. Calculate the force on each wire.
+    grade: achieved
+    working:
+      - math: F = BIL = 0.80 \times 6.0 \times 0.20
+      - math: F = 0.96\ \text{N}
+        note: The first wire, crossing the field at right angles.
+      - math: F = 0\ \text{N}
+        note: The second wire, running along the field—no force, however large the current.
+  - ask: A wire $0.60\ \text{m}$ long, crossing a magnetic field at right angles, carries a current of $3.0\ \text{A}$ and feels a force of $0.36\ \text{N}$. Calculate the strength of the field.
     grade: merit
     working:
       - math: F = BIL \qquad\Rightarrow\qquad B = \dfrac{F}{IL}
       - math: B = \dfrac{0.36}{3.0 \times 0.60}
       - math: B = 0.20\ \text{T}
-  - ask: A metal rod rests across two horizontal rails 0.80 m apart, in a magnetic field of strength $6.0 \times 10^{-3}\ \text{T}$. The rails are connected to a 100 V supply, and the total resistance of the circuit is 40 Ω. Calculate the force on the rod.
+  - ask: A metal rod rests across two horizontal rails $0.80\ \text{m}$ apart, in a magnetic field of strength $6.0 \times 10^{-3}\ \text{T}$. The rails are connected to a $100\ \text{V}$ supply, and the total resistance of the circuit is $40\ \text{Ω}$. Calculate the force on the rod.
     grade: merit
     from: "2023"
     working:
@@ -217,7 +225,7 @@ questions:
       - math: F = BIL
       - math: F = 6.0 \times 10^{-3} \times 2.5 \times 0.80
       - math: F = 1.2 \times 10^{-2}\ \text{N}
-  - ask: A wire carries a current of 5.0 A, crossing a magnetic field of strength 0.60 T at right angles, and feels a force of 1.5 N. Calculate the length of wire inside the field.
+  - ask: A wire carries a current of $5.0\ \text{A}$, crossing a magnetic field of strength $0.60\ \text{T}$ at right angles, and feels a force of $1.5\ \text{N}$. Calculate the length of wire inside the field.
     grade: merit
     working:
       - math: F = BIL \qquad\Rightarrow\qquad L = \dfrac{F}{BI}
@@ -227,17 +235,9 @@ questions:
     grade: excellence
     from: "2023"
     working:
-      - math: '\textsf{The current-carrying rod lies across the field, so it feels a force } F = BIL.'
-      - math: '\textsf{This force pushes the rod horizontally along the rails, so it rolls.}'
-      - math: '\textsf{Swapping the connections reverses the direction of the current, and the right-hand rule then gives the opposite direction for the force, so the rod rolls the other way.}'
-  - ask: A wire 0.20 m long, crossing a magnetic field of strength 0.80 T at right angles, carries a current of 6.0 A. A second wire, the same length and current, runs parallel to the same field instead. Calculate the force on each wire.
-    grade: achieved
-    working:
-      - math: F = BIL = 0.80 \times 6.0 \times 0.20
-      - math: F = 0.96\ \text{N}
-        note: The first wire, crossing the field at right angles.
-      - math: F = 0\ \text{N}
-        note: The second wire, running along the field—no force, however large the current.
+      - note: The current-carrying rod lies across the field, so it feels a force $F = BIL$.
+      - note: This force pushes the rod horizontally along the rails, so it rolls.
+      - note: Swapping the connections reverses the direction of the current, and the right-hand rule then gives the opposite direction for the force, so the rod rolls the other way.
 ```
 
 ---

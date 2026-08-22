@@ -12,9 +12,9 @@ This is the standard's last lesson. Three cases cover everything a lens can do: 
 
 A lens thicker through the middle than at its edges — convex — bends parallel rays together, to a real focal point on the far side from the object: this is a **converging lens**. A lens thinner through the middle — concave — spreads parallel rays apart, so they only appear to have come from a focal point on the near side: this is a **diverging lens**. A lens curved more sharply bends light more strongly and has a shorter focal length; a flatter lens of the same shape bends it more gently, with a longer one.
 
-The naming runs the opposite way from a mirror's — a mirror that curves inward, concave, is the converging one, while a lens that bulges outward in the middle, convex, is the converging one here. The sign convention follows the behaviour, not the name, so it carries over from B3 unchanged: a converging lens takes a positive focal length, a diverging lens a negative one, an image distance $d_i$ is positive for a real image and negative for a virtual one, and the equations are B3's own,
+The naming runs the opposite way from a mirror's — a mirror that curves inward, concave, is the converging one, while a lens that bulges outward in the middle, convex, is the converging one here. The sign convention follows the behaviour, not the name, so it carries over from B3 unchanged: the object distance $d_o$ is always positive; the image distance $d_i$ is positive for a real image and negative for a virtual one; the focal length $f$ is positive for a converging lens and negative for a diverging one. The equations are B3's own,
 $$\dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i} \qquad m = \dfrac{d_i}{d_o} = \dfrac{h_i}{h_o}.$$
-As with a mirror, a real image is always inverted and a virtual one always upright, for a single lens as much as for a single mirror — the sign of $d_i$ already says which, before a height is ever calculated.
+The sign of $m$ always matches $d_i$'s, and orientation follows from real or virtual, as with a mirror: a real image is always inverted, a virtual image always upright, for a single lens as much as for a single mirror — the sign of $d_i$ already says which, before a height is ever calculated.
 
 An image forms where two rays leaving the same point on the object meet again, and three rays are simple enough to trace by eye: one parallel to the axis, which a converging lens bends through the focal point on the far side and a diverging lens bends as if it had come from the focal point on the near side; one aimed at the centre of the lens, which passes through undeviated; and one through the near focal point of a converging lens, or aimed at the far focal point of a diverging lens, which the lens bends parallel to the axis. Any two of the three fix the image, and every diagram below uses the same two: the parallel ray and the central ray.
 
@@ -254,7 +254,7 @@ Inside the focal length, a converging lens always forms a virtual image, upright
 ```practice
 caption: object inside the focal length
 questions:
-  - ask: A magnifying glass of focal length $5.0\ \text{cm}$ is held $3.0\ \text{cm}$ from a $2$ dollar coin. Calculate the image distance.
+  - ask: A magnifying glass of focal length $5.0\ \text{cm}$ is held $3.0\ \text{cm}$ from a two-dollar coin. Calculate the image distance.
     grade: achieved
     working:
       - math: \dfrac{1}{5.0} = \dfrac{1}{3.0} + \dfrac{1}{d_i}
@@ -283,10 +283,10 @@ steps:
   - math: d_i = -2.0\ \text{cm}
     note: Negative, so the image is virtual, on the same side as the object.
   - math: m = \dfrac{d_i}{d_o} = \dfrac{-2.0}{3.0} = -0.67
-    note: Magnitude $0.67$ — smaller than the object's own $3.0\ \text{cm}$, and, being virtual, upright.
+    note: Magnitude $0.67$ — the image stands two-thirds the height of the object, and, being virtual, upright.
 ```
 
-The two terms that build $d_i$ never depend on which case this is:
+The negative image distance is not particular to this object — with a negative focal length, the equation's algebra allows no other kind:
 
 ```figure
 caption: Why a diverging lens never forms a real image
@@ -338,7 +338,7 @@ steps:
       xticks: [-6, -3, -2, 6]
       xlabel: distance (cm)
       ylabel: height (cm)
-    note: The object stands $3.0\ \text{cm}$ tall, $3.0\ \text{cm}$ from the lens. The parallel ray leaves the lens as if it had come from the near focal point, so its backward trace is dashed; the central ray passes through undeviated, crossing that dashed line on the way.
+    note: The object stands $3.0\ \text{cm}$ tall, $3.0\ \text{cm}$ from the lens. The parallel ray leaves the lens as if it had come from the near focal point, so its backward trace is dashed; the central ray passes through undeviated, crossing the dashed trace on the way.
   - graph:
       domain: [-8, 6]
       segments:
@@ -379,7 +379,7 @@ steps:
       xticks: [-6, -3, -2, 6]
       xlabel: distance (cm)
       ylabel: height (cm)
-    note: The rays cross $2.0\ \text{cm}$ from the lens, closer in than the object — the same point the equation found.
+    note: The central ray and the dashed backward trace cross $2.0\ \text{cm}$ from the lens, closer in than the object — the same point the equation found.
 ```
 
 A diverging lens always forms a virtual image, upright and diminished, whatever the object distance — the peephole in a front door and the wide-angle lens on a dashcam both rely on exactly this.
@@ -499,11 +499,11 @@ questions:
         note: Substitute $d_i = 2d_o$, so the only unknown left is $d_o$ itself.
       - math: \dfrac{1}{f} = \dfrac{3}{2d_o} \qquad d_o = 1.5f
       - math: d_o = 1.5 \times 14 = 21\ \text{cm}
-  - ask: A converging lens forms an image with magnification $3.0$, related to the Newtonian form by $m = f/s_o$ with $s_o = 3.0\ \text{cm}$. Calculate the focal length, then find the object distance and the image distance, both measured from the lens.
+  - ask: A converging lens forms an image, magnification $3.0$, of an object standing $3.0\ \text{cm}$ beyond its focal point. Calculate the focal length, then find the object distance and the image distance, both measured from the lens.
     grade: excellence
     working:
       - math: f = m \times s_o = 3.0 \times 3.0 = 9.0\ \text{cm}
-        note: Rearranged from $m = \dfrac{f}{s_o}$.
+        note: The object's distance beyond the focal point is the Newtonian $s_o$, so $m = \dfrac{f}{s_o}$ rearranges to give the focal length directly.
       - math: d_o = s_o + f = 3.0 + 9.0 = 12\ \text{cm}
       - math: s_i = \dfrac{f^2}{s_o} = \dfrac{81}{3.0} = 27\ \text{cm}
       - math: d_i = f + s_i = 9.0 + 27 = 36\ \text{cm}

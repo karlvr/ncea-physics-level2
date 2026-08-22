@@ -2,7 +2,7 @@
 
 ---
 
-C1 forced a current through a magnetic field and found a force on it. C2 let a single charge move through a field on its own, and found the same force by a different route, $F = Bqv$. This lesson turns the geometry around a third time: instead of using a magnetic force to make something move, it lets something move on its own and reads a force out of it — not as a push this time, but as a voltage.
+C1 forced a current through a magnetic field and found a force on it. C2 let a single charge move through a field on its own, and found the same force by a different route, $F = Bqv$. This lesson turns the arrangement around: instead of using a magnetic force to make something move, it moves a conductor across the field and reads out what the same force produces — not a push this time, but a voltage.
 
 A straight conductor carried across a field has its own free charges carried through that field with it, and the force on them does something a current-carrying wire alone cannot: it builds up a voltage between the conductor's two ends, $V = BvL$. It is the last relationship the standard asks for, and it closes electromagnetism the way it opened — a magnetic field and a moving charge — with cause and effect exchanged.
 
@@ -10,7 +10,7 @@ A straight conductor carried across a field has its own free charges carried thr
 
 ## The moving rod
 
-A straight conductor pushed across a magnetic field carries its own free electrons through that field along with it, moving at the rod's own velocity $v$. Each electron is now exactly the moving charge C2 describes, so each one feels a force $F = Bqv$. The direction comes from the same right-hand rule: thumb along the velocity a positive charge would have, fingers along the field, palm giving the force on a positive charge — and the electron, being negative, feels the force the other way, as C2 established.
+A straight conductor pushed across a magnetic field carries its own free electrons through that field along with it, moving at the rod's own velocity $v$. Each electron is now exactly the moving charge C2 describes, so each one feels a force $F = Bqv$. The direction comes from the same right-hand rule: point the fingers of the right hand along the field, the thumb along the direction a positive charge moves, and the force pushes flat out of the palm — and the electron, being negative, feels the force the other way, as C2 established.
 
 A conductor moving through a field this way is said to cut the field. It names nothing new — just a conductor's free charges being carried through a field by the conductor's own motion — but it is the examiner's own word for it, and worth knowing on sight.
 
@@ -48,9 +48,9 @@ steps:
     note: Thumb up the page along $v$, fingers out of the page along $B$ — the palm gives a force on a positive charge to the right, so the force on each electron is to the left. The left end collects the excess of electrons.
 ```
 
-The force acts on every free electron in the rod at once, all pushed the same way along its length. They pile up at one end, leaving the other short of electrons — the rod polarises into a negative end and a positive end, the same charge separation A1's plates start with, except nothing placed the charge there directly: the field did it, acting on charge that was already moving.
+The force acts on every free electron in the rod at once, all pushed the same way along its length. They pile up at one end, leaving the other short of electrons — the rod polarises into a negative end and a positive end, the same charge separation A1's plates start with, except nothing placed the charge there directly: the magnetic field did it, acting on charge that was already moving.
 
-Isolated, the rod stops there: charge separates until the balance is reached, and nothing more happens. Wired into a complete circuit instead — the two rails a generator's coil slides along, in the standard's own diagrams — the rod behaves like a battery. It goes on pushing electrons around the circuit for as long as it keeps moving, and stops the moment it does.
+Isolated, the rod stops there: charge separates until the balance is reached, and nothing more happens. Wired into a complete circuit instead — the rod-and-rails arrangement the standard's own diagrams draw — the rod behaves like a battery. It goes on pushing electrons around the circuit for as long as it keeps moving, and stops the moment it does.
 
 ```practice
 caption: direction along the rod
@@ -84,7 +84,7 @@ questions:
 
 ## From force to voltage
 
-Charge does not go on separating forever. As electrons collect at one end, that end grows negative and the other positive, and a voltage now exists between them — across the rod's length $L$, exactly as A1 defines a field across any separation of charge, $E = \dfrac{V}{d}$. That field pushes back on the next electron trying to join the crowd, opposing the very force that carried the earlier ones there ($F = Eq$, again from A1). Each electron that moves closes the gap between the two forces a little further, until they exactly balance — and at that point, no more charge moves.
+Charge does not go on separating forever. As electrons collect at one end, that end grows negative and the other positive, and a voltage now exists between them — across the rod's length $L$, exactly as A1 defines a field across any separation of charge, $E = \dfrac{V}{d}$. That field pushes back on the next electron arriving, opposing the force that carried the earlier ones there ($F = Eq$, again from A1). Each electron that moves narrows the difference between the two forces, until they exactly balance — and at that point, no more charge moves.
 
 ```figure
 caption: From force to voltage
@@ -102,7 +102,7 @@ steps:
 $V = BvL$ grows in direct proportion to the field, the speed, and the length in the field — double any one of the three and the voltage doubles. Nothing in the derivation was new: it used C2's force on a moving charge and A1's field between separated charge, meeting in the one object that is both a mover of charge and a container of it.
 
 ```figure
-caption: A number to check the shape of it
+caption: Calculating an induced voltage
 steps:
   - math: V = BvL
     note: A rod $1.5\ \text{m}$ long moves at $6.0\ \text{m s}^{-1}$ across a field of $0.20\ \text{T}$.
@@ -127,7 +127,7 @@ questions:
       - math: v = \dfrac{V}{BL}
       - math: v = \dfrac{5.0\times10^{-4}}{50\times10^{-6} \times 2.0}
       - math: v = 5.0\ \text{m s}^{-1}
-  - ask: A kayak's aluminium paddle shaft, $0.60\ \text{m}$ long, moves at $4.0\ \text{m s}^{-1}$ through a magnetic field, and has $0.048\ \text{V}$ induced across it. Calculate the strength of the field.
+  - ask: A conducting rod $0.60\ \text{m}$ long is moved at $4.0\ \text{m s}^{-1}$ between the poles of a large magnet, and has $0.048\ \text{V}$ induced across it. Calculate the strength of the field.
     grade: merit
     working:
       - math: V = BvL
@@ -140,7 +140,7 @@ questions:
 
 ## When there is no induced voltage
 
-Two ways to switch the voltage off, and both come from $F = Bqv$ itself. A rod sitting still has $v = 0$, so no force acts on any charge, and nothing separates — a stationary conductor carries no induced voltage no matter how strong the field around it is. A moving rod can still induce nothing if it moves the wrong way: $F = Bqv$ vanishes whenever $v$ and $B$ point along the same line, the identical condition that zeroes the force in C1 and C2. A rod sliding along field lines, rather than across them, carries its charges along with the field rather than through it, and $F = Bqv$ never gets a grip on them.
+Two ways to switch the voltage off, and both come from $F = Bqv$ itself. A rod sitting still has $v = 0$, so no force acts on any charge, and nothing separates — a stationary conductor carries no induced voltage no matter how strong the field around it is. A moving rod can still induce nothing if it moves the wrong way: $F = Bqv$ vanishes whenever $v$ and $B$ point along the same line, the identical condition that zeroes the force in C1 and C2. A rod sliding along field lines, rather than across them, carries its charges along with the field rather than through it, and no force ever acts on them.
 
 ```figure
 caption: Moving along the field instead of across it
@@ -260,7 +260,7 @@ questions:
       - note: Because the circuit is complete, this voltage drives a current around it, through the rod and the resistor.
       - note: The rod is now a current-carrying conductor sitting in the magnetic field, so it feels a force, $F = BIL$, from the same relationship as C1.
       - note: By the right-hand rule, this force acts opposite to the rod's own motion.
-      - note: An opposing force means the rod decelerates — the faster it goes, the larger the current and the larger the opposing force, until it eventually comes to rest.
+      - note: An opposing force means the rod decelerates. As it slows, the induced voltage, the current and the opposing force all shrink with it, so the rod loses speed gradually until it comes to rest.
 ```
 
 ---
