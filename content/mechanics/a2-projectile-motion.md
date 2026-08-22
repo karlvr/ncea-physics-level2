@@ -102,10 +102,9 @@ questions:
   - ask: Explain why the horizontal component of the javelin's velocity stays the same throughout its flight, while the vertical component does not.
     grade: merit
     working:
-      - math: a = 0 \quad\textsf{(horizontal)}
-        note: Ignoring air resistance, nothing acts on the javelin sideways once it leaves the hand, so its horizontal velocity cannot change.
-      - math: a = -9.8\ \text{m s}^{-2} \quad\textsf{(vertical)}
-        note: Gravity acts on the javelin for the whole flight, giving the vertical component a constant downward acceleration — the free fall of A1 — so it steadily decreases, reaches zero, and reverses.
+      - note: Ignoring air resistance, nothing acts on the javelin sideways once it leaves the hand, so its horizontal acceleration is zero and its horizontal velocity cannot change.
+      - note: Gravity acts on the javelin for the whole flight, giving the vertical component a constant downward acceleration of $9.8\ \text{m s}^{-2}$ — the free fall of A1.
+      - note: The vertical component therefore steadily decreases, reaches zero at the highest point, and reverses.
 ```
 
 ---
@@ -153,7 +152,7 @@ questions:
     grade: achieved
     working:
       - math: d = v_i t = 12.0 \times 1.50 = 18.0\ \text{m}
-  - ask: Jono throws a rugby ball to Mere, who is standing $4.00\ \text{m}$ away, at the same height the ball leaves his hand. The ball leaves his hand at $6.00\ \text{m s}^{-1}$, at $35.0^\circ$ above the horizontal. Calculate whether the ball reaches her.
+  - ask: Jono throws a rugby ball to Mere, who is standing $4.00\ \text{m}$ away, at the same height the ball leaves his hand. The ball leaves his hand at $6.00\ \text{m s}^{-1}$, at $35.0^\circ$ above the horizontal. By calculating, decide whether the ball reaches her.
     grade: merit
     working:
       - math: v_i\cos\theta = 6.00\cos(35.0^\circ) = 4.91\ \text{m s}^{-1} \qquad v_i\sin\theta = 6.00\sin(35.0^\circ) = 3.44\ \text{m s}^{-1}
@@ -216,8 +215,8 @@ questions:
   - ask: State why the acceleration of a projectile is the same throughout its flight, both while it is rising and while it is falling, ignoring air resistance.
     grade: achieved
     working:
-      - math: a = -9.8\ \text{m s}^{-2} \quad\textsf{throughout}
-        note: Gravity is the only thing acting on the projectile once it is released, and it acts the whole time the projectile is in the air, without pausing or reversing at the highest point.
+      - note: Gravity is the only force acting on the projectile once it is released, and it acts the whole time the projectile is in the air, without pausing or reversing at the highest point.
+      - note: The acceleration is therefore a constant $9.8\ \text{m s}^{-2}$ downward, while the projectile rises and while it falls alike.
   - ask: A golfer drives the ball into the air at $24.0\ \text{m s}^{-1}$, at $32.0^\circ$ above the horizontal. Show that the vertical component of the initial velocity is $12.7\ \text{m s}^{-1}$.
     grade: achieved
     from: "2023"
@@ -225,14 +224,12 @@ questions:
       - math: v_i\sin\theta = 24.0\sin(32.0^\circ)
       - math: v_i\sin\theta = 12.7\ \text{m s}^{-1}
   - ask: A player takes two penalty kicks with two different balls, kicking each at the same speed and the same angle above the ground. The second ball is heavier than the first. Ignoring air resistance, explain how the maximum height and the time in the air of the second ball compare with those of the first.
-    grade: merit
+    grade: excellence
     from: "2025"
     working:
-      - math: a = -9.8\ \text{m s}^{-2} \quad\textsf{(both balls)}
-        note: Ignoring air resistance, gravity gives every object the same acceleration regardless of its mass — the free fall result A1 already established.
-      - math: v_i\sin\theta \quad\textsf{the same for both balls}
-        note: Since the initial velocity and the acceleration are identical for both balls, every equation of vertical motion gives the same result for each — mass does not appear in any of them.
-      - math: \therefore\ \textsf{the maximum height and the time in the air are the same for both balls}
+      - note: Ignoring air resistance, gravity gives every object the same acceleration, $9.8\ \text{m s}^{-2}$ downward, regardless of its mass — the free fall result A1 already established.
+      - note: Both balls are kicked at the same speed and angle, so their vertical components of initial velocity, $v_i\sin\theta$, are also the same.
+      - note: The vertical motion is fixed entirely by the initial velocity and the acceleration, and mass appears in neither — so the maximum height and the time in the air are the same for both balls.
   - ask: At a kiwifruit-throwing competition, a competitor throws a kiwifruit at $14.0\ \text{m s}^{-1}$, at $45.0^\circ$ above the horizontal. Calculate the horizontal distance it travels before landing.
     grade: merit
     working:
@@ -260,15 +257,16 @@ questions:
       - math: v_i\sin\theta = 22.0\sin(30.0^\circ) = 11.0\ \text{m s}^{-1}
       - math: d = 11.0(1.57) - \tfrac{1}{2}(9.8)(1.57)^2 = 5.19\ \text{m}
         note: The height of the ball above the ground at that moment.
-      - math: 5.19\ \text{m} > 2.50\ \text{m} \quad\therefore\ \textsf{the ball clears the crossbar}
-  - ask: A ball is launched from level ground at $20.0\ \text{m s}^{-1}$, at $30.0^\circ$ above the horizontal. Calculate the speed and direction of its velocity the instant before it lands.
+      - math: 5.19\ \text{m} > 2.50\ \text{m}
+        note: The ball is above the crossbar as it passes over it, so the kick is good.
+  - ask: A ball is launched from level ground at $20.0\ \text{m s}^{-1}$, at $30.0^\circ$ above the horizontal. State the speed and direction of its velocity the instant before it lands, and justify the answer.
     grade: excellence
     working:
-      - math: v_i\cos\theta = 17.3\ \text{m s}^{-1} \quad\textsf{unchanged for the whole flight}
-      - math: v_i\sin\theta = 10.0\ \text{m s}^{-1}\ \textsf{at launch} \quad\Rightarrow\quad -10.0\ \text{m s}^{-1}\ \textsf{at landing}
-        note: The flight is symmetric about its highest point, so the ball returns to launch height moving downward at the same speed it went up.
-      - math: v_f = \sqrt{17.3^2 + 10.0^2} = 20.0\ \text{m s}^{-1}
-      - math: \theta = \tan^{-1}\left(\tfrac{10.0}{17.3}\right) = 30.0^\circ\ \textsf{below the horizontal}
+      - math: v_i\cos\theta = 20.0\cos(30.0^\circ) = 17.3\ \text{m s}^{-1}
+        note: The horizontal component is the same at landing as at launch — ignoring air resistance, nothing acts on the ball horizontally.
+      - math: v_i\sin\theta = 20.0\sin(30.0^\circ) = 10.0\ \text{m s}^{-1}
+        note: The flight is symmetric about its highest point, so at landing the vertical component has returned to this size, now directed downward.
+      - note: Both components match the launch values with the vertical one reversed, so the landing velocity is $20.0\ \text{m s}^{-1}$ at $30.0^\circ$ below the horizontal — the launch velocity mirrored in the ground.
 ```
 
 ---

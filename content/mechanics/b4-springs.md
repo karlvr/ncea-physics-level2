@@ -30,7 +30,7 @@ The size of the force follows from $F = kx$; its direction follows from the minu
 ```practice
 caption: the force–extension relationship
 questions:
-  - ask: A drawer's spring-loaded latch has a spring constant of $60\ \text{N m}^{-1}$ and is compressed $0.15\ \text{m}$ when the drawer is pushed shut. Calculate the size of the force in the spring.
+  - ask: A screen door's closing spring has a spring constant of $60\ \text{N m}^{-1}$ and is stretched $0.15\ \text{m}$ when the door is opened. Calculate the size of the force in the spring.
     grade: achieved
     working:
       - math: F = kx
@@ -48,8 +48,8 @@ questions:
     working:
       - math: F = -kx
         note: The minus sign says the spring's force always acts to undo the extension that produced it.
-      - math: \textsf{the springs are stretched downward as the person lands}
-      - math: \therefore\ \textsf{the springs' force acts upward, back toward their natural length, cushioning the landing}
+      - note: The springs are stretched downward as the person lands.
+      - note: The springs' force therefore acts upward, back toward their natural length, cushioning the landing.
 ```
 
 ---
@@ -209,8 +209,6 @@ questions:
 
 ## Practice
 
-Work these on paper before revealing anything. They are ordered easiest first, and the band each one is pitched at is the band the marker would award for doing it well.
-
 ```practice
 questions:
   - ask: A dog lead's spring-loaded shock absorber has a spring constant of $400\ \text{N m}^{-1}$. Calculate the force in the spring when it is stretched $0.030\ \text{m}$.
@@ -249,19 +247,19 @@ questions:
       - math: E_p = \tfrac{1}{2}kx^2
       - math: E_p = \tfrac{1}{2} \times 500 \times 0.040^2
       - math: E_p = 0.40\ \text{J}
-  - ask: A pogo stick's spring stores $2.5\ \text{J}$ of elastic potential energy when compressed, with a spring constant of $500\ \text{N m}^{-1}$. Calculate the compression.
+  - ask: A stapler's spring stores $0.90\ \text{J}$ of elastic potential energy when compressed, with a spring constant of $500\ \text{N m}^{-1}$. Calculate the compression.
     grade: merit
     working:
       - math: E_p = \tfrac{1}{2}kx^2
-      - math: 2.5 = \tfrac{1}{2} \times 500 \times x^2
-      - math: x^2 = 0.010 \qquad x = 0.10\ \text{m}
+      - math: 0.90 = \tfrac{1}{2} \times 500 \times x^2
+      - math: x^2 = 0.0036 \qquad x = 0.060\ \text{m}
   - ask: A garage door's spring stretches as the door is lowered. Explain, using $F = -kx$, why the stretched spring makes the door easier to lift back up.
     grade: merit
     working:
       - math: F = -kx
         note: The minus sign says the spring's force opposes the extension that produced it.
-      - math: \textsf{the spring is stretched as the door is lowered}
-      - math: \therefore\ \textsf{the spring's force acts to shorten itself, pulling upward on the door and adding to the lifting force}
+      - note: The spring is stretched as the door is lowered.
+      - note: The spring's force therefore acts to shorten itself, pulling upward on the door and adding to the lifting force.
   - ask: A market trolley's crate rests evenly on four identical springs. The total load on the springs is $200\ \text{N}$, and each compresses $0.020\ \text{m}$. Calculate the elastic potential energy stored in one spring.
     grade: excellence
     working:

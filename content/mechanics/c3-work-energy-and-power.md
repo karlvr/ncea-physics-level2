@@ -18,8 +18,8 @@ Work is the energy transferred when a force acts through a displacement: $W = Fd
 caption: Work done by an angled pull
 steps:
   - math: W = Fd\cos\theta
-    note: A shearer drags a wool bale across the shed floor with a rope, tension $F = 180\ \text{N}$, held at $40°$ above the floor. Only the component of the force along the direction of motion does work.
-  - math: W = 180 \times \cos 40° \times 6.0
+    note: A shearer drags a wool bale across the shed floor with a rope, tension $F = 180\ \text{N}$, held at $40^\circ$ above the floor. Only the component of the force along the direction of motion does work.
+  - math: W = 180 \times \cos 40^\circ \times 6.0
     note: The bale moves $d = 6.0\ \text{m}$ in a straight line; substitute the tension, the angle, and the distance together.
   - math: W = 830\ \text{J}
     note: A force acting perpendicular to the motion — the floor's support force on the bale, or the rope held straight up — does no work at all, however large it is, since its component along the direction of travel is zero.
@@ -38,19 +38,19 @@ questions:
     working:
       - math: W = Fd
       - math: W = 190 \times 5.0 = 950\ \text{J}
-  - ask: A kayak is dragged up a boat ramp by a winch cable held at $35°$ to the ramp, tension $210\ \text{N}$, over a distance of $7.0\ \text{m}$. Calculate the work done by the cable.
+  - ask: A kayak is dragged up a boat ramp by a winch cable held at $35^\circ$ to the ramp, tension $210\ \text{N}$, over a distance of $7.0\ \text{m}$. Calculate the work done by the cable.
     grade: merit
     working:
       - math: W = Fd\cos\theta
         note: Only the component of the tension along the ramp does work.
-      - math: W = 210 \times \cos 35° \times 7.0
+      - math: W = 210 \times \cos 35^\circ \times 7.0
       - math: W = 1200\ \text{J}
-  - ask: A dinghy is dragged up a boat ramp by a winch cable held at $25°$ to the ramp, tension $260\ \text{N}$, over a distance of $9.0\ \text{m}$. Calculate the work done by the cable.
+  - ask: A dinghy is dragged up a boat ramp by a winch cable held at $25^\circ$ to the ramp, tension $260\ \text{N}$, over a distance of $9.0\ \text{m}$. Calculate the work done by the cable.
     grade: merit
     working:
       - math: W = Fd\cos\theta
         note: Only the component of the tension along the ramp does work.
-      - math: W = 260 \times \cos 25° \times 9.0
+      - math: W = 260 \times \cos 25^\circ \times 9.0
       - math: W = 2100\ \text{J}
 ```
 
@@ -98,7 +98,7 @@ questions:
       - math: d = 36\ \text{m}
 ```
 
-Work sets kinetic energy directly, without needing time, and the two braking questions show what that buys: the stopping distance follows from the force and the speed alone, the same distance C1's crumple zones and airbags shorten by the same force acting over more of it.
+Work sets kinetic energy directly, without needing time, and the two braking questions show what that buys: the stopping distance follows from the force and the speed alone. A crumple zone reads the same way in energy terms as it did in C1's impulse terms — the same kinetic energy removed over a longer distance needs a smaller force.
 
 ---
 
@@ -165,7 +165,7 @@ questions:
         note: All the kinetic energy becomes elastic potential energy, so the two are equal.
       - math: x = v\sqrt{\dfrac{m}{k}}
         note: Rearranged, $x$ is directly proportional to $v$ — the mass and the spring constant do not change.
-      - math: \therefore\;\textsf{doubling the speed doubles the compression distance}
+      - note: Doubling the speed therefore doubles the compression distance.
 ```
 
 ---
@@ -264,11 +264,10 @@ questions:
     working:
       - math: W = mg\Delta h
         note: The height gained is the same by either track, so the work done against gravity is the same.
-      - math: \textsf{steep track, shorter } d \Rightarrow \textsf{larger average force}
-        note: The same work spread over a shorter distance needs a larger force, from $W=Fd$.
+      - note: The same work is spread over the steep track's shorter distance, so from $W = Fd$ the steep track needs the larger average force.
       - math: P = \dfrac{W}{t}
         note: The work is equal on both tracks, but the steep track takes less time.
-      - math: \therefore\;\textsf{the steep track needs more force but more power; the gentle track needs less force and less power, for the same total work}
+      - note: The steep track therefore needs more force and delivers more power; the gentle track needs less of each — for the same total work.
 ```
 
 ---
@@ -276,18 +275,17 @@ questions:
 ## Practice
 
 ```practice
-caption: mixed
 questions:
   - ask: A mountain bike and rider, total mass $82\ \text{kg}$, travel at $6.5\ \text{m s}^{-1}$. Calculate their kinetic energy.
     grade: achieved
     working:
       - math: E_k = \tfrac12mv^2
       - math: E_k = \tfrac12 \times 82 \times 6.5^2 = 1700\ \text{J}
-  - ask: A garden trailer is pulled by a rope held at $20°$ above the horizontal, tension $150\ \text{N}$, over a distance of $10\ \text{m}$. Calculate the work done by the tension.
+  - ask: A garden trailer is pulled by a rope held at $20^\circ$ above the horizontal, tension $150\ \text{N}$, over a distance of $10\ \text{m}$. Calculate the work done by the tension.
     grade: achieved
     working:
       - math: W = Fd\cos\theta
-      - math: W = 150 \times \cos 20° \times 10
+      - math: W = 150 \times \cos 20^\circ \times 10
       - math: W = 1400\ \text{J}
   - ask: A packhouse conveyor motor raises a bin of kiwifruit weighing $450\ \text{N}$ through $2.2\ \text{m}$ in $6.0\ \text{s}$. Calculate the power output of the motor.
     grade: merit
@@ -323,18 +321,18 @@ questions:
       - math: d = \dfrac{mv_i^2}{2F}
         note: Rearranged for the distance, with the force and the initial speed fixed and equal for both utes.
       - math: d \propto m
-      - math: \therefore\;\textsf{the heavier ute needs twice the stopping distance for the same braking force}
-  - ask: A dodgem car, mass $250\ \text{kg}$ with its rider, moving at $3.0\ \text{m s}^{-1}$, collides with a stationary dodgem car of mass $300\ \text{kg}$, and the two lock together. Calculate the kinetic energy before and after the collision, and state what became of the difference.
+      - note: The heavier ute therefore needs twice the stopping distance for the same braking force and speed.
+  - ask: A dodgem car, mass $200\ \text{kg}$ with its rider, moving at $3.0\ \text{m s}^{-1}$, collides with a stationary dodgem car of mass $300\ \text{kg}$, and the two lock together. Calculate the kinetic energy before and after the collision, and state what became of the difference.
     grade: excellence
     working:
-      - math: mv_i = (m_1+m_2)v_f
+      - math: m_1v_{1i} = (m_1+m_2)v_f
         note: Momentum is conserved through the collision, as in C2.
-      - math: 250 \times 3.0 = 550 \times v_f
-      - math: v_f = 1.4\ \text{m s}^{-1}
+      - math: 200 \times 3.0 = 500 \times v_f
+      - math: v_f = 1.2\ \text{m s}^{-1}
         note: The combined speed has to be found before either kinetic energy can be.
-      - math: E_{k,i} = \tfrac12 \times 250 \times 3.0^2 = 1100\ \text{J}
-      - math: E_{k,f} = \tfrac12 \times 550 \times 1.4^2 = 540\ \text{J}
-      - math: \therefore\;\textsf{about 560 J of kinetic energy did not survive the collision — it became heat, sound, and the deformation of the two cars}
+      - math: E_{k,i} = \tfrac12 \times 200 \times 3.0^2 = 900\ \text{J}
+      - math: E_{k,f} = \tfrac12 \times 500 \times 1.2^2 = 360\ \text{J}
+      - note: The missing $540\ \text{J}$ of kinetic energy did not survive the collision — it became heat, sound, and the deformation of the two cars. The momentum total, by contrast, survived in full.
 ```
 
 ---

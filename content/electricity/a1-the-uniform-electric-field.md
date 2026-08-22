@@ -50,7 +50,7 @@ steps:
 
 A field line drawn this way carries two pieces of information at once: its direction shows the direction of the force a positive charge would feel there, and the even spacing shows the field is the same strength everywhere between the plates. Only very close to the edges of the plates does the field weaken and curve outward; everywhere well inside them it keeps this same straight, even pattern, and the standard's questions treat it as uniform throughout.
 
-That fixed, unchanging direction is what makes a single number enough to describe the whole field, rather than a different number at every point — a single number is exactly what field strength turns out to be.
+That fixed, unchanging direction is what makes a single number enough to describe the whole field, rather than a different number at every point.
 
 ```practice
 caption: field direction
@@ -58,7 +58,7 @@ questions:
   - ask: Two parallel plates are connected to a cell, with the upper plate positive. State the direction of the electric field between the plates.
     grade: achieved
     working:
-      - math: '\textsf{Downward, from the positive plate to the negative plate.}'
+      - note: Downward, from the positive upper plate to the negative lower plate.
   - ask: Two parallel plates $4.0\ \text{cm}$ apart are connected to a cell so that the lower plate is positive. Sketch the field lines between the plates.
     grade: achieved
     working:
@@ -88,7 +88,7 @@ questions:
 
 ## Field strength
 
-Field strength $E$ says how strong the field is between the plates, and it depends on only two things: the voltage $V$ across them, set by whatever they're connected to, and the distance $d$ separating them.
+Field strength $E$ says how strong the field is between the plates, and it depends on only two things: the voltage $V$ across them, set by the supply they are connected to, and the distance $d$ separating them.
 
 ```figure
 caption: Finding the field strength
@@ -102,7 +102,7 @@ steps:
 
 Doubling the voltage doubles the field; doubling the separation halves it for the same voltage, because the same potential difference is now spread over twice the distance. Field strength carries the unit $\text{V m}^{-1}$; because $F = Eq$ gives the same quantity as force per charge, $\text{N C}^{-1}$ describes it equally, and either satisfies the examiner.
 
-Field strength is now a single number, ready to say how hard the field pushes on any charge placed inside it.
+Field strength is a single number, and the force on any charge placed inside the field is read from it.
 
 ```practice
 caption: field strength
@@ -156,7 +156,7 @@ questions:
   - ask: A field points from left to right. State the direction of the force on a negative charge placed inside it.
     grade: achieved
     working:
-      - math: '\textsf{From right to left, opposite the field, because the charge is negative.}'
+      - note: From right to left, opposite the field, because the charge is negative.
   - ask: Two plates $0.40\ \text{m}$ apart are connected to a $120\ \text{V}$ supply. Calculate the force on a charge of $5.0 \times 10^{-9}\ \text{C}$ placed between them.
     grade: merit
     working:
@@ -171,7 +171,7 @@ questions:
 
 ## Balancing the electric force and weight
 
-A charge inside the field also has weight, $F = mg$, acting straight down regardless of the field. Ordinarily the two forces just add to whatever else is acting on the charge, but for the right combination of voltage, charge and mass, the electric force can be made to exactly cancel the weight, and the charge hangs motionless in the field. This is the shape behind Millikan's oil-drop experiment, which used exactly this balance to measure the charge on a single electron.
+A charge inside the field also has weight, $F = mg$, acting straight down regardless of the field. Ordinarily the two forces add to whatever else is acting on the charge, but for the right combination of voltage, charge and mass, the electric force can be made to exactly cancel the weight, and the charge hangs motionless in the field. This is the shape behind Millikan's oil-drop experiment, which used exactly this balance to measure the charge on a single electron.
 
 ```figure
 caption: The two forces on a stationary drop
@@ -213,7 +213,7 @@ steps:
   - math: V = 1.4 \times 10^{2}\ \text{V}
 ```
 
-Whichever quantity a question asks for — the voltage needed, the charge on the drop, its mass — the method is the same: state the balance, substitute the field strength, and solve for the one unknown. The balance answers what keeps the drop still, not what happens once it starts to move — that question is still to come.
+Whichever quantity a question asks for — the voltage needed, the charge on the drop, its mass — the method is the same: state the balance, substitute the field strength, and solve for the one unknown. The balance answers what keeps the drop still, not what happens once it starts to move.
 
 ```practice
 caption: balancing the forces
@@ -252,8 +252,9 @@ questions:
     grade: achieved
     working:
       - math: F = Eq = 2.0 \times 10^5 \times 3.2 \times 10^{-19}
+        note: The magnitude of the charge gives the size of the force; the sign decides only its direction.
       - math: F = 6.4 \times 10^{-14}\ \text{N}
-      - math: '\textsf{Direction: from right to left, opposite the field, because the charge is negative.}'
+      - note: The direction is from right to left, opposite the field, because the charge is negative.
   - ask: Two parallel plates $3.0\ \text{cm}$ apart are connected across a $9.0\ \text{V}$ supply. Show that the electric field strength between them is $300\ \text{V m}^{-1}$.
     grade: achieved
     from: "2023"
@@ -268,7 +269,7 @@ questions:
         note: The field strength found from the force, before the voltage that produces it.
       - math: E = 2.00 \times 10^6\ \text{V m}^{-1}
       - math: V = Ed = 2.00 \times 10^6 \times 2.00 \times 10^{-3}
-      - math: V = 4.0 \times 10^3\ \text{V}
+      - math: V = 4.00 \times 10^3\ \text{V}
   - ask: A charged drop of mass $6.0 \times 10^{-15}\ \text{kg}$ is held stationary between two plates $3.0\ \text{mm}$ apart, connected to a $147\ \text{V}$ supply. Calculate the magnitude of the charge on the drop.
     grade: merit
     working:
@@ -281,10 +282,10 @@ questions:
     grade: merit
     from: "2025"
     working:
-      - math: '\textsf{The weight of the drop acts downward, unaffected by the plates.}'
-      - math: '\textsf{The field points from the positive upper plate to the negative lower plate, so downward.}'
-      - math: '\textsf{The charge on the drop is negative, so the electric force on it points opposite the field, upward.}'
-      - math: '\textsf{With the two forces equal in size and opposite in direction, the net force is zero and the drop stays stationary.}'
+      - note: The weight of the drop acts downward, unaffected by the plates.
+      - note: The field points from the positive upper plate to the negative lower plate, so downward.
+      - note: The charge on the drop is negative, so the electric force on it points opposite the field, upward.
+      - note: With the two forces equal in size and opposite in direction, the net force is zero and the drop stays stationary.
   - ask: In one experiment, an oil drop of mass $1.96 \times 10^{-15}\ \text{kg}$ is held stationary between two plates $1.60 \times 10^{-2}\ \text{m}$ apart, connected to a $640\ \text{V}$ supply. Calculate the number of excess electrons on the oil drop, to the nearest whole number.
     grade: excellence
     from: "2024"

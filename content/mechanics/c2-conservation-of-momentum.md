@@ -38,13 +38,13 @@ That one equation — total momentum before equals total momentum after — cove
 ```practice
 caption: conservation
 questions:
-  - ask: A 0.350 kg bowl moving at $2.4\ \text{m s}^{-1}$ strikes a second, stationary 0.350 kg bowl. Calculate the total momentum of the pair immediately before the collision, and state the total momentum immediately after, with a reason.
+  - ask: A $0.350\ \text{kg}$ bowl moving at $2.4\ \text{m s}^{-1}$ strikes a second, stationary $0.350\ \text{kg}$ bowl. Calculate the total momentum of the pair immediately before the collision, and state the total momentum immediately after, with a reason.
     grade: achieved
     working:
       - math: p_i = 0.350(2.4) + 0.350(0) = 0.84\ \text{kg m s}^{-1}
       - math: p_f = 0.84\ \text{kg m s}^{-1}
         note: Momentum is conserved because no outside force acts on the pair, so the total does not change.
-  - ask: A 0.500 kg hockey ball moving at $3.0\ \text{m s}^{-1}$ strikes a second, stationary 0.500 kg ball. Calculate the total momentum of the pair immediately before the collision, and state the total momentum immediately after, with a reason.
+  - ask: A $0.500\ \text{kg}$ hockey ball moving at $3.0\ \text{m s}^{-1}$ strikes a second, stationary $0.500\ \text{kg}$ ball. Calculate the total momentum of the pair immediately before the collision, and state the total momentum immediately after, with a reason.
     grade: achieved
     working:
       - math: p_i = 0.500(3.0) + 0.500(0) = 1.5\ \text{kg m s}^{-1}
@@ -93,13 +93,13 @@ Coupling leaves the fewest unknowns: one final velocity, shared by both objects,
 ```practice
 caption: coupling
 questions:
-  - ask: A 20 kg trolley moving at $3.0\ \text{m s}^{-1}$ collides with a stationary 40 kg trolley, and the two couple together. Calculate their common velocity after the collision.
+  - ask: A $20\ \text{kg}$ trolley moving at $3.0\ \text{m s}^{-1}$ collides with a stationary $40\ \text{kg}$ trolley, and the two couple together. Calculate their common velocity after the collision.
     grade: achieved
     working:
       - math: 20(3.0) + 40(0) = (20+40)v_f
       - math: 60 = 60v_f
       - math: v_f = 1.0\ \text{m s}^{-1}
-  - ask: A 30 kg trolley moving at $6.0\ \text{m s}^{-1}$ collides with a stationary 60 kg trolley, and the two couple together. Calculate their common velocity after the collision.
+  - ask: A $30\ \text{kg}$ trolley moving at $6.0\ \text{m s}^{-1}$ collides with a stationary $60\ \text{kg}$ trolley, and the two couple together. Calculate their common velocity after the collision.
     grade: achieved
     working:
       - math: 30(6.0) + 60(0) = (30+60)v_f
@@ -110,14 +110,14 @@ questions:
     working:
       - note: The total kinetic energy immediately after a coupling collision is less than the total immediately before it.
       - note: A coupling collision generally converts some kinetic energy into heat, sound and deformation as the objects join, even though momentum is conserved.
-  - ask: A 25 kg trolley moving at $v$ collides with a stationary 75 kg trolley, and the two couple together and move off at $0.80\ \text{m s}^{-1}$. Calculate $v$.
+  - ask: A $25\ \text{kg}$ trolley moving at $v$ collides with a stationary $75\ \text{kg}$ trolley, and the two couple together and move off at $0.80\ \text{m s}^{-1}$. Calculate $v$.
     grade: merit
     working:
       - math: 25v + 75(0) = (25+75)(0.80)
         note: The final combined momentum is known, so the equation is rearranged for the unknown initial velocity instead.
       - math: 25v = 80
       - math: v = 3.2\ \text{m s}^{-1}
-  - ask: A 40 kg trolley moving at $v$ collides with a stationary 60 kg trolley, and the two couple together and move off at $1.6\ \text{m s}^{-1}$. Calculate $v$.
+  - ask: A $40\ \text{kg}$ trolley moving at $v$ collides with a stationary $60\ \text{kg}$ trolley, and the two couple together and move off at $1.6\ \text{m s}^{-1}$. Calculate $v$.
     grade: merit
     working:
       - math: 40v + 60(0) = (40+60)(1.6)
@@ -154,26 +154,26 @@ Rebounding costs the equation nothing extra — it is the same total, split acro
 ```practice
 caption: rebounding
 questions:
-  - ask: A 2.0 kg trolley moving at $5.0\ \text{m s}^{-1}$ collides with a stationary 3.0 kg trolley and bounces back at $1.0\ \text{m s}^{-1}$. Calculate the velocity of the 3.0 kg trolley after the collision.
+  - ask: A $2.0\ \text{kg}$ trolley moving at $5.0\ \text{m s}^{-1}$ collides with a stationary $3.0\ \text{kg}$ trolley and bounces back at $1.0\ \text{m s}^{-1}$. Calculate the velocity of the $3.0\ \text{kg}$ trolley after the collision.
     grade: achieved
     working:
       - math: 2.0(5.0) + 3.0(0) = 2.0(-1.0) + 3.0v_{2f}
       - math: 10 = -2.0 + 3.0v_{2f}
       - math: v_{2f} = 4.0\ \text{m s}^{-1}
-  - ask: A 3.0 kg trolley moving at $4.0\ \text{m s}^{-1}$ collides with a stationary 6.0 kg trolley and bounces back at $1.0\ \text{m s}^{-1}$. Calculate the velocity of the 6.0 kg trolley after the collision.
+  - ask: A $3.0\ \text{kg}$ trolley moving at $4.0\ \text{m s}^{-1}$ collides with a stationary $6.0\ \text{kg}$ trolley and bounces back at $1.0\ \text{m s}^{-1}$. Calculate the velocity of the $6.0\ \text{kg}$ trolley after the collision.
     grade: achieved
     working:
       - math: 3.0(4.0) + 6.0(0) = 3.0(-1.0) + 6.0v_{2f}
       - math: 12 = -3.0 + 6.0v_{2f}
       - math: v_{2f} = 2.5\ \text{m s}^{-1}
-  - ask: A 0.50 kg ball moving at $4.0\ \text{m s}^{-1}$ to the right collides head-on with a 0.30 kg ball moving at $2.0\ \text{m s}^{-1}$ to the left. After the collision the 0.50 kg ball moves at $1.0\ \text{m s}^{-1}$ to the right. Calculate the velocity of the 0.30 kg ball after the collision, stating its direction.
+  - ask: A $0.50\ \text{kg}$ ball moving at $4.0\ \text{m s}^{-1}$ to the right collides head-on with a $0.30\ \text{kg}$ ball moving at $2.0\ \text{m s}^{-1}$ to the left. After the collision the $0.50\ \text{kg}$ ball moves at $1.0\ \text{m s}^{-1}$ to the right. Calculate the velocity of the $0.30\ \text{kg}$ ball after the collision, stating its direction.
     grade: merit
     working:
       - math: 0.50(4.0) + 0.30(-2.0) = 0.50(1.0) + 0.30v_{2f}
         note: Right is positive, so the ball moving left enters as a negative velocity.
       - math: 1.4 = 0.50 + 0.30v_{2f}
       - math: v_{2f} = 3.0\ \text{m s}^{-1}\ \text{to the right}
-  - ask: A 0.80 kg ball moving at $3.0\ \text{m s}^{-1}$ to the right collides head-on with a 0.20 kg ball moving at $4.0\ \text{m s}^{-1}$ to the left. After the collision the 0.80 kg ball moves at $1.0\ \text{m s}^{-1}$ to the right. Calculate the velocity of the 0.20 kg ball after the collision, stating its direction.
+  - ask: A $0.80\ \text{kg}$ ball moving at $3.0\ \text{m s}^{-1}$ to the right collides head-on with a $0.20\ \text{kg}$ ball moving at $4.0\ \text{m s}^{-1}$ to the left. After the collision the $0.80\ \text{kg}$ ball moves at $1.0\ \text{m s}^{-1}$ to the right. Calculate the velocity of the $0.20\ \text{kg}$ ball after the collision, stating its direction.
     grade: merit
     working:
       - math: 0.80(3.0) + 0.20(-4.0) = 0.80(1.0) + 0.20v_{2f}
@@ -209,31 +209,31 @@ An explosion is a coupling collision run in reverse — one starting velocity sp
 ```practice
 caption: explosions and recoil
 questions:
-  - ask: Two students, standing together at rest on skateboards, push off each other. The 45 kg student moves off at $2.0\ \text{m s}^{-1}$. Calculate the velocity of the 60 kg student.
+  - ask: Two students, standing together at rest on skateboards, push off each other. The $45\ \text{kg}$ student moves off at $2.0\ \text{m s}^{-1}$. Calculate the velocity of the $60\ \text{kg}$ student.
     grade: achieved
     working:
       - math: 0 = 45(2.0) + 60v_2
       - math: v_2 = -1.5\ \text{m s}^{-1}
-        note: Negative, so the 60 kg student moves off the opposite way to the 45 kg student.
-  - ask: Two friends, standing together at rest on a floating pontoon, push off each other. The 50 kg friend moves off at $1.8\ \text{m s}^{-1}$. Calculate the velocity of the 75 kg friend.
+        note: Negative, so the $60\ \text{kg}$ student moves off the opposite way to the $45\ \text{kg}$ student.
+  - ask: Two friends, standing together at rest on a floating pontoon, push off each other. The $50\ \text{kg}$ friend moves off at $1.8\ \text{m s}^{-1}$. Calculate the velocity of the $75\ \text{kg}$ friend.
     grade: achieved
     working:
       - math: 0 = 50(1.8) + 75v_2
       - math: v_2 = -1.2\ \text{m s}^{-1}
-        note: Negative, so the 75 kg friend moves off the opposite way to the 50 kg friend.
-  - ask: A 2.0 kg firework shell is momentarily at rest at the top of its flight when it bursts into two fragments that fly apart along the same line. The 1.2 kg fragment moves off at $10\ \text{m s}^{-1}$. Calculate the velocity of the 0.80 kg fragment.
+        note: Negative, so the $75\ \text{kg}$ friend moves off the opposite way to the $50\ \text{kg}$ friend.
+  - ask: A $2.0\ \text{kg}$ firework shell is momentarily at rest at the top of its flight when it bursts into two fragments that fly apart along the same line. The $1.2\ \text{kg}$ fragment moves off at $10\ \text{m s}^{-1}$. Calculate the velocity of the $0.80\ \text{kg}$ fragment.
     grade: merit
     working:
       - math: 0 = 1.2(10) + 0.80v_2
       - math: v_2 = -15\ \text{m s}^{-1}
-        note: The 0.80 kg fragment moves off opposite to the 1.2 kg fragment, and faster, since it carries the same momentum in a smaller mass.
-  - ask: A 3.0 kg model rocket is momentarily at rest at the top of its flight when it splits into two parts along the same line. The 1.0 kg nose cone moves off at $12\ \text{m s}^{-1}$. Calculate the velocity of the 2.0 kg body.
+        note: The $0.80\ \text{kg}$ fragment moves off opposite to the $1.2\ \text{kg}$ fragment, and faster, since it carries the same momentum in a smaller mass.
+  - ask: A $3.0\ \text{kg}$ model rocket is momentarily at rest at the top of its flight when it splits into two parts along the same line. The $1.0\ \text{kg}$ nose cone moves off at $12\ \text{m s}^{-1}$. Calculate the velocity of the $2.0\ \text{kg}$ body.
     grade: merit
     working:
       - math: 0 = 1.0(12) + 2.0v_2
       - math: v_2 = -6.0\ \text{m s}^{-1}
-        note: The 2.0 kg body moves off opposite to the nose cone, and slower, since it carries the same momentum in a larger mass.
-  - ask: Two coupled wagons of kiwifruit crates, total mass 2000 kg, roll along a level track at $2.0\ \text{m s}^{-1}$. Friction between the wagons and the track is small enough to ignore. A spring-loaded coupling releases, and the 1500 kg wagon slows to $1.0\ \text{m s}^{-1}$ while the 500 kg wagon speeds up. Calculate the velocity of the 500 kg wagon after the coupling releases.
+        note: The $2.0\ \text{kg}$ body moves off opposite to the nose cone, and slower, since it carries the same momentum in a larger mass.
+  - ask: Two coupled wagons of kiwifruit crates, total mass $2000\ \text{kg}$, roll along a level track at $2.0\ \text{m s}^{-1}$. Friction between the wagons and the track is small enough to ignore. A spring-loaded coupling releases, and the $1500\ \text{kg}$ wagon slows to $1.0\ \text{m s}^{-1}$ while the $500\ \text{kg}$ wagon speeds up. Calculate the velocity of the $500\ \text{kg}$ wagon after the coupling releases.
     grade: excellence
     working:
       - math: p_i = 2000(2.0) = 4000\ \text{kg m s}^{-1}
@@ -248,12 +248,12 @@ questions:
 
 ```practice
 questions:
-  - ask: A 60 kg netball player running at $3.0\ \text{m s}^{-1}$ collides with a stationary 60 kg player, and the two fall to the ground together. Calculate their common velocity immediately after the collision.
+  - ask: A $60\ \text{kg}$ netball player running at $3.0\ \text{m s}^{-1}$ collides with a stationary $60\ \text{kg}$ player, and the two fall to the ground together. Calculate their common velocity immediately after the collision.
     grade: achieved
     working:
       - math: 60(3.0) + 60(0) = (60+60)v_f
       - math: v_f = 1.5\ \text{m s}^{-1}
-  - ask: A 55 kg canoeist steps from a stationary 40 kg kayak onto a jetty at $1.6\ \text{m s}^{-1}$. Calculate the velocity of the kayak immediately after, stating its direction.
+  - ask: A $55\ \text{kg}$ canoeist steps from a stationary $40\ \text{kg}$ kayak onto a jetty at $1.6\ \text{m s}^{-1}$. Calculate the velocity of the kayak immediately after, stating its direction.
     grade: achieved
     working:
       - math: 0 = 55(1.6) + 40v_{kayak}
@@ -261,17 +261,18 @@ questions:
         note: Negative, so the kayak moves away from the jetty as the canoeist steps off.
   - ask: Explain why using momentum to study a collision is more useful than using kinetic energy.
     grade: merit
+    from: "2025"
     working:
       - note: Momentum is conserved for the pair whenever no outside force acts, whatever happens during the collision itself.
       - note: Kinetic energy is often converted to heat, sound, or deformation as the objects collide, so it is not conserved the same way.
       - note: Momentum therefore gives a relationship that holds for every collision, which is why it is the more useful quantity for studying one.
-  - ask: A 400 kg dodgem car moving at $2.0\ \text{m s}^{-1}$ collides with a stationary 500 kg dodgem car and bounces back at $0.50\ \text{m s}^{-1}$. Calculate the velocity of the 500 kg dodgem car after the collision.
+  - ask: A $400\ \text{kg}$ dodgem car moving at $2.0\ \text{m s}^{-1}$ collides with a stationary $500\ \text{kg}$ dodgem car and bounces back at $0.50\ \text{m s}^{-1}$. Calculate the velocity of the $500\ \text{kg}$ dodgem car after the collision.
     grade: merit
     working:
       - math: 400(2.0) + 500(0) = 400(-0.50) + 500v_2
       - math: 800 = -200 + 500v_2
       - math: v_2 = 2.0\ \text{m s}^{-1}
-  - ask: A 90 kg player moving to the right at $v$ collides with a 60 kg player moving to the left at $3.0\ \text{m s}^{-1}$. The two players collide, stick together, and move to the right at $1.2\ \text{m s}^{-1}$ after the collision. Calculate $v$.
+  - ask: A $90\ \text{kg}$ player moving to the right at $v$ collides with a $60\ \text{kg}$ player moving to the left at $3.0\ \text{m s}^{-1}$. The two players collide, stick together, and move to the right at $1.2\ \text{m s}^{-1}$ after the collision. Calculate $v$.
     grade: merit
     from: "2023"
     working:
@@ -279,15 +280,15 @@ questions:
         note: Left is negative, since right was taken as positive.
       - math: 90v - 180 = 180
       - math: v = 4.0\ \text{m s}^{-1}
-  - ask: A 1200 kg car travelling north at $8.0\ \text{m s}^{-1}$ collides with a 1500 kg car travelling south at $6.0\ \text{m s}^{-1}$. The cars do not stick together. After the collision the 1200 kg car is moving south at $1.0\ \text{m s}^{-1}$. Calculate the velocity of the 1500 kg car immediately after the collision, stating its direction.
+  - ask: A $1200\ \text{kg}$ car travelling north at $8.0\ \text{m s}^{-1}$ collides with a $1500\ \text{kg}$ car travelling south at $6.0\ \text{m s}^{-1}$. The cars do not stick together. After the collision the $1200\ \text{kg}$ car is moving south at $1.0\ \text{m s}^{-1}$. Calculate the velocity of the $1500\ \text{kg}$ car immediately after the collision, stating its direction.
     grade: merit
     working:
       - math: 1200(8.0) + 1500(-6.0) = 1200(-1.0) + 1500v_2
-        note: North is taken as positive, so both the southward initial velocity and the reversed final velocity of the 1200 kg car are negative.
+        note: North is taken as positive, so both the southward initial velocity and the reversed final velocity of the $1200\ \text{kg}$ car are negative.
       - math: 600 = -1200 + 1500v_2
       - math: v_2 = 1.2\ \text{m s}^{-1}\ \text{north}
         note: The lighter, faster car has reversed the heavier car's original direction as well as its own.
-  - ask: Two 90 kg rugby players run directly at each other, one at $5.0\ \text{m s}^{-1}$ and the other standing still. They collide, stick together, and the collision lasts $0.20\ \text{s}$. Calculate the average force the moving player experiences during the collision.
+  - ask: Two $90\ \text{kg}$ rugby players run directly at each other, one at $5.0\ \text{m s}^{-1}$ and the other standing still. They collide, stick together, and the collision lasts $0.20\ \text{s}$. Calculate the average force the moving player experiences during the collision.
     grade: excellence
     working:
       - math: 90(5.0) + 90(0) = (90+90)v_f
@@ -295,9 +296,9 @@ questions:
       - math: v_f = 2.5\ \text{m s}^{-1}
       - math: \Delta p = 90(2.5) - 90(5.0) = -225\ \text{kg m s}^{-1}
         note: The change in momentum of the moving player alone, not the pair — the pair's total change is zero.
-      - math: F = \dfrac{\Delta p}{\Delta t} = \dfrac{-225}{0.20} = -1125\ \text{N}
+      - math: F = \dfrac{\Delta p}{\Delta t} = \dfrac{-225}{0.20} = -1.1 \times 10^3\ \text{N}
         note: Negative, so the force acts backward on the player, decelerating him from $5.0\ \text{m s}^{-1}$ to $2.5\ \text{m s}^{-1}$.
-  - ask: Two 75 kg hockey players run directly at each other, one at $4.0\ \text{m s}^{-1}$ and the other at $2.0\ \text{m s}^{-1}$, and collide and hold onto each other. The collision lasts $0.15\ \text{s}$. Calculate the average force the faster player experiences during the collision.
+  - ask: Two $75\ \text{kg}$ hockey players run directly at each other, one at $4.0\ \text{m s}^{-1}$ and the other at $2.0\ \text{m s}^{-1}$, and collide and hold onto each other. The collision lasts $0.15\ \text{s}$. Calculate the average force the faster player experiences during the collision.
     grade: excellence
     working:
       - math: 75(4.0) + 75(-2.0) = (75+75)v_f

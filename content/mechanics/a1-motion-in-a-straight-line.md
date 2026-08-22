@@ -47,7 +47,7 @@ questions:
     grade: achieved
     working:
       - math: v = \dfrac{\Delta d}{\Delta t} = \dfrac{700\ \text{m}}{50\ \text{s}}
-      - math: v = 14.0\ \text{m s}^{-1}
+      - math: v = 14\ \text{m s}^{-1}
   - ask: A bowls ball is rolled across the green at $0.65\ \text{m s}^{-1}$ and comes to rest after $5.0\ \text{s}$. Calculate its average acceleration.
     grade: achieved
     from: "2024"
@@ -122,7 +122,7 @@ questions:
       - math: d = v_i t + \tfrac{1}{2}at^2 \qquad\Rightarrow\qquad 25 = 0 + \tfrac{1}{2} \times 0.50 \times t^2
         note: $v_f$ is neither given nor asked for, so it is the equation without it. Rest gives $v_i = 0$, which drops a term before the rearranging starts.
       - math: t^2 = \dfrac{25 \times 2}{0.50} = 100
-      - math: t = 10.0\ \text{s}
+      - math: t = 10\ \text{s}
   - ask: A car brakes from $24.0\ \text{m s}^{-1}$ at a constant $3.0\ \text{m s}^{-2}$ until it stops. Calculate the distance it travels while braking.
     grade: merit
     working:
@@ -233,7 +233,7 @@ Gradient and area turn a sketch into numbers without a single equation of motion
 
 ## Free fall
 
-Every object in free fall accelerates at the same constant rate, $g = 9.8\ \text{m s}^{-2}$ downward, regardless of its mass. The four equations of motion apply exactly as before, with $a = g$.
+Every object in free fall accelerates at the same constant rate, $g = 9.8\ \text{m s}^{-2}$ downward, regardless of its mass. The four equations of motion apply exactly as before, with $a = g$. For a motion that only falls, taking downward as positive keeps every quantity positive, and no signs need managing.
 
 ```figure
 caption: Free fall from rest
@@ -285,11 +285,11 @@ Free fall is nothing more than the same four equations with $a = g = 9.8\ \text{
 
 ```practice
 questions:
-  - ask: A ute travels $700\ \text{m}$ along a straight farm track in $50\ \text{s}$. Calculate its average velocity.
+  - ask: A ute travels $840\ \text{m}$ along a straight farm track in $60\ \text{s}$. Calculate its average velocity.
     grade: achieved
     working:
-      - math: v = \dfrac{\Delta d}{\Delta t} = \dfrac{700\ \text{m}}{50\ \text{s}}
-      - math: v = 14.0\ \text{m s}^{-1}
+      - math: v = \dfrac{\Delta d}{\Delta t} = \dfrac{840\ \text{m}}{60\ \text{s}}
+      - math: v = 14\ \text{m s}^{-1}
   - ask: A cyclist slows from $12.0\ \text{m s}^{-1}$ to $4.0\ \text{m s}^{-1}$ over $8.0\ \text{s}$ while braking gently. Calculate the distance covered while slowing down.
     grade: achieved
     working:
@@ -321,7 +321,7 @@ questions:
     working:
       - math: v_1 = \dfrac{40\ \text{m} - 0\ \text{m}}{4.0\ \text{s} - 0\ \text{s}} = 10.0\ \text{m s}^{-1}
       - math: v_2 = \dfrac{115\ \text{m} - 40\ \text{m}}{9.0\ \text{s} - 4.0\ \text{s}} = 15.0\ \text{m s}^{-1}
-      - math: \text{the second section is faster}
+      - note: The second section is faster.
   - ask: A rugby winger starts from rest and reaches $6.0\ \text{m s}^{-1}$ after $5.0\ \text{s}$ sprinting along the touchline to chase a loose ball. Calculate the player's acceleration and their displacement in this time. Then explain why the distance the player actually ran during the sprint might be greater than this displacement.
     grade: merit
     from: "2023"
@@ -331,7 +331,7 @@ questions:
       - math: d = \dfrac{v_i + v_f}{2}t = \dfrac{0 + 6.0}{2} \times 5.0
       - math: d = 15\ \text{m}
         note: The displacement — the straight-line separation between where the sprint started and where it ended.
-      - math: '\textsf{A winger chasing a loose ball rarely runs in a perfectly straight line; swerving to beat defenders lengthens the path taken without changing the displacement.}'
+      - note: A winger chasing a loose ball rarely runs in a perfectly straight line; swerving to beat defenders lengthens the path taken without changing the displacement.
   - ask: A jet boat travelling at $14.0\ \text{m s}^{-1}$ brakes to a stop over a distance of $20.0\ \text{m}$. Calculate its deceleration. If it had continued decelerating at that same rate from its original speed instead, how long would it take to slow to an idle speed of $1.5\ \text{m s}^{-1}$?
     grade: excellence
     working:
@@ -347,7 +347,7 @@ questions:
       - math: v_f = v_i + at \qquad\Rightarrow\qquad 0 = 12.0 + (-9.8)t
         note: The time to reach the top, where the velocity is momentarily zero.
       - math: t_{up} = \dfrac{12.0}{9.8} = 1.2\ \text{s}
-      - math: '\textsf{By symmetry, the fall back down to the same height takes the same time as the rise.}'
+      - note: By symmetry, the fall back down to the same height takes the same time as the rise.
       - math: t = 2 \times 1.2\ \text{s} = 2.4\ \text{s}
 ```
 

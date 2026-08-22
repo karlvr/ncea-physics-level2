@@ -200,7 +200,7 @@ questions:
     working:
       - math: a = \frac{F_{net}}{m} = \frac{45}{15}
       - math: a = 3.0\ \text{m s}^{-2}
-  - ask: A shipping container of mass $50\ \text{kg}$ is pushed with a force of $300\ \text{N}$ while an opposing force of $50\ \text{N}$ acts against it. Calculate its acceleration.
+  - ask: A packing crate of mass $50\ \text{kg}$ is pushed with a force of $300\ \text{N}$ while an opposing force of $50\ \text{N}$ acts against it. Calculate its acceleration.
     grade: merit
     working:
       - math: F_{net} = 300 - 50 = 250\ \text{N}
@@ -211,8 +211,6 @@ questions:
       - math: F_{net} = \sqrt{50^2 + 120^2} = 130\ \text{N}
       - math: a = \frac{130}{65} = 2.0\ \text{m s}^{-2}
 ```
-
-Two forces have not yet been named: the pull of gravity on every object, and the resistance between surfaces in contact.
 
 ---
 
@@ -338,7 +336,7 @@ questions:
         note: The mass cancels, so every object has the same acceleration whatever it weighs.
       - note: Both stones accelerate at $g$ from the same height, so they land at the same time.
   - ask: Two people pull a dinghy out of the water using ropes at right angles — one pulls with $100\ \text{N}$ along the sand, the other with $240\ \text{N}$ up the bank. The dinghy and trailer have a combined mass of $130\ \text{kg}$. Calculate the dinghy's acceleration.
-    grade: excellence
+    grade: merit
     working:
       - math: F_{net} = \sqrt{100^2 + 240^2}
         note: The two pulls are perpendicular, so the resultant follows from Pythagoras' theorem before the acceleration can be found.
