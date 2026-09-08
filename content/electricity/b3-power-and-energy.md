@@ -44,8 +44,8 @@ questions:
   - ask: A phone charger converts $1800\ \text{J}$ of electrical energy in $3.0$ minutes. Calculate its power output.
     grade: achieved
     working:
-      - math: t = 3.0 \times 60 = 180\ \text{s}
-        note: Convert the time to seconds before dividing.
+      - math: \Delta E = 1800\ \text{J} \qquad t = 3.0\ \text{min} = 180\ \text{s}
+        note: The time is given in minutes. Power is the energy converted each second.
       - math: P = \dfrac{\Delta E}{t} = \dfrac{1800}{180} = 10\ \text{W}
 ```
 
@@ -230,8 +230,8 @@ questions:
   - ask: A string of kapa haka stage lights converts $5.4 \times 10^4\ \text{J}$ of energy in $15$ minutes. Calculate its power output.
     grade: achieved
     working:
-      - math: t = 15 \times 60 = 900\ \text{s}
-        note: Convert the time to seconds before dividing.
+      - math: \Delta E = 5.4 \times 10^4\ \text{J} \qquad t = 15\ \text{min} = 900\ \text{s}
+        note: The time is given in minutes. Power is the energy converted each second.
       - math: P = \dfrac{\Delta E}{t} = \dfrac{5.4 \times 10^4}{900} = 60\ \text{W}
   - ask: A $15\ \Omega$ resistor is connected in series with a lamp of resistance $10\ \Omega$, across a $25\ \text{V}$ supply. Calculate the power converted in the lamp.
     grade: merit
@@ -257,6 +257,8 @@ questions:
     grade: excellence
     from: "2023"
     working:
+      - math: '\begin{gathered} R_1 = 12\ \Omega \qquad R_2 = 6.0\ \Omega \qquad R_3 = 5.0\ \Omega \\[4pt] V = 18\ \text{V} \qquad t = 3.0\ \text{min} = 180\ \text{s} \end{gathered}'
+        note: The time is given in minutes. Energy is power multiplied by a time in seconds.
       - math: \dfrac{1}{R_P} = \dfrac{1}{12} + \dfrac{1}{6.0} \implies R_P = 4.0\ \Omega
         note: Collapse the parallel pair to one resistance first, as B2's combined circuits do.
       - math: R_T = R_P + R_3 = 4.0 + 5.0 = 9.0\ \Omega
@@ -264,7 +266,6 @@ questions:
         note: The total current is also the current through the $5.0\ \Omega$ resistor, since it carries the whole circuit's current in series.
       - math: P = I^2R = 2.0^2 \times 5.0 = 20\ \text{W}
       - math: E = Pt = 20 \times 180 = 3.6 \times 10^3\ \text{J}
-        note: Three minutes converted to $180\ \text{s}$ before multiplying.
   - ask: A milking shed's water heater and lamp are connected directly in parallel with each other across the $230\ \text{V}$ mains, with no other component between either of them and the supply. The lamp fails and stops working. Use physics principles to explain the effect this has on the current drawn from the supply, and on the power converted by the water heater.
     grade: excellence
     from: "2025"

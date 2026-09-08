@@ -107,7 +107,9 @@ measure of how long the question takes.
 
 The working is a figure's steps by another name, and the same rules hold: each
 step is a **state**, one line of working, and a note must not give away the step
-below it.
+below it. A question that states a value in a non-SI unit opens its working with
+a givens step, in the form
+[FIGURE-NOTATION.md](FIGURE-NOTATION.md#the-givens-step) sets out.
 
 Two things a practice note should do that a figure's note need not:
 

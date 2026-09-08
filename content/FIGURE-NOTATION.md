@@ -59,6 +59,35 @@ So: write the steps as though he is going to try to guess each one. Do not put t
 
 ---
 
+## The givens step
+
+Where the situation states a value in a non-SI unit, the first step is a **givens step**: every quantity the situation supplies, named by its symbol, with its value in the unit the relationships need. The conversion is written as an equality, so the old unit and the new one appear together.
+
+```
+- math: V = 9.0\ \text{V} \qquad d = 3.0\ \text{cm} = 0.030\ \text{m}
+  note: The separation is given in centimetres. The relationship works in metres.
+```
+
+The step does two things the examiner marks. It maps the words of the situation onto the symbols of the relationship, and it converts the prefix. The 2025 report says candidates achieved higher grades when they *"knew what quantity each symbol in a formula stood for and its associated unit"*, and that *"Familiarity with the standard prefixes c, m, and k is essential."* Candidates awarded Excellence in 91170 *"changed mm and minutes into m and s before calculating."*
+
+The note names the unit that was given and the unit the relationship needs. It does not tell the reader to convert. The step already shows the conversion, and a step is a state.
+
+Three quantities of ordinary length overrun the column, and display maths breaks wherever it runs out of room — which lands mid-assignment, after an `=`. So a givens step of three or more quantities sets its own lines with `gathered`, and puts the conversion on a line of its own:
+
+```
+- math: '\begin{gathered} F = 6.00 \times 10^{-4}\ \text{N} \qquad q = 3.00 \times 10^{-10}\ \text{C} \\[4pt] d = 2.00\ \text{mm} = 2.00 \times 10^{-3}\ \text{m} \end{gathered}'
+  note: The separation is given in millimetres. The relationships work in metres.
+```
+
+The single quotes are YAML, which reads `\\[4pt]` literally inside them.
+
+Two limits hold the rule in place:
+
+- **No conversion, no givens step.** Where every value is already in SI, the first step is the relationship. A givens step there only restates the question.
+- **A topic that works in one non-SI unit throughout keeps it.** The lens and mirror equations take every distance in centimetres, and converting would be wrong.
+
+---
+
 ## Colour instead of arrows
 
 To show where a term came from, colour it and colour its source to match. Four macros are available inside `math` and inside `$…$` in a `note`:

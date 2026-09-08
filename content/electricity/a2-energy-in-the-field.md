@@ -182,8 +182,8 @@ questions:
   - ask: An electron gun accelerates an electron from rest through a voltage of $2.4\ \text{kV}$. Calculate the electron's speed when it reaches the positive plate.
     grade: merit
     working:
-      - math: V = 2.4\times10^{3}\ \text{V}
-        note: Convert the prefix before substituting — kilovolts to volts.
+      - math: '\begin{gathered} V = 2.4\ \text{kV} = 2.4\times10^{3}\ \text{V} \\[4pt] q = 1.60\times10^{-19}\ \text{C} \qquad m = 9.11\times10^{-31}\ \text{kg} \end{gathered}'
+        note: The voltage is given in kilovolts. The charge and the mass of the electron come from the resource sheet.
       - math: \Delta E_p = qV = 1.60\times10^{-19} \times 2.4\times10^{3} = 3.84\times10^{-16}\ \text{J}
       - math: E_k = \Delta E_p = 3.84\times10^{-16}\ \text{J}
       - math: E_k = \dfrac{1}{2}mv^2 \quad\Rightarrow\quad v = \sqrt{\dfrac{2E_k}{m}}

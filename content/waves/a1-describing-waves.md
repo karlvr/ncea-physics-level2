@@ -272,10 +272,10 @@ questions:
     grade: merit
     from: "2025"
     working:
+      - math: \lambda = 0.030\ \text{m} \qquad v = 3.00 \times 10^8\ \text{m s}^{-1} \qquad t = 3.0\ \text{min} = 180\ \text{s}
+        note: A radio wave is electromagnetic, so its speed is the constant on the resource sheet. The time is given in minutes, and frequency counts waves each second.
       - math: f = \dfrac{v}{\lambda} = \dfrac{3.00 \times 10^8}{0.030}
-        note: A radio wave is electromagnetic, so its speed is the constant on the resource sheet.
       - math: f = 1.0 \times 10^{10}\ \text{Hz}
-      - math: t = 3.0 \times 60 = 180\ \text{s}
       - math: N = ft = 1.0 \times 10^{10} \times 180
       - math: N = 1.8 \times 10^{12}
 ```

@@ -157,12 +157,13 @@ For a continuous wave the frequency cannot change at the boundary: it is fixed b
 ```figure
 caption: A wave crossing from deep into shallow water
 steps:
+  - math: \lambda_{\text{deep}} = 3.0\ \text{cm} = 0.030\ \text{m} \qquad \lambda_{\text{shallow}} = 2.0\ \text{cm} = 0.020\ \text{m}
+    note: A tank is deep at one end and shallow at the other. The wavelengths are given in centimetres, and the speed comes out in metres per second.
   - math: f = \dfrac{4}{5.0} = 0.80\ \text{Hz}
-    note: A dripper makes four ripples every $5.0\ \text{s}$ at the deep end of a tank.
+    note: A dripper makes four ripples every $5.0\ \text{s}$ at the deep end.
   - math: v_{\text{deep}} = f\lambda = 0.80 \times 0.030 = 0.024\ \text{m s}^{-1}
-    note: The wavelength in the deep water, $3.0\ \text{cm}$, is converted to $0.030\ \text{m}$ before it is used.
   - math: v_{\text{shallow}} = f\lambda = 0.80 \times 0.020 = 0.016\ \text{m s}^{-1}
-    note: In the shallow end the wavelength shortens to $2.0\ \text{cm}$. The frequency is the dripper's own rate, unchanged by the depth of water it drives.
+    note: The frequency is the dripper's own rate, unchanged by the depth of water it drives.
 ```
 
 The wave's amplitude changes too. Slowed down but still carrying the same energy, the water piles higher, so the amplitude increases as the wave enters the shallows.

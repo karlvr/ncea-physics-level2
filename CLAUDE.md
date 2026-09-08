@@ -184,6 +184,16 @@ steps:
   `ylabel` to name the axes for the quantities drawn.
 - A note that restates the maths above it, or that describes something
   incidental to the particular example, should be deleted or generalised.
+- **A situation that states a value in a non-SI unit opens with a givens
+  step**: every quantity the situation supplies, named by its symbol, with the
+  conversion written as an equality — `d = 2.00\ \text{mm} = 2.00 \times
+  10^{-3}\ \text{m}`. The step maps the words onto the symbols and converts
+  the prefix, which is what the reports say candidates lose marks for. Where
+  every value is already in SI, the first step is the relationship instead. A
+  topic that works in one non-SI unit throughout — the lens and mirror
+  equations, in centimetres — keeps it. Three or more quantities overrun the
+  column, so they set their own lines with `gathered`. A practice answer
+  follows the same rule.
 
 ---
 

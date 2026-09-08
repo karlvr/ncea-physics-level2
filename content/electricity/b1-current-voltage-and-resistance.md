@@ -15,10 +15,10 @@ This lesson names three quantities for the loop: current, how much charge moves 
 ```figure
 caption: Charge flowing as current
 steps:
+  - math: q = 1800\ \text{C} \qquad t = 20\ \text{min} = 1200\ \text{s}
+    note: A phone charger delivers this charge to a battery in twenty minutes. Current is the charge passing a point each second, so the time has to be in seconds.
   - math: I = \dfrac{q}{t}
-    note: Current is the charge passing a point each second, so the time has to be in seconds.
   - math: I = \dfrac{1800\ \text{C}}{1200\ \text{s}}
-    note: A phone charger delivers this charge to a battery in twenty minutes, which is $1200\ \text{s}$.
   - math: I = 1.5\ \text{A}
 ```
 
@@ -40,9 +40,10 @@ questions:
   - ask: A ute's interior light is left on, and $90\ \text{C}$ of charge flows through it in $1.5$ minutes. Calculate the current.
     grade: achieved
     working:
+      - math: q = 90\ \text{C} \qquad t = 1.5\ \text{min} = 90\ \text{s}
+        note: The time is given in minutes. Current is the charge passing a point each second.
       - math: I = \dfrac{q}{t}
       - math: I = \dfrac{90\ \text{C}}{90\ \text{s}}
-        note: One and a half minutes is $90\ \text{s}$.
       - math: I = 1.0\ \text{A}
   - ask: Conventional current in a circuit is defined as the direction positive charge would move. Explain why this is not the direction the electrons carrying the current actually move, in a metal wire.
     grade: merit
@@ -143,11 +144,12 @@ questions:
     grade: merit
     from: "2025"
     working:
+      - math: V = 230\ \text{V} \qquad R = 23\ \text{Ω} \qquad t = 2.5\ \text{min} = 150\ \text{s}
+        note: The time is given in minutes. Charge is current multiplied by a time in seconds.
       - math: I = \dfrac{V}{R}
       - math: I = \dfrac{230\ \text{V}}{23\ \text{Ω}} = 10\ \text{A}
       - math: q = It
       - math: q = 10 \times 150 = 1500\ \text{C}
-        note: Two and a half minutes is $150\ \text{s}$.
 ```
 
 $V = IR$ settles any one of the three quantities once the other two are known for a single component.
@@ -190,11 +192,15 @@ questions:
   - ask: An electric fence energiser delivers a charge of $0.018\ \text{C}$ in a pulse lasting $3.0\ \text{ms}$. Calculate the current during the pulse.
     grade: achieved
     working:
+      - math: q = 0.018\ \text{C} \qquad t = 3.0\ \text{ms} = 0.0030\ \text{s}
+        note: The time is given in milliseconds. Current is the charge passing a point each second.
       - math: I = \dfrac{q}{t}
       - math: I = \dfrac{0.018\ \text{C}}{0.0030\ \text{s}} = 6.0\ \text{A}
   - ask: A model railway controller delivers a charge of $0.045\ \text{C}$ in a pulse lasting $9.0\ \text{ms}$. Calculate the current during the pulse.
     grade: achieved
     working:
+      - math: q = 0.045\ \text{C} \qquad t = 9.0\ \text{ms} = 0.0090\ \text{s}
+        note: The time is given in milliseconds. Current is the charge passing a point each second.
       - math: I = \dfrac{q}{t}
       - math: I = \dfrac{0.045\ \text{C}}{0.0090\ \text{s}} = 5.0\ \text{A}
   - ask: A caravan's water pump has a resistance of $8.0\ \text{Ω}$, connected to the $12\ \text{V}$ battery. Calculate the current in the pump.
@@ -210,19 +216,21 @@ questions:
   - ask: A security floodlight has a resistance of $115\ \text{Ω}$, connected to the $230\ \text{V}$ mains. Calculate the charge that flows through it in $4.0$ minutes.
     grade: merit
     working:
+      - math: V = 230\ \text{V} \qquad R = 115\ \text{Ω} \qquad t = 4.0\ \text{min} = 240\ \text{s}
+        note: The time is given in minutes. Charge is current multiplied by a time in seconds.
       - math: I = \dfrac{V}{R}
       - math: I = \dfrac{230\ \text{V}}{115\ \text{Ω}} = 2.0\ \text{A}
       - math: q = It
       - math: q = 2.0 \times 240 = 480\ \text{C}
-        note: Four minutes is $240\ \text{s}$.
   - ask: A marae hall's fan heater element has a resistance of $46\ \text{Ω}$, connected to the $230\ \text{V}$ mains. Calculate the charge that flows through it in $5.0$ minutes.
     grade: merit
     working:
+      - math: V = 230\ \text{V} \qquad R = 46\ \text{Ω} \qquad t = 5.0\ \text{min} = 300\ \text{s}
+        note: The time is given in minutes. Charge is current multiplied by a time in seconds.
       - math: I = \dfrac{V}{R}
       - math: I = \dfrac{230\ \text{V}}{46\ \text{Ω}} = 5.0\ \text{A}
       - math: q = It
       - math: q = 5.0 \times 300 = 1500\ \text{C}
-        note: Five minutes is $300\ \text{s}$.
   - ask: A single resistor is connected to a battery of fixed voltage. Explain what happens to the current in the circuit if the resistor is replaced with one of greater resistance.
     grade: merit
     working:
@@ -240,22 +248,24 @@ questions:
   - ask: A camper van's water pump motor has a resistance of $6.0\ \text{Ω}$, connected to the $12\ \text{V}$ battery, and runs for $5.0$ minutes. Calculate the energy transferred to the pump.
     grade: excellence
     working:
+      - math: V = 12\ \text{V} \qquad R = 6.0\ \text{Ω} \qquad t = 5.0\ \text{min} = 300\ \text{s}
+        note: The time is given in minutes. Charge is current multiplied by a time in seconds.
       - math: I = \dfrac{V}{R}
       - math: I = \dfrac{12\ \text{V}}{6.0\ \text{Ω}} = 2.0\ \text{A}
       - math: q = It
       - math: q = 2.0 \times 300 = 600\ \text{C}
-        note: Five minutes is $300\ \text{s}$.
       - math: \Delta E = Vq
         note: The energy comes from the definition of voltage, not from a power relationship — the charge found along the way is what connects the two.
       - math: \Delta E = 12 \times 600 = 7200\ \text{J} = 7.2\ \text{kJ}
   - ask: A dinghy's bilge pump motor has a resistance of $4.0\ \text{Ω}$, connected to a $12\ \text{V}$ battery, and runs for $2.5$ minutes. Calculate the energy transferred to the pump.
     grade: excellence
     working:
+      - math: V = 12\ \text{V} \qquad R = 4.0\ \text{Ω} \qquad t = 2.5\ \text{min} = 150\ \text{s}
+        note: The time is given in minutes. Charge is current multiplied by a time in seconds.
       - math: I = \dfrac{V}{R}
       - math: I = \dfrac{12\ \text{V}}{4.0\ \text{Ω}} = 3.0\ \text{A}
       - math: q = It
       - math: q = 3.0 \times 150 = 450\ \text{C}
-        note: Two and a half minutes is $150\ \text{s}$.
       - math: \Delta E = Vq
       - math: \Delta E = 12 \times 450 = 5400\ \text{J} = 5.4\ \text{kJ}
 ```

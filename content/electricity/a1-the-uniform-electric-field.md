@@ -93,10 +93,10 @@ Field strength $E$ says how strong the field is between the plates, and it depen
 ```figure
 caption: Finding the field strength
 steps:
+  - math: V = 6.0\ \text{V} \qquad d = 2.0\ \text{cm} = 0.020\ \text{m}
+    note: Two plates $2.0\ \text{cm}$ apart, connected to a $6.0\ \text{V}$ cell. The separation is given in centimetres, and the relationship works in metres.
   - math: E = \dfrac{V}{d}
-    note: Two plates $2.0\ \text{cm}$ apart, connected to a $6.0\ \text{V}$ cell.
   - math: E = \dfrac{6.0\ \text{V}}{0.020\ \text{m}}
-    note: The separation converts to metres before it goes into the relationship.
   - math: E = 300\ \text{V m}^{-1}
 ```
 
@@ -115,6 +115,8 @@ questions:
   - ask: Two parallel plates $5.0\ \text{cm}$ apart are connected across a $20\ \text{V}$ supply. Calculate the field strength between them.
     grade: achieved
     working:
+      - math: V = 20\ \text{V} \qquad d = 5.0\ \text{cm} = 0.050\ \text{m}
+        note: The separation is given in centimetres. The relationship works in metres.
       - math: E = \dfrac{V}{d} = \dfrac{20\ \text{V}}{0.050\ \text{m}}
       - math: E = 400\ \text{V m}^{-1}
   - ask: A field strength of $500\ \text{V m}^{-1}$ exists between two plates connected to a $15\ \text{V}$ supply. Calculate the separation of the plates.
@@ -206,14 +208,15 @@ The two forces balance when they are equal in size: the electric force $Eq$ agai
 ```figure
 caption: Finding the voltage that holds a drop stationary
 steps:
+  - math: '\begin{gathered} m = 5.0 \times 10^{-15}\ \text{kg} \qquad q = 7.0 \times 10^{-19}\ \text{C} \\[4pt] d = 2.0\ \text{mm} = 2.0 \times 10^{-3}\ \text{m} \end{gathered}'
+    note: An oil drop held stationary between plates $2.0\ \text{mm}$ apart. The separation is given in millimetres, and the relationships work in metres.
   - math: Eq = mg
-    note: An oil drop of mass $5.0 \times 10^{-15}\ \text{kg}$ carries a charge of magnitude $7.0 \times 10^{-19}\ \text{C}$, held stationary between plates $2.0\ \text{mm}$ apart. Stationary means the two forces are equal.
+    note: Stationary means the two forces are equal.
   - math: \dfrac{V}{d}q = mg
     note: Field strength is voltage over separation, so the voltage carries the size of the electric force.
   - math: V = \dfrac{mgd}{q}
     note: Rearranged for the voltage, the quantity the plates' supply actually sets.
   - math: V = \dfrac{5.0 \times 10^{-15}\ \text{kg} \times 9.8\ \text{m s}^{-2} \times 2.0 \times 10^{-3}\ \text{m}}{7.0 \times 10^{-19}\ \text{C}}
-    note: The drop's mass, the plate separation, and the size of its charge — everything the balance needs.
   - math: V = 1.4 \times 10^{2}\ \text{V}
 ```
 
@@ -232,6 +235,8 @@ questions:
   - ask: A charged drop of mass $8.0 \times 10^{-15}\ \text{kg}$ carries a charge of magnitude $1.4 \times 10^{-18}\ \text{C}$ and is held stationary between two plates $5.0\ \text{mm}$ apart. Calculate the voltage across the plates.
     grade: merit
     working:
+      - math: '\begin{gathered} m = 8.0 \times 10^{-15}\ \text{kg} \qquad q = 1.4 \times 10^{-18}\ \text{C} \\[4pt] d = 5.0\ \text{mm} = 5.0 \times 10^{-3}\ \text{m} \end{gathered}'
+        note: The separation is given in millimetres. The relationships work in metres.
       - math: F_w = mg = 8.0 \times 10^{-15} \times 9.8 = 7.84 \times 10^{-14}\ \text{N}
         note: The weight the electric force has to match.
       - math: E = \dfrac{mg}{q} = \dfrac{7.84 \times 10^{-14}}{1.4 \times 10^{-18}}
@@ -263,12 +268,16 @@ questions:
     grade: achieved
     from: "2023"
     working:
+      - math: V = 9.0\ \text{V} \qquad d = 3.0\ \text{cm} = 0.030\ \text{m}
+        note: The separation is given in centimetres. The relationship works in metres.
       - math: E = \dfrac{V}{d} = \dfrac{9.0\ \text{V}}{0.030\ \text{m}}
       - math: E = 300\ \text{V m}^{-1}
   - ask: An ink droplet carrying a charge of $3.00 \times 10^{-10}\ \text{C}$ is subjected to a force of $6.00 \times 10^{-4}\ \text{N}$ between two plates $2.00\ \text{mm}$ apart. Calculate the voltage across the plates.
     grade: merit
     from: "2025"
     working:
+      - math: '\begin{gathered} F = 6.00 \times 10^{-4}\ \text{N} \qquad q = 3.00 \times 10^{-10}\ \text{C} \\[4pt] d = 2.00\ \text{mm} = 2.00 \times 10^{-3}\ \text{m} \end{gathered}'
+        note: The separation is given in millimetres. The relationships work in metres.
       - math: E = \dfrac{F}{q} = \dfrac{6.00 \times 10^{-4}}{3.00 \times 10^{-10}}
         note: The field strength found from the force, before the voltage that produces it.
       - math: E = 2.00 \times 10^6\ \text{V m}^{-1}
@@ -277,6 +286,8 @@ questions:
   - ask: A charged drop of mass $6.0 \times 10^{-15}\ \text{kg}$ is held stationary between two plates $3.0\ \text{mm}$ apart, connected to a $147\ \text{V}$ supply. Calculate the magnitude of the charge on the drop.
     grade: merit
     working:
+      - math: '\begin{gathered} m = 6.0 \times 10^{-15}\ \text{kg} \qquad V = 147\ \text{V} \\[4pt] d = 3.0\ \text{mm} = 3.0 \times 10^{-3}\ \text{m} \end{gathered}'
+        note: The separation is given in millimetres. The relationships work in metres.
       - math: E = \dfrac{V}{d} = \dfrac{147}{3.0 \times 10^{-3}}
       - math: E = 4.9 \times 10^4\ \text{V m}^{-1}
       - math: q = \dfrac{mg}{E} = \dfrac{6.0 \times 10^{-15} \times 9.8}{4.9 \times 10^4}
