@@ -2,9 +2,9 @@
 
 ---
 
-Mechanics builds its forces from contact and from weight: a push, a pull, a spring's stretch, $F = mg$ pulling everything straight down. Electricity adds a force with nothing touching at all — a charge sitting inside a field feels a push simply because the field is there. The simplest field the standard sets is the one between two parallel charged plates, uniform between them, and this lesson works out what that field is worth and what it does to a charge sitting inside it.
+Mechanics builds its forces from contact and from weight: a push, a pull, a spring's stretch, $F_w = mg$ pulling everything straight down. Electricity adds a force with nothing touching at all — a charge sitting inside a field feels a push simply because the field is there. The simplest field the standard sets is the one between two parallel charged plates, uniform between them, and this lesson works out what that field is worth and what it does to a charge sitting inside it.
 
-The two relationships come straight off the resource sheet: $E = \dfrac{V}{d}$ for the field itself, $F = Eq$ for the push it gives a charge. The lesson ends where the standard names its own shape for combining the two: a charged drop, held motionless between the plates because the electric force pushing it one way exactly balances its weight pulling the other.
+The two relationships come straight off the resource sheet: $E = \dfrac{V}{d}$ for the field itself, $F = Eq$ for the push it gives a charge. The lesson ends by bringing a force back from mechanics to combine with them: a charged drop, held motionless between the plates because the electric force pushing it one way exactly balances its weight pulling the other.
 
 ---
 
@@ -177,7 +177,7 @@ questions:
 
 ## Balancing the electric force and weight
 
-A charge inside the field also has weight, $F = mg$, acting straight down regardless of the field. Ordinarily the two forces add to whatever else is acting on the charge, but for the right combination of voltage, charge and mass, the electric force can be made to exactly cancel the weight, and the charge hangs motionless in the field. This is the shape behind Millikan's oil-drop experiment, which used exactly this balance to measure the charge on a single electron.
+A charge inside the field also has weight, $F_w = mg$, acting straight down regardless of the field. Ordinarily the two forces add to whatever else is acting on the charge, but for the right combination of voltage, charge and mass, the electric force can be made to exactly cancel the weight, and the charge hangs motionless in the field. This is the shape behind Millikan's oil-drop experiment, which used exactly this balance to measure the charge on a single electron.
 
 ```figure
 caption: The two forces on a stationary drop
@@ -203,15 +203,19 @@ steps:
 
 Millikan's drops picked up a negative charge from friction as they were sprayed into the space between the plates. For the electric force on a negative charge to point upward, against its weight, the field itself has to point downward — the arrangement drawn earlier, with the upper plate positive.
 
-The two forces balance when they are equal in size: the electric force $Eq$ against the weight $mg$. Because the electric force also depends on the voltage through $E = \dfrac{V}{d}$, all three relationships this lesson has built combine into one equation.
+A drop that stays motionless has a net force of zero, which is mechanics' own condition for equilibrium. Only two forces act on the drop, so the two are equal in size and opposite in direction: the electric force $Eq$ upward against the weight $mg$ downward.
+
+$Eq = mg$ appears on no resource sheet. It exists only where this lesson's electric force meets mechanics' weight, and the sheet carries neither $F_w = mg$ nor the value of $g$ — the question supplies $g = 9.8\ \text{m s}^{-2}$ instead. Because the electric force also depends on the voltage through $E = \dfrac{V}{d}$, all three relationships this lesson has built combine into one equation.
 
 ```figure
 caption: Finding the voltage that holds a drop stationary
 steps:
   - math: '\begin{gathered} m = 5.0 \times 10^{-15}\ \text{kg} \qquad q = 7.0 \times 10^{-19}\ \text{C} \\[4pt] d = 2.0\ \text{mm} = 2.0 \times 10^{-3}\ \text{m} \end{gathered}'
     note: An oil drop held stationary between plates $2.0\ \text{mm}$ apart. The separation is given in millimetres, and the relationships work in metres.
+  - math: F_{net} = 0
+    note: The drop is stationary, so the forces on it sum to zero.
   - math: Eq = mg
-    note: Stationary means the two forces are equal.
+    note: Only two forces act, so the two are equal in size and opposite in direction.
   - math: \dfrac{V}{d}q = mg
     note: Field strength is voltage over separation, so the voltage carries the size of the electric force.
   - math: V = \dfrac{mgd}{q}
@@ -232,6 +236,12 @@ questions:
       - math: F = 9.8 \times 10^{-14}\ \text{N}
       - math: F_w = mg = 1.0 \times 10^{-14} \times 9.8 = 9.8 \times 10^{-14}\ \text{N}
         note: The two forces come out equal, so the drop stays still.
+  - ask: A charged drop is held stationary between two horizontal plates. Explain why the size of the electric force on the drop must equal the size of its weight.
+    grade: merit
+    working:
+      - note: The drop is stationary, so its velocity does not change and the net force on it is zero.
+      - note: Only two forces act on the drop — the electric force from the field, and its weight.
+      - note: Two forces sum to zero only when they are equal in size and opposite in direction, so the electric force equals the weight.
   - ask: A charged drop of mass $8.0 \times 10^{-15}\ \text{kg}$ carries a charge of magnitude $1.4 \times 10^{-18}\ \text{C}$ and is held stationary between two plates $5.0\ \text{mm}$ apart. Calculate the voltage across the plates.
     grade: merit
     working:
@@ -330,6 +340,6 @@ questions:
 
 Two parallel plates set up a field that is uniform between them — the same size and the same direction everywhere, from the positive plate to the negative plate — so one number, the field strength $E = \dfrac{V}{d}$, describes it throughout. That field pushes on any charge placed inside it, $F = Eq$, in the field's own direction for a positive charge and against it for a negative one.
 
-A charge's weight never goes away, and where the electric force is made to equal it, $Eq = mg$, the charge hangs still — the balance the standard names, and Millikan's own method for measuring the electron's charge.
+A charge's weight never goes away, and where the electric force is made to equal it, $Eq = mg$, the charge hangs still — a balance built from this lesson's field and mechanics' weight, not read off a resource sheet, and Millikan's own method for measuring the electron's charge.
 
 The next lesson asks what the field costs or gives back when a charge is allowed to move through it instead of being held still: energy, not force, from the same field.
