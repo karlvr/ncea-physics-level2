@@ -194,6 +194,12 @@ steps:
   equations, in centimetres — keeps it. Three or more quantities overrun the
   column, so they set their own lines with `gathered`. A practice answer
   follows the same rule.
+- **A product that falls outside standard form gets a step of its own, before
+  the tidy.** `F = 2.5 \times 10^4 \times 8.0 \times 10^{-7}` gives
+  `F = 20 \times 10^{-3}`, and `F = 2.0 \times 10^{-2}\ \text{N}` follows on
+  the next step. The first exposes the combined powers of ten, the second drops
+  the mantissa below ten. Where the substitution already lands in standard form,
+  the answer follows it directly. One extra step, and no note on either.
 
 ---
 

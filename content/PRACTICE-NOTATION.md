@@ -109,7 +109,10 @@ The working is a figure's steps by another name, and the same rules hold: each
 step is a **state**, one line of working, and a note must not give away the step
 below it. A question that states a value in a non-SI unit opens its working with
 a givens step, in the form
-[FIGURE-NOTATION.md](FIGURE-NOTATION.md#the-givens-step) sets out.
+[FIGURE-NOTATION.md](FIGURE-NOTATION.md#the-givens-step) sets out. A calculation
+whose product falls outside standard form exposes that product before tidying
+it, in the form
+[FIGURE-NOTATION.md](FIGURE-NOTATION.md#the-tidy-into-standard-form) sets out.
 
 Two things a practice note should do that a figure's note need not:
 

@@ -140,6 +140,7 @@ steps:
   - math: F = Eq
     note: The same field as before, now with a charge of $4.0 \times 10^{-6}\ \text{C}$ placed inside it.
   - math: F = 300 \times 4.0 \times 10^{-6}
+  - math: F = 1200 \times 10^{-6}
   - math: F = 1.2 \times 10^{-3}\ \text{N}
 ```
 
@@ -154,6 +155,7 @@ questions:
     grade: achieved
     working:
       - math: F = Eq = 2.5 \times 10^4 \times 8.0 \times 10^{-7}
+      - math: F = 20 \times 10^{-3}
       - math: F = 2.0 \times 10^{-2}\ \text{N}
   - ask: A field points from left to right. State the direction of the force on a negative charge placed inside it.
     grade: achieved
@@ -170,6 +172,7 @@ questions:
         note: Field strength first — the force depends on the field, not directly on the voltage.
       - math: E = 300\ \text{V m}^{-1}
       - math: F = Eq = 300 \times 5.0 \times 10^{-9}
+      - math: F = 1500 \times 10^{-9}
       - math: F = 1.5 \times 10^{-6}\ \text{N}
 ```
 
@@ -221,6 +224,7 @@ steps:
   - math: V = \dfrac{mgd}{q}
     note: Rearranged for the voltage, the quantity the plates' supply actually sets.
   - math: V = \dfrac{5.0 \times 10^{-15}\ \text{kg} \times 9.8\ \text{m s}^{-2} \times 2.0 \times 10^{-3}\ \text{m}}{7.0 \times 10^{-19}\ \text{C}}
+  - math: V = 14 \times 10^{1}
   - math: V = 1.4 \times 10^{2}\ \text{V}
 ```
 
@@ -247,12 +251,14 @@ questions:
     working:
       - math: '\begin{gathered} m = 8.0 \times 10^{-15}\ \text{kg} \qquad q = 1.4 \times 10^{-18}\ \text{C} \\[4pt] d = 5.0\ \text{mm} = 5.0 \times 10^{-3}\ \text{m} \end{gathered}'
         note: The separation is given in millimetres. The relationships work in metres.
-      - math: F_w = mg = 8.0 \times 10^{-15} \times 9.8 = 7.84 \times 10^{-14}\ \text{N}
+      - math: F_w = mg = 8.0 \times 10^{-15} \times 9.8 = 78.4 \times 10^{-15}
         note: The weight the electric force has to match.
+      - math: F_w = 7.84 \times 10^{-14}\ \text{N}
       - math: E = \dfrac{mg}{q} = \dfrac{7.84 \times 10^{-14}}{1.4 \times 10^{-18}}
         note: Field strength from the balance, before it is converted to a voltage.
       - math: E = 5.6 \times 10^4\ \text{V m}^{-1}
       - math: V = Ed = 5.6 \times 10^4 \times 5.0 \times 10^{-3}
+      - math: V = 28 \times 10^{1}
       - math: V = 2.8 \times 10^{2}\ \text{V}
 ```
 
@@ -299,9 +305,11 @@ questions:
       - math: '\begin{gathered} m = 6.0 \times 10^{-15}\ \text{kg} \qquad V = 147\ \text{V} \\[4pt] d = 3.0\ \text{mm} = 3.0 \times 10^{-3}\ \text{m} \end{gathered}'
         note: The separation is given in millimetres. The relationships work in metres.
       - math: E = \dfrac{V}{d} = \dfrac{147}{3.0 \times 10^{-3}}
+      - math: E = 49 \times 10^{3}
       - math: E = 4.9 \times 10^4\ \text{V m}^{-1}
       - math: q = \dfrac{mg}{E} = \dfrac{6.0 \times 10^{-15} \times 9.8}{4.9 \times 10^4}
         note: The balance rearranged for the charge, once the field strength is known.
+      - math: q = 12 \times 10^{-19}
       - math: q = 1.2 \times 10^{-18}\ \text{C}
   - ask: A negatively charged oil drop is held stationary between two horizontal plates, with the upper plate positive. Explain how the two forces acting on the drop combine to keep it stationary.
     grade: merit
@@ -316,6 +324,7 @@ questions:
     from: "2024"
     working:
       - math: E = \dfrac{V}{d} = \dfrac{640}{1.60 \times 10^{-2}}
+      - math: E = 400 \times 10^{2}
       - math: E = 4.0 \times 10^4\ \text{V m}^{-1}
       - math: q = \dfrac{mg}{E} = \dfrac{1.96 \times 10^{-15} \times 9.8}{4.0 \times 10^4}
         note: The charge has to be found before the number of electrons can be.
@@ -327,10 +336,12 @@ questions:
     working:
       - math: q = ne = 50 \times 1.60 \times 10^{-19}
         note: The charge has to be found before the separation that balances it can be.
+      - math: q = 80 \times 10^{-19}
       - math: q = 8.0 \times 10^{-18}\ \text{C}
       - math: E = \dfrac{mg}{q} = \dfrac{2.0 \times 10^{-13} \times 9.8}{8.0 \times 10^{-18}}
       - math: E = 2.45 \times 10^5\ \text{V m}^{-1}
       - math: d = \dfrac{V}{E} = \dfrac{2450}{2.45 \times 10^5}
+      - math: d = 1000 \times 10^{-5}
       - math: d = 1.0 \times 10^{-2}\ \text{m}
 ```
 

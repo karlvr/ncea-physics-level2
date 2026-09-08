@@ -88,6 +88,28 @@ Two limits hold the rule in place:
 
 ---
 
+## The tidy into standard form
+
+Where a substitution multiplies or divides powers of ten, the product it gives often falls outside standard form — a mantissa of 20, or of 1200. The raw product is a state, so it earns a step of its own, and the tidy into standard form takes the step after it:
+
+```
+- math: F = Eq = 2.5 \times 10^4 \times 8.0 \times 10^{-7}
+- math: F = 20 \times 10^{-3}
+- math: F = 2.0 \times 10^{-2}\ \text{N}
+```
+
+The exposed step is where the reader combines the two powers of ten. The step after it is where the mantissa drops below ten and the exponent rises to match. Collapsing the two hides both moves behind one answer.
+
+The unit arrives with the tidied value, not with the raw product.
+
+Three limits hold the rule in place:
+
+- **No tidy, no extra step.** Where the substitution already lands in standard form — `2.45 \times 10^4 \times 4.0 \times 10^{-18}` gives `9.8 \times 10^{-14}` — the answer follows the substitution directly.
+- **One extra step, not two.** The regrouping of mantissas and powers stays inside the substitution step. Only the raw product is exposed.
+- **No note on either step.** A note there would restate the maths above it.
+
+---
+
 ## Colour instead of arrows
 
 To show where a term came from, colour it and colour its source to match. Four macros are available inside `math` and inside `$…$` in a `note`:
