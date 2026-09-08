@@ -212,7 +212,7 @@ questions:
   - ask: The same car instead has a crumple zone, which extends the collision to $0.25\ \text{s}$ for the same change in momentum. Calculate the average force this time, and state what the comparison with the rigid wall shows.
     grade: merit
     working:
-      - math: F = \dfrac{1.8\times 10^4}{0.25} = 7.2\times 10^4\ \text{N}
+      - math: F = \dfrac{\Delta p}{\Delta t} = \dfrac{1.8\times 10^4}{0.25} = 7.2\times 10^4\ \text{N}
       - note: The crumple zone reduces the force to about a sixth, for the same change in momentum.
   - ask: Explain why airbags reduce the force experienced by a driver in a crash, compared with hitting the steering wheel directly.
     grade: merit
@@ -256,9 +256,9 @@ questions:
     working:
       - math: \Delta p = F\Delta t
         note: Impulse is the change in momentum a force produces.
-      - math: \Delta p = 0.40 \times 0 - 0.40 \times 12 = -4.8\ \text{kg m s}^{-1}
+      - math: \Delta p = m v_f - m v_i = 0.40 \times 0 - 0.40 \times 12 = -4.8\ \text{kg m s}^{-1}
         note: Taking the throw's direction as positive, the ball loses all its momentum coming to rest.
-      - math: F = \dfrac{-4.8}{0.60} = -8.0\ \text{N}
+      - math: F = \dfrac{\Delta p}{\Delta t} = \dfrac{-4.8}{0.60} = -8.0\ \text{N}
   - ask: A jet boat's rubber fender lets it bump gently against a wharf, crushing a little rather than staying rigid. Explain, using the impulse relationship, why the fender reduces the force on the boat compared with an unfendered hit.
     grade: excellence
     from: "2025"
@@ -273,9 +273,9 @@ questions:
     working:
       - math: v_f = v_i + at = 0 + 9.8 \times 0.50 = 4.9\ \text{m s}^{-1}
         note: The speed the kiwifruit reaches before landing, taking downward as positive — from A1, and needed before the impulse can be found.
-      - math: \Delta p = 0.15 \times 0 - 0.15 \times 4.9 = -0.74\ \text{kg m s}^{-1}
+      - math: \Delta p = m v_f - m v_i = 0.15 \times 0 - 0.15 \times 4.9 = -0.74\ \text{kg m s}^{-1}
         note: The bin brings the kiwifruit to rest, so this is the full change in momentum.
-      - math: F = \dfrac{-0.74}{0.20} = -3.7\ \text{N}
+      - math: F = \dfrac{\Delta p}{\Delta t} = \dfrac{-0.74}{0.20} = -3.7\ \text{N}
         note: Negative, so the net force points upward, opposing the fall — the bin pushes upward harder than gravity pulls down.
   - ask: A tramper abseiling down a bluff is caught by a dynamic climbing rope, which stretches, instead of a static rope of the same length, which does not. Explain, using the impulse relationship, why the dynamic rope reduces the force on the tramper.
     grade: excellence

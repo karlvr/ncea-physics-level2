@@ -227,12 +227,12 @@ questions:
     working:
       - math: F = Eq = 2.45 \times 10^4 \times 4.0 \times 10^{-18}
       - math: F = 9.8 \times 10^{-14}\ \text{N}
-      - math: mg = 1.0 \times 10^{-14} \times 9.8 = 9.8 \times 10^{-14}\ \text{N}
+      - math: F_w = mg = 1.0 \times 10^{-14} \times 9.8 = 9.8 \times 10^{-14}\ \text{N}
         note: The two forces come out equal, so the drop stays still.
   - ask: A charged drop of mass $8.0 \times 10^{-15}\ \text{kg}$ carries a charge of magnitude $1.4 \times 10^{-18}\ \text{C}$ and is held stationary between two plates $5.0\ \text{mm}$ apart. Calculate the voltage across the plates.
     grade: merit
     working:
-      - math: mg = 8.0 \times 10^{-15} \times 9.8 = 7.84 \times 10^{-14}\ \text{N}
+      - math: F_w = mg = 8.0 \times 10^{-15} \times 9.8 = 7.84 \times 10^{-14}\ \text{N}
         note: The weight the electric force has to match.
       - math: E = \dfrac{mg}{q} = \dfrac{7.84 \times 10^{-14}}{1.4 \times 10^{-18}}
         note: Field strength from the balance, before it is converted to a voltage.

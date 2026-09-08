@@ -156,8 +156,8 @@ questions:
     grade: merit
     working:
       - math: v_i\cos\theta = 6.00\cos(35.0^\circ) = 4.91\ \text{m s}^{-1} \qquad v_i\sin\theta = 6.00\sin(35.0^\circ) = 3.44\ \text{m s}^{-1}
-      - math: t = \tfrac{2 \times 3.44}{9.8} = 0.702\ \text{s}
-      - math: d = 4.91 \times 0.702 = 3.45\ \text{m}
+      - math: t = \tfrac{2v_i}{g} = \tfrac{2 \times 3.44}{9.8} = 0.702\ \text{s}
+      - math: d = v_i t = 4.91 \times 0.702 = 3.45\ \text{m}
         note: Less than the $4.00\ \text{m}$ to Mere, so the ball lands short of her.
 ```
 
@@ -192,12 +192,14 @@ questions:
   - ask: A basketball free throw leaves the hand with a vertical velocity component of $3.50\ \text{m s}^{-1}$. Calculate the maximum height the ball rises above the point of release.
     grade: achieved
     working:
+      - math: v_f^2 = v_i^2 + 2ad
       - math: 0 = 3.50^2 + 2(-9.8)d
       - math: d = 0.625\ \text{m}
   - ask: A long jumper leaves the ground at $8.00\ \text{m s}^{-1}$, at $22.0^\circ$ above the horizontal. Calculate the maximum height reached during the jump.
     grade: merit
     working:
       - math: v_i\sin\theta = 8.00\sin(22.0^\circ) = 3.00\ \text{m s}^{-1}
+      - math: v_f^2 = v_i^2 + 2ad
       - math: 0 = 3.00^2 + 2(-9.8)d
       - math: d = 0.459\ \text{m}
 ```
@@ -235,13 +237,14 @@ questions:
     working:
       - math: v_i\cos\theta = v_i\sin\theta = 14.0\cos(45.0^\circ) = 9.90\ \text{m s}^{-1}
         note: At $45.0^\circ$ the two components are equal, since cosine and sine of $45^\circ$ are equal.
-      - math: t = \tfrac{2 \times 9.90}{9.8} = 2.02\ \text{s}
-      - math: d = 9.90 \times 2.02 = 20.0\ \text{m}
+      - math: t = \tfrac{2v_i}{g} = \tfrac{2 \times 9.90}{9.8} = 2.02\ \text{s}
+      - math: d = v_i t = 9.90 \times 2.02 = 20.0\ \text{m}
   - ask: A fielder throws the ball in at $26.0\ \text{m s}^{-1}$, at $36.0^\circ$ above the horizontal, releasing it from a height of $2.00\ \text{m}$ above the ground. Calculate the maximum height the ball reaches above the ground.
     grade: excellence
     from: "2023"
     working:
       - math: v_i\sin\theta = 26.0\sin(36.0^\circ) = 15.3\ \text{m s}^{-1}
+      - math: v_f^2 = v_i^2 + 2ad
       - math: 0 = 15.3^2 + 2(-9.8)d
         note: The height risen above the release point, before the $2.00\ \text{m}$ release height is added.
       - math: d = 11.9\ \text{m}
@@ -252,9 +255,10 @@ questions:
     from: "2025"
     working:
       - math: v_i\cos\theta = 22.0\cos(30.0^\circ) = 19.1\ \text{m s}^{-1}
-      - math: t = \tfrac{30.0}{19.1} = 1.57\ \text{s}
+      - math: d = v_i t \qquad\Rightarrow\qquad t = \tfrac{30.0}{19.1} = 1.57\ \text{s}
         note: The time to reach the crossbar horizontally, from the constant horizontal velocity.
       - math: v_i\sin\theta = 22.0\sin(30.0^\circ) = 11.0\ \text{m s}^{-1}
+      - math: d = v_i t + \tfrac{1}{2}at^2
       - math: d = 11.0(1.57) - \tfrac{1}{2}(9.8)(1.57)^2 = 5.19\ \text{m}
         note: The height of the ball above the ground at that moment.
       - math: 5.19\ \text{m} > 2.50\ \text{m}

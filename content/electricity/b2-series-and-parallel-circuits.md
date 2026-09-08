@@ -36,12 +36,12 @@ questions:
   - ask: Two resistors, $10\ \Omega$ and $20\ \Omega$, are wired in series across a $6.0\ \text{V}$ supply. Calculate the total resistance and the current in the circuit.
     grade: achieved
     working:
-      - math: R_T = 10 + 20 = 30\ \Omega
+      - math: R_T = R_1 + R_2 = 10 + 20 = 30\ \Omega
       - math: I = \dfrac{V}{R_T} = \dfrac{6.0}{30} = 0.20\ \text{A}
   - ask: Two resistors, $6.0\ \Omega$ and $14\ \Omega$, are wired in series across a $10\ \text{V}$ supply. Calculate the total resistance and the current in the circuit.
     grade: achieved
     working:
-      - math: R_T = 6.0 + 14 = 20\ \Omega
+      - math: R_T = R_1 + R_2 = 6.0 + 14 = 20\ \Omega
       - math: I = \dfrac{V}{R_T} = \dfrac{10}{20} = 0.50\ \text{A}
   - ask: Three resistors are wired in series across a $15\ \text{V}$ supply, carrying a current of $0.50\ \text{A}$. Two of the resistors are $8.0\ \Omega$ and $12\ \Omega$. Find the resistance of the third.
     grade: merit
@@ -85,6 +85,7 @@ questions:
   - ask: Find the total resistance of a $4.0\ \Omega$ resistor and a $12\ \Omega$ resistor wired in parallel.
     grade: achieved
     working:
+      - math: \dfrac{1}{R_T} = \dfrac{1}{R_1} + \dfrac{1}{R_2}
       - math: \dfrac{1}{R_T} = \dfrac{1}{4.0} + \dfrac{1}{12} = \dfrac{3}{12} + \dfrac{1}{12} = \dfrac{4}{12}
       - math: R_T = 3.0\ \Omega
   - ask: Two resistors, $5.0\ \Omega$ and $20\ \Omega$, are wired in parallel across a $20\ \text{V}$ supply. Calculate the current in each resistor.
@@ -144,14 +145,14 @@ questions:
     working:
       - math: \dfrac{1}{R_{23}} = \dfrac{1}{4.0} + \dfrac{1}{12} = \dfrac{3}{12} + \dfrac{1}{12} = \dfrac{4}{12} \qquad R_{23} = 3.0\ \Omega
         note: Collapse before adding the series resistor — the two cannot be added directly.
-      - math: R_T = 6.0 + 3.0 = 9.0\ \Omega
+      - math: R_T = R_1 + R_{23} = 6.0 + 3.0 = 9.0\ \Omega
       - math: I_T = \dfrac{V}{R_T} = \dfrac{18}{9.0} = 2.0\ \text{A}
   - ask: A circuit has a $4.0\ \Omega$ resistor in series with a parallel pair of $3.0\ \Omega$ and $6.0\ \Omega$ resistors, across an $18\ \text{V}$ supply. Calculate the total current the supply delivers, and the voltage across the parallel section.
     grade: merit
     working:
       - math: \dfrac{1}{R_{23}} = \dfrac{1}{3.0} + \dfrac{1}{6.0} = \dfrac{1}{2.0} \qquad R_{23} = 2.0\ \Omega
         note: Collapse first.
-      - math: R_T = 4.0 + 2.0 = 6.0\ \Omega
+      - math: R_T = R_1 + R_{23} = 4.0 + 2.0 = 6.0\ \Omega
       - math: I_T = \dfrac{V}{R_T} = \dfrac{18}{6.0} = 3.0\ \text{A}
       - math: V_1 = I_T R_1 = 3.0 \times 4.0 = 12\ \text{V}
       - math: V_{23} = 18 - 12 = 6.0\ \text{V}
@@ -159,10 +160,11 @@ questions:
     grade: excellence
     working:
       - math: \dfrac{1}{R_{23}} = \dfrac{1}{9.0} + \dfrac{1}{18} = \dfrac{2}{18} + \dfrac{1}{18} = \dfrac{3}{18} \qquad R_{23} = 6.0\ \Omega
-      - math: R_T = 3.0 + 6.0 = 9.0\ \Omega \qquad I_T = \dfrac{27}{9.0} = 3.0\ \text{A}
+      - math: R_T = R_1 + R_{23} = 3.0 + 6.0 = 9.0\ \Omega
+      - math: I_T = \dfrac{V}{R_T} = \dfrac{27}{9.0} = 3.0\ \text{A}
       - math: V_1 = I_T R_1 = 3.0 \times 3.0 = 9.0\ \text{V} \qquad V_{23} = 27 - 9.0 = 18\ \text{V}
         note: The walk back goes all the way to the branches this time, so both intermediate voltages are needed.
-      - math: I_2 = \dfrac{18}{9.0} = 2.0\ \text{A} \qquad I_3 = \dfrac{18}{18} = 1.0\ \text{A}
+      - math: I_2 = \dfrac{V_{23}}{R_2} = \dfrac{18}{9.0} = 2.0\ \text{A} \qquad I_3 = \dfrac{V_{23}}{R_3} = \dfrac{18}{18} = 1.0\ \text{A}
 ```
 
 ---
@@ -178,8 +180,8 @@ questions:
   - ask: Two resistors, $12\ \Omega$ and $18\ \Omega$, are wired in series across a $9.0\ \text{V}$ supply. Calculate the total resistance and the current in the circuit.
     grade: achieved
     working:
-      - math: R_T = 12 + 18 = 30\ \Omega
-      - math: I = \dfrac{9.0}{30} = 0.30\ \text{A}
+      - math: R_T = R_1 + R_2 = 12 + 18 = 30\ \Omega
+      - math: I = \dfrac{V}{R_T} = \dfrac{9.0}{30} = 0.30\ \text{A}
   - ask: Two resistors, $6.0\ \Omega$ and $18\ \Omega$, are wired in parallel across an $18\ \text{V}$ supply. Calculate the current in each resistor.
     grade: achieved
     working:
@@ -194,8 +196,9 @@ questions:
     grade: merit
     working:
       - math: \dfrac{1}{R_{23}} = \dfrac{1}{4.0} + \dfrac{1}{12} = \dfrac{3}{12} + \dfrac{1}{12} = \dfrac{4}{12} \qquad R_{23} = 3.0\ \Omega
-      - math: R_T = 5.0 + 3.0 = 8.0\ \Omega \qquad I_T = \dfrac{24}{8.0} = 3.0\ \text{A}
-      - math: V_1 = 3.0 \times 5.0 = 15\ \text{V} \qquad V_{23} = 24 - 15 = 9.0\ \text{V}
+      - math: R_T = R_1 + R_{23} = 5.0 + 3.0 = 8.0\ \Omega
+      - math: I_T = \dfrac{V}{R_T} = \dfrac{24}{8.0} = 3.0\ \text{A}
+      - math: V_1 = I_T R_1 = 3.0 \times 5.0 = 15\ \text{V} \qquad V_{23} = 24 - 15 = 9.0\ \text{V}
   - ask: A ute's rear-window demister has two heating elements, of resistance $12\ \Omega$ and $4.0\ \Omega$, wired in parallel with each other and in series with a $5.0\ \Omega$ control resistor, across a $16\ \text{V}$ supply. Show that the total resistance of the parallel section is $3.0\ \Omega$, then calculate the current the supply delivers.
     grade: merit
     from: "2023"
@@ -203,7 +206,7 @@ questions:
       - math: \dfrac{1}{R_P} = \dfrac{1}{12} + \dfrac{1}{4.0} = \dfrac{1}{12} + \dfrac{3}{12} = \dfrac{4}{12}
         note: A "show that" answer must show the two fractions added, not just the resistance that results.
       - math: R_P = 3.0\ \Omega
-      - math: R_T = 5.0 + 3.0 = 8.0\ \Omega
+      - math: R_T = R_P + R_{\text{control}} = 5.0 + 3.0 = 8.0\ \Omega
       - math: I = \dfrac{V}{R_T} = \dfrac{16}{8.0} = 2.0\ \text{A}
   - ask: A harvester's warning circuit has three identical lamps — lamp D on its own branch, and lamps B and C in series on the other branch — the two branches in parallel and in series with a $4.0\ \Omega$ rheostat, across a $20\ \text{V}$ supply. The current in lamp D is $2.0\ \text{A}$. Explain why the current in the branch with lamps B and C is $1.0\ \text{A}$, then show that the resistance of a single lamp is $4.0\ \Omega$.
     grade: excellence

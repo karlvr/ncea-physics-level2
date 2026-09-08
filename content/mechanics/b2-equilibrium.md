@@ -57,6 +57,8 @@ questions:
   - ask: A shop sign hangs motionless from two vertical chains. The chains are measured to pull upward with $180\ \text{N}$ and $220\ \text{N}$. Calculate the weight of the sign.
     grade: achieved
     working:
+      - math: F_w = T_1 + T_2
+        note: The sign hangs motionless, so the two chain tensions together balance its weight.
       - math: F_w = 180 + 220
       - math: F_w = 400\ \text{N}
   - ask: A parcel weighing $45\ \text{N}$ hangs at rest from a spring balance, while a child pulls down on it with a steady force of $6.0\ \text{N}$. Calculate the reading on the spring balance.
@@ -137,14 +139,17 @@ questions:
   - ask: A plank seesaw pivots at its centre. A sack of feed weighing $350\ \text{N}$ sits $1.0\ \text{m}$ from the pivot. Calculate how far from the pivot, on the other side, a sack weighing $500\ \text{N}$ must sit to balance it.
     grade: merit
     working:
+      - math: \tau_{clockwise} = \tau_{anticlockwise}
+        note: The seesaw balances, so the torques about the pivot are equal.
       - math: \tau = Fd = 350 \times 1.0 = 350\ \text{N m}
       - math: 500 \times d = 350
       - math: d = 0.70\ \text{m}
   - ask: A farmer uses a steel bar $1.80\ \text{m}$ long as a lever to shift a stuck fence post, resting the bar over a wooden block $0.20\ \text{m}$ from the post. The post resists with a force of $800\ \text{N}$. Calculate the force the farmer must apply at the far end of the bar.
     grade: merit
     working:
-      - math: \tau_{post} = 800 \times 0.20 = 160\ \text{N m}
-        note: The post's torque about the block, which the farmer's push at the far end must match.
+      - math: \tau_{clockwise} = \tau_{anticlockwise}
+      - math: \tau_{post} = Fd = 800 \times 0.20 = 160\ \text{N m}
+        note: The post's torque about the block.
       - math: F \times 1.60 = 160
         note: The far end is $1.80 - 0.20 = 1.60\ \text{m}$ from the block.
       - math: F = 100\ \text{N}
@@ -209,10 +214,12 @@ questions:
   - ask: A $5.0\ \text{m}$ beam of negligible weight rests on two supports, one at each end. A parcel weighing $900\ \text{N}$ sits $2.0\ \text{m}$ from the left support. Calculate the size of each support force.
     grade: merit
     working:
+      - math: \tau_{clockwise} = \tau_{anticlockwise}
       - math: F_{right} \times 5.0 = 900 \times 2.0
         note: Torques about the left support remove it from the equation.
       - math: F_{right} \times 5.0 = 1800 \quad\Rightarrow\quad F_{right} = 360\ \text{N}
-      - math: F_{left} = 900 - 360
+      - math: F_{up} = F_{down} \quad\Rightarrow\quad F_{left} = 900 - 360
+        note: The second condition of equilibrium, now that one support force is known.
       - math: F_{left} = 540\ \text{N}
   - ask: A $3.0\ \text{m}$ plank of negligible weight rests on two trestles, support A and support B, one at each end. A load positioned along the plank makes support A carry $300\ \text{N}$ and support B carry $150\ \text{N}$. Calculate how far the load is from support A.
     grade: merit
@@ -252,29 +259,34 @@ questions:
   - ask: A seesaw pivots at its centre. A boy weighing $380\ \text{N}$ sits $1.5\ \text{m}$ from the pivot. Calculate the weight of a girl who balances the seesaw sitting $1.9\ \text{m}$ from the pivot on the other side.
     grade: merit
     working:
-      - math: \tau_{boy} = 380 \times 1.5 = 570\ \text{N m}
+      - math: \tau_{clockwise} = \tau_{anticlockwise}
+      - math: \tau_{boy} = Fd = 380 \times 1.5 = 570\ \text{N m}
       - math: F_{girl} \times 1.9 = 570
       - math: F_{girl} = 300\ \text{N}
   - ask: A wheelbarrow carries a $900\ \text{N}$ pile of firewood, positioned $0.40\ \text{m}$ from the wheel. The wheel acts as the pivot, and the handles are lifted $1.20\ \text{m}$ from the wheel. Calculate the minimum force needed at the handles to lift the load.
     grade: merit
     working:
+      - math: \tau_{clockwise} = \tau_{anticlockwise}
       - math: F \times 1.20 = 900 \times 0.40
       - math: F \times 1.20 = 360 \quad\Rightarrow\quad F = 300\ \text{N}
   - ask: Two rugby players sit on a uniform bench weighing $600\ \text{N}$ and $3.0\ \text{m}$ long, supported at each end by legs A and B. A player weighing $640\ \text{N}$ sits $0.50\ \text{m}$ from support A, and a player weighing $760\ \text{N}$ sits $2.5\ \text{m}$ from support A. Calculate the support forces at A and B.
     grade: merit
     from: "2023"
     working:
+      - math: \tau_{clockwise} = \tau_{anticlockwise}
       - math: F_B \times 3.0 = 600 \times 1.5 + 640 \times 0.50 + 760 \times 2.5
         note: Torques about support A. The bench is uniform, so its weight acts at its centre, $1.5\ \text{m}$ from A.
       - math: F_B \times 3.0 = 3120 \quad\Rightarrow\quad F_B = 1040\ \text{N}
-      - math: F_A + F_B = 600 + 640 + 760 = 2000\ \text{N}
+      - math: F_{up} = F_{down} \quad\Rightarrow\quad F_A + F_B = 600 + 640 + 760 = 2000\ \text{N}
       - math: F_A = 2000 - 1040 = 960\ \text{N}
   - ask: A tramper slings a food-storage pole, mass $1.0\ \text{kg}$ and $0.60\ \text{m}$ long, between two ropes tied to each end, to keep food out of reach of possums and kea overnight. A $0.50\ \text{kg}$ bag hangs $0.20\ \text{m}$ from the left rope, and a $2.0\ \text{kg}$ bag hangs $0.45\ \text{m}$ from the left rope. Each rope can safely provide a maximum tension of $15\ \text{N}$. Decide whether the left rope can hold the loaded pole.
     grade: excellence
     from: "2024"
     working:
+      - math: F_w = mg
       - math: F_{pole} = 1.0 \times 9.8 = 9.8\ \text{N} \qquad F_{bag1} = 0.50 \times 9.8 = 4.9\ \text{N} \qquad F_{bag2} = 2.0 \times 9.8 = 19.6\ \text{N}
         note: Each weight has to be found from its mass before any torque can be calculated.
+      - math: \tau_{clockwise} = \tau_{anticlockwise}
       - math: T_{left} \times 0.60 = 9.8 \times 0.30 + 4.9 \times 0.40 + 19.6 \times 0.15
         note: Torques about the right rope. The pole's weight acts at its centre, $0.30\ \text{m}$ from each rope; each bag's distance from the right rope is $0.60\ \text{m}$ minus its distance from the left rope.
       - math: T_{left} \times 0.60 = 7.84 \quad\Rightarrow\quad T_{left} = 13\ \text{N}
@@ -285,6 +297,7 @@ questions:
       - math: F_A = 3F_B \qquad F_A + F_B = 320\ \text{N}
         note: Two facts about the two unknown support forces, before either torque is considered.
       - math: 4F_B = 320 \quad\Rightarrow\quad F_B = 80\ \text{N} \qquad F_A = 240\ \text{N}
+      - math: \tau_{clockwise} = \tau_{anticlockwise}
       - math: F_B \times 4.0 = 320 \times d
         note: Torques about support A.
       - math: 80 \times 4.0 = 320 \quad\Rightarrow\quad d = 1.0\ \text{m}

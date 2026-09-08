@@ -140,12 +140,14 @@ questions:
     working:
       - math: \Delta E_p = qV = 1.60\times10^{-19} \times 200 = 3.2\times10^{-17}\ \text{J}
       - math: E_k = \Delta E_p = 3.2\times10^{-17}\ \text{J}
+      - math: E_k = \dfrac{1}{2}mv^2 \quad\Rightarrow\quad v = \sqrt{\dfrac{2E_k}{m}}
       - math: v = \sqrt{\dfrac{2\times3.2\times10^{-17}}{9.11\times10^{-31}}} = 8.4\times10^{6}\ \text{m s}^{-1}
   - ask: An electron gun accelerates an electron from rest through a voltage of $3000\ \text{V}$. Calculate its speed when it reaches the positive plate.
     grade: merit
     working:
       - math: \Delta E_p = qV = 1.60\times10^{-19} \times 3000 = 4.8\times10^{-16}\ \text{J}
       - math: E_k = \Delta E_p = 4.8\times10^{-16}\ \text{J}
+      - math: E_k = \dfrac{1}{2}mv^2 \quad\Rightarrow\quad v = \sqrt{\dfrac{2E_k}{m}}
       - math: v = \sqrt{\dfrac{2\times4.8\times10^{-16}}{9.11\times10^{-31}}} = 3.2\times10^{7}\ \text{m s}^{-1}
   - ask: An electron accelerated from rest reaches a speed of $1.2 \times 10^{7}\ \text{m s}^{-1}$. Calculate the voltage it crossed.
     grade: merit
@@ -184,6 +186,7 @@ questions:
         note: Convert the prefix before substituting — kilovolts to volts.
       - math: \Delta E_p = qV = 1.60\times10^{-19} \times 2.4\times10^{3} = 3.84\times10^{-16}\ \text{J}
       - math: E_k = \Delta E_p = 3.84\times10^{-16}\ \text{J}
+      - math: E_k = \dfrac{1}{2}mv^2 \quad\Rightarrow\quad v = \sqrt{\dfrac{2E_k}{m}}
       - math: v = \sqrt{\dfrac{2\times3.84\times10^{-16}}{9.11\times10^{-31}}} = 2.9\times10^{7}\ \text{m s}^{-1}
   - ask: A charge of $1.0 \times 10^{-6}\ \text{C}$ gains $5.0 \times 10^{-5}\ \text{J}$ of electric potential energy crossing a field of $2000\ \text{V m}^{-1}$. Calculate the distance it moves.
     grade: merit
@@ -199,6 +202,7 @@ questions:
       - math: \Delta E_p = qV = 1.60\times10^{-19} \times 500 = 8.0\times10^{-17}\ \text{J}
         note: Released at the negative plate, the electron crosses the full voltage across the plates — the separation is given, but the energy does not need it.
       - math: E_k = \Delta E_p = 8.0\times10^{-17}\ \text{J}
+      - math: E_k = \dfrac{1}{2}mv^2 \quad\Rightarrow\quad v = \sqrt{\dfrac{2E_k}{m}}
       - math: v = \sqrt{\dfrac{2\times8.0\times10^{-17}}{9.11\times10^{-31}}} = 1.3\times10^{7}\ \text{m s}^{-1}
   - ask: A charged droplet in an inkjet printer has a mass of $2.00 \times 10^{-11}\ \text{kg}$ and carries $5.00 \times 10^{9}$ excess electrons. Released from rest at the negative plate, it crosses a voltage of $2.00 \times 10^{3}\ \text{V}$ to the positive plate. Calculate its speed as it reaches the positive plate.
     grade: excellence
@@ -208,6 +212,7 @@ questions:
         note: The charge comes from the number of excess electrons, each carrying the resource sheet's charge.
       - math: \Delta E_p = qV = 8.00\times10^{-10} \times 2.00\times10^{3} = 1.60\times10^{-6}\ \text{J}
       - math: E_k = \Delta E_p = 1.60\times10^{-6}\ \text{J}
+      - math: E_k = \dfrac{1}{2}mv^2 \quad\Rightarrow\quad v = \sqrt{\dfrac{2E_k}{m}}
       - math: v = \sqrt{\dfrac{2\times1.60\times10^{-6}}{2.00\times10^{-11}}} = 4.00\times10^{2}\ \text{m s}^{-1}
 ```
 

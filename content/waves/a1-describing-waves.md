@@ -133,7 +133,7 @@ questions:
   - ask: A buoy bobs up and down $12$ times in $30\ \text{s}$ as harbour waves pass it. Calculate the frequency and the period of the waves.
     grade: merit
     working:
-      - math: f = \dfrac{12}{30}
+      - math: f = \dfrac{N}{t} = \dfrac{12}{30}
         note: Frequency is a count of repeats divided by the time they took, whether or not the wave supplies a ready-made period.
       - math: f = 0.40\ \text{Hz}
       - math: T = \dfrac{1}{f} = \dfrac{1}{0.40}
@@ -153,7 +153,7 @@ steps:
     note: Distance per wave, times waves per second.
 ```
 
-Where a wave's frequency is not given directly, it can be counted: the number of complete waves passing a point in a measured time gives the frequency directly, without needing the period first.
+Where a wave's frequency is not given directly, it can be counted: the number of complete waves $N$ passing a point in a measured time $t$ gives the frequency directly, $f = \dfrac{N}{t}$, without needing the period first.
 
 A wave's speed can also be found the same way any moving thing's speed is found, from a distance covered and the time it took:
 
@@ -181,7 +181,7 @@ questions:
     grade: merit
     from: "2024"
     working:
-      - math: f = \dfrac{8}{4.0}
+      - math: f = \dfrac{N}{t} = \dfrac{8}{4.0}
         note: The frequency comes from the count, not from a period given in the question.
       - math: f = 2.0\ \text{Hz}
       - math: v = f\lambda = 2.0 \times 0.12
@@ -307,7 +307,7 @@ questions:
   - ask: A jet boat's wake produces ripples that pass a marker buoy $18$ times in $6.0\ \text{s}$. The ripples are $0.60\ \text{m}$ apart. Calculate the speed of the ripples.
     grade: merit
     working:
-      - math: f = \dfrac{18}{6.0}
+      - math: f = \dfrac{N}{t} = \dfrac{18}{6.0}
         note: The count and the time give the frequency directly.
       - math: f = 3.0\ \text{Hz}
       - math: v = f\lambda = 3.0 \times 0.60

@@ -268,7 +268,7 @@ A boundary between two ropes therefore does both things a plane boundary can do 
 
 ## Superposition
 
-Reflection and refraction are both about a wave meeting a boundary. Superposition is what happens where a wave meets another wave, sharing the same rope, the same water, or the same air at the same time. Where the two overlap, the rope's displacement at each point is the sum of what each wave alone would put there — added algebraically, so a crest and a trough do not just meet but partly cancel.
+Reflection and refraction are both about a wave meeting a boundary. Superposition is what happens where a wave meets another wave, sharing the same rope, the same water, or the same air at the same time. Where the two overlap, the rope's displacement $y$ at each point is $y = y_1 + y_2$, the sum of the displacements $y_1$ and $y_2$ that each wave alone would put there — added algebraically, so a crest and a trough do not just meet but partly cancel.
 
 ```figure
 caption: Constructive superposition of two pulses
@@ -378,11 +378,12 @@ questions:
   - ask: Two pulses of height $3.0\ \text{cm}$ and $4.5\ \text{cm}$ travel toward each other along the same side of a rope. Calculate the rope's displacement at the instant they completely overlap.
     grade: achieved
     working:
-      - math: 3.0 + 4.5 = 7.5\ \text{cm}
+      - math: y = y_1 + y_2 = 3.0 + 4.5 = 7.5\ \text{cm}
+        note: Superposition — the rope's displacement is the sum of the two pulses' own displacements.
   - ask: A pulse of height $5.0\ \text{cm}$ and a pulse of height $-3.0\ \text{cm}$ travel toward each other along a rope. Calculate the rope's displacement at the instant of complete overlap, and state whether the superposition is constructive or destructive.
     grade: merit
     working:
-      - math: 5.0 + (-3.0) = 2.0\ \text{cm}
+      - math: y = y_1 + y_2 = 5.0 + (-3.0) = 2.0\ \text{cm}
         note: Displacements add algebraically, so the inverted pulse's height carries a negative sign.
       - note: Destructive — the combined height is smaller than the taller pulse alone; the trough has partly cancelled the crest.
   - ask: Two identical pulses travel toward each other along a rope and pass through each other. Explain why each pulse has the same height and shape after passing through as it did before.
@@ -413,18 +414,18 @@ questions:
   - ask: Two pulses of height $3.0\ \text{cm}$ and $4.0\ \text{cm}$ travel toward each other along the same side of a rope. Calculate the rope's displacement at the instant they completely overlap.
     grade: achieved
     working:
-      - math: 3.0 + 4.0 = 7.0\ \text{cm}
+      - math: y = y_1 + y_2 = 3.0 + 4.0 = 7.0\ \text{cm}
   - ask: Waves entering a harbour slow down as the seabed shallows near the entrance. Out at sea they arrive at a rate of $9$ waves every $10\ \text{s}$, with a wavelength of $5.0\ \text{m}$. Near the harbour mouth the wavelength shortens to $3.0\ \text{m}$. Calculate the speed of the waves at the harbour mouth.
     grade: merit
     from: "2024"
     working:
-      - math: f = \dfrac{9}{10} = 0.90\ \text{Hz}
+      - math: f = \dfrac{N}{t} = \dfrac{9}{10} = 0.90\ \text{Hz}
         note: The frequency is set out at sea, by how often the swell arrives, and stays the same as the waves cross into the harbour.
       - math: v = f\lambda = 0.90 \times 3.0 = 2.7\ \text{m s}^{-1}
   - ask: A pulse of height $6.0\ \text{cm}$ and a pulse of height $-2.0\ \text{cm}$ travel toward each other along a rope and completely overlap. Calculate the rope's displacement at that instant, and state whether the superposition is constructive or destructive.
     grade: merit
     working:
-      - math: 6.0 + (-2.0) = 4.0\ \text{cm}
+      - math: y = y_1 + y_2 = 6.0 + (-2.0) = 4.0\ \text{cm}
         note: Displacements add algebraically — the inverted pulse's height is negative.
       - note: Destructive — the combined height is smaller than the taller pulse alone; the trough has partly cancelled the crest.
   - ask: Explain why a pulse reflecting off a rope's fixed end returns inverted, while a pulse reflecting off a free end returns upright.
@@ -453,6 +454,6 @@ questions:
 
 A wave meeting a boundary either reflects, refracts, or does both. Reflection keeps the angle from the normal equal on the way in and the way out, and reverses the phase of a pulse reflecting off a fixed end or a denser medium, while leaving it upright off a free end or a less dense medium. Refraction changes a wave's speed at the boundary; because the frequency is fixed by the source, the wavelength must change to match it, by $v = f\lambda$. Snell's law, in Module B, turns that change of speed into an exact angle.
 
-Superposition governs what happens where two waves share the same medium at once: their displacements add algebraically, and once they separate each is exactly as it was before, whether the meeting built a bigger crest or cancelled the rope flat.
+Superposition governs what happens where two waves share the same medium at once: their displacements add algebraically, $y = y_1 + y_2$, and once they separate each is exactly as it was before, whether the meeting built a bigger crest or cancelled the rope flat.
 
 A slit or an obstacle is a boundary of another shape, and two sources emitting into the same water multiply superposition across the whole surface rather than at a single meeting point — where the next lesson begins.

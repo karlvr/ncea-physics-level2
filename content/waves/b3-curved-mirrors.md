@@ -376,15 +376,18 @@ questions:
   - ask: An object stands $40\ \text{cm}$ from a concave mirror of focal length $15\ \text{cm}$. Calculate the image distance.
     grade: achieved
     working:
+      - math: \dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}
+        note: The mirror equation, with the object distance and the focal length both known.
       - math: \dfrac{1}{15} = \dfrac{1}{40} + \dfrac{1}{d_i}
       - math: d_i = 24\ \text{cm}
   - ask: A convex mirror fitted at a blind driveway corner has a focal length of $2.0\ \text{m}$. A ute parked $6.0\ \text{m}$ from it forms an image. Calculate the image distance and the magnification.
     grade: merit
     working:
+      - math: \dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}
       - math: \dfrac{1}{-2.0} = \dfrac{1}{6.0} + \dfrac{1}{d_i}
         note: The convex focal length is substituted as negative.
       - math: d_i = -1.5\ \text{m}
-      - math: m = \dfrac{-1.5}{6.0} = -0.25
+      - math: m = \dfrac{d_i}{d_o} = \dfrac{-1.5}{6.0} = -0.25
         note: Diminished to a quarter of the ute's height, and virtual — so upright, as every convex image is.
 ```
 
@@ -416,6 +419,7 @@ questions:
   - ask: A concave shaving mirror has a focal length of $30\ \text{cm}$. A face held $18\ \text{cm}$ from the mirror sees its own image. Calculate the image distance, and state whether the image is real or virtual and whether it is upright or inverted.
     grade: merit
     working:
+      - math: \dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}
       - math: \dfrac{1}{30} = \dfrac{1}{18} + \dfrac{1}{d_i}
       - math: d_i = -45\ \text{cm}
       - note: Negative, so the image is virtual — and a virtual image is always upright.
@@ -430,6 +434,7 @@ questions:
     working:
       - math: f = \dfrac{R}{2} = \dfrac{3.0}{2} = 1.5\ \text{m}
         note: The focal length is not given directly — it has to be found from the radius before the mirror equation can be used.
+      - math: \dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}
       - math: \dfrac{1}{1.5} = \dfrac{1}{d_o} + \dfrac{1}{2.4}
       - math: d_o = 4.0\ \text{m}
       - math: m = \dfrac{d_i}{d_o} = \dfrac{2.4}{4.0} = 0.60
@@ -442,10 +447,11 @@ questions:
   - ask: A convex mirror has a focal length of $25\ \text{cm}$. An object is placed $100\ \text{cm}$ from it. Calculate the image distance and the magnification, and state the three properties of the image.
     grade: excellence
     working:
+      - math: \dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}
       - math: \dfrac{1}{-25} = \dfrac{1}{100} + \dfrac{1}{d_i}
         note: The convex focal length is negative before it is substituted.
       - math: d_i = -20\ \text{cm}
-      - math: m = \dfrac{-20}{100} = -0.20
+      - math: m = \dfrac{d_i}{d_o} = \dfrac{-20}{100} = -0.20
       - note: Virtual, upright, and diminished to a fifth of the object's height.
 ```
 

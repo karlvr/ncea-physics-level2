@@ -174,7 +174,7 @@ questions:
   - ask: A $60\ \text{kg}$ rider is pressed against the wall of the same ride, radius $3.0\ \text{m}$, completing one revolution every $2.0\ \text{s}$. Calculate the size of the force the wall exerts on the rider.
     grade: merit
     working:
-      - math: v = \dfrac{2\pi \times 3.0}{2.0} = 9.4\ \text{m s}^{-1}
+      - math: v = \dfrac{2\pi r}{t} = \dfrac{2\pi \times 3.0}{2.0} = 9.4\ \text{m s}^{-1}
         note: The speed is found first, from the revolution, before the force can be.
       - math: F_c = \dfrac{mv^2}{r} = \dfrac{60 \times 9.4^2}{3.0}
       - math: F_c = 1800\ \text{N}
@@ -248,7 +248,7 @@ questions:
   - ask: A jet boat spins in a tight circle on a lake, radius $8.0\ \text{m}$, completing one full turn in $4.0\ \text{s}$. The boat and its passengers together have a mass of $800\ \text{kg}$. Calculate the size of the force needed to hold the boat in its turn.
     grade: merit
     working:
-      - math: v = \dfrac{2\pi \times 8.0}{4.0} = 12.57\ \text{m s}^{-1}
+      - math: v = \dfrac{2\pi r}{t} = \dfrac{2\pi \times 8.0}{4.0} = 12.57\ \text{m s}^{-1}
         note: The speed has to be found from the turn's geometry before the force can be, and a guard digit carries through since it is about to be squared.
       - math: F_c = \dfrac{mv^2}{r} = \dfrac{800 \times 12.57^2}{8.0}
       - math: F_c = 1.6 \times 10^4\ \text{N}

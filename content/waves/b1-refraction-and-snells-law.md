@@ -155,6 +155,7 @@ questions:
   - ask: A ray of light in air strikes a block of an unknown material at $55°$ from the normal and refracts to $30°$. Find the refractive index of the material.
     grade: merit
     working:
+      - math: n_1 \sin\theta_1 = n_2 \sin\theta_2
       - math: 1.00 \times \sin 55° = n_2 \times \sin 30°
         note: The unknown sits on the side with the smaller angle, so the equation has to be rearranged rather than read straight off.
       - math: n_2 = \dfrac{0.819}{0.500} = 1.64
@@ -205,6 +206,7 @@ questions:
   - ask: A sheet of acrylic has a refractive index of $1.4$. Find the speed of light in the acrylic, and use it to explain why the acrylic refracts light entering it from air.
     grade: merit
     working:
+      - math: \dfrac{n_{acrylic}}{n_{air}} = \dfrac{v_{air}}{v_{acrylic}}
       - math: \dfrac{1.4}{1.00} = \dfrac{3.00 \times 10^8}{v_{acrylic}}
       - math: v_{acrylic} = 2.1 \times 10^8\ \text{m s}^{-1}
       - note: The light slows on entering the acrylic, and the change of speed at the boundary is what bends the ray.
@@ -232,6 +234,7 @@ questions:
   - ask: A ray of light inside the acrylic viewing panel of an aquarium tank strikes the outer surface at $20°$ from the normal and refracts into the air at $33°$. Find the refractive index of the acrylic.
     grade: merit
     working:
+      - math: n_1 \sin\theta_1 = n_2 \sin\theta_2
       - math: n_{acrylic} \times \sin 20° = 1.00 \times \sin 33°
         note: The unknown sits on the side with the smaller angle, so the equation is rearranged before it is solved.
       - math: n_{acrylic} = \dfrac{0.545}{0.342} = 1.59

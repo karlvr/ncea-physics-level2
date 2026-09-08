@@ -110,12 +110,15 @@ questions:
   - ask: Two speakers, in phase, emit sound of wavelength $0.40\ \text{m}$. At point R, the distance from speaker 1 is $3.0\ \text{m}$ and from speaker 2 is $3.8\ \text{m}$. State whether R lies on an antinodal or a nodal line.
     grade: achieved
     working:
+      - math: 'd_2 - d_1 = n\lambda \quad\text{or}\quad d_2 - d_1 = \left(n - \tfrac{1}{2}\right)\lambda'
+        note: The antinodal condition and the nodal condition — the path difference decides which of the two this point meets.
       - math: d_2 - d_1 = 3.8 - 3.0 = 0.80\ \text{m}
       - math: \dfrac{0.80}{0.40} = 2.0\lambda
       - note: R lies on an antinodal line — the waves arrive in phase, constructive interference.
   - ask: Two speakers, in phase, emit sound of wavelength $0.50\ \text{m}$. At point P, the distance from speaker 1 is $4.00\ \text{m}$ and from speaker 2 is $5.25\ \text{m}$. State whether P lies on an antinodal or a nodal line.
     grade: merit
     working:
+      - math: 'd_2 - d_1 = n\lambda \quad\text{or}\quad d_2 - d_1 = \left(n - \tfrac{1}{2}\right)\lambda'
       - math: d_2 - d_1 = 5.25 - 4.00 = 1.25\ \text{m}
         note: The path difference is the difference between the two distances travelled.
       - math: '\dfrac{1.25}{0.50} = 2.5\lambda = \left(3 - \dfrac{1}{2}\right)\lambda'
@@ -187,6 +190,7 @@ questions:
   - ask: Two wave sources in phase produce sound of wavelength $0.80\ \text{m}$. At point Q the path difference is $2.4\ \text{m}$. State whether Q lies on an antinodal or a nodal line.
     grade: achieved
     working:
+      - math: 'd_2 - d_1 = n\lambda \quad\text{or}\quad d_2 - d_1 = \left(n - \tfrac{1}{2}\right)\lambda'
       - math: \dfrac{2.4}{0.80} = 3.0\lambda
       - note: Q lies on an antinodal line — the waves arrive in phase, constructive interference.
   - ask: A ute's stereo plays bass at $85\ \text{Hz}$ and treble at $3400\ \text{Hz}$, both travelling through air at $340\ \text{m s}^{-1}$. The speaker grille is $0.30\ \text{m}$ wide. Calculate each wavelength and state which is diffracted more strongly as it leaves the grille.
@@ -211,6 +215,7 @@ questions:
       - math: \lambda = \dfrac{v}{f}
       - math: \lambda = \dfrac{340}{500} = 0.68\ \text{m}
         note: The wavelength has to be found before the path difference can be counted in wavelengths.
+      - math: 'd_2 - d_1 = n\lambda \quad\text{or}\quad d_2 - d_1 = \left(n - \tfrac{1}{2}\right)\lambda'
       - math: '\dfrac{1.02}{0.68} = 1.5\lambda = \left(2 - \dfrac{1}{2}\right)\lambda'
       - note: S lies on a nodal line — a crest arrives with a trough, destructive interference.
   - ask: At a school gala, a sound system plays music near the hall. Around one corner of the hall, at point B, both the bass and the higher vocal line can be heard; a little further round, at point A, only the deep bass line can be heard clearly. Name the phenomenon responsible, and explain the difference between the two points.

@@ -330,8 +330,8 @@ questions:
       - math: 200 \times 3.0 = 500 \times v_f
       - math: v_f = 1.2\ \text{m s}^{-1}
         note: The combined speed has to be found before either kinetic energy can be.
-      - math: E_{k,i} = \tfrac12 \times 200 \times 3.0^2 = 900\ \text{J}
-      - math: E_{k,f} = \tfrac12 \times 500 \times 1.2^2 = 360\ \text{J}
+      - math: E_{k,i} = \tfrac12mv_i^2 = \tfrac12 \times 200 \times 3.0^2 = 900\ \text{J}
+      - math: E_{k,f} = \tfrac12(m_1+m_2)v_f^2 = \tfrac12 \times 500 \times 1.2^2 = 360\ \text{J}
       - note: The missing $540\ \text{J}$ of kinetic energy did not survive the collision — it became heat, sound, and the deformation of the two cars. The momentum total, by contrast, survived in full.
 ```
 

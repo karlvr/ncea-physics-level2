@@ -126,12 +126,15 @@ questions:
   - ask: A macro camera lens, focal length $3.0\ \text{cm}$, focuses on a huhu grub $9.0\ \text{cm}$ away. Calculate the image distance.
     grade: achieved
     working:
+      - math: \dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}
+        note: The lens equation, with the object distance and the focal length both known.
       - math: \dfrac{1}{3.0} = \dfrac{1}{9.0} + \dfrac{1}{d_i}
       - math: \dfrac{1}{d_i} = \dfrac{1}{3.0} - \dfrac{1}{9.0} = \dfrac{2}{9.0}
       - math: d_i = 4.5\ \text{cm}
   - ask: A convex lens has focal length $6.0\ \text{cm}$. Find the object distance needed for a real image to form $30\ \text{cm}$ from the lens, and calculate the magnification of that image.
     grade: merit
     working:
+      - math: \dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}
       - math: \dfrac{1}{6.0} = \dfrac{1}{d_o} + \dfrac{1}{30}
         note: The image distance is given this time, so the equation rearranges for the object distance instead.
       - math: \dfrac{1}{d_o} = \dfrac{1}{6.0} - \dfrac{1}{30} = \dfrac{4}{30}
@@ -259,6 +262,7 @@ questions:
   - ask: A magnifying glass of focal length $5.0\ \text{cm}$ is held $3.0\ \text{cm}$ from a two-dollar coin. Calculate the image distance.
     grade: achieved
     working:
+      - math: \dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}
       - math: \dfrac{1}{5.0} = \dfrac{1}{3.0} + \dfrac{1}{d_i}
       - math: \dfrac{1}{d_i} = \dfrac{1}{5.0} - \dfrac{1}{3.0} = -\dfrac{2}{15}
       - math: d_i = -7.5\ \text{cm}
@@ -392,12 +396,16 @@ questions:
   - ask: A peephole in a front door uses a concave lens of focal length $5.0\ \text{cm}$ to view a visitor standing $20\ \text{cm}$ away. Calculate the image distance.
     grade: achieved
     working:
+      - math: \dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}
       - math: \dfrac{1}{-5.0} = \dfrac{1}{20} + \dfrac{1}{d_i}
       - math: \dfrac{1}{d_i} = -\dfrac{1}{5.0} - \dfrac{1}{20} = -\dfrac{1}{4.0}
       - math: d_i = -4.0\ \text{cm}
   - ask: A dashcam's wide-angle lens acts as a diverging lens of focal length $6.0\ \text{cm}$, viewing the dashboard $18\ \text{cm}$ away. Calculate the magnification of the image, and describe the image formed.
     grade: merit
     working:
+      - math: \dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}
+      - math: \dfrac{1}{-6.0} = \dfrac{1}{18} + \dfrac{1}{d_i}
+        note: The lens is diverging, so the focal length is substituted as negative.
       - math: \dfrac{1}{d_i} = -\dfrac{1}{6.0} - \dfrac{1}{18} = -\dfrac{2}{9.0}
       - math: d_i = -4.5\ \text{cm}
       - math: m = \dfrac{d_i}{d_o} = \dfrac{-4.5}{18} = -0.25
@@ -408,6 +416,8 @@ questions:
     working:
       - math: f = -4.0\ \text{cm}
         note: The lens is concave, so the focal length is negative before it is substituted.
+      - math: \dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}
+      - math: \dfrac{1}{-4.0} = \dfrac{1}{12} + \dfrac{1}{d_i}
       - math: \dfrac{1}{d_i} = -\dfrac{1}{4.0} - \dfrac{1}{12} = -\dfrac{1}{3.0}
       - math: d_i = -3.0\ \text{cm}
       - math: m = \dfrac{d_i}{d_o} = \dfrac{-3.0}{12} = -0.25
@@ -469,6 +479,7 @@ questions:
   - ask: A camera lens, focal length $5.0\ \text{cm}$, focuses on a kiwifruit flower $7.5\ \text{cm}$ away. Calculate the image distance.
     grade: achieved
     working:
+      - math: \dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}
       - math: \dfrac{1}{5.0} = \dfrac{1}{7.5} + \dfrac{1}{d_i}
       - math: \dfrac{1}{d_i} = \dfrac{1}{5.0} - \dfrac{1}{7.5} = \dfrac{1}{15}
       - math: d_i = 15\ \text{cm}
@@ -480,6 +491,9 @@ questions:
   - ask: A pair of glasses prescribed for short sight uses a concave lens of focal length $8.0\ \text{cm}$. Held $24\ \text{cm}$ from a page, calculate the magnification of the image formed, and describe the image.
     grade: merit
     working:
+      - math: \dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}
+      - math: \dfrac{1}{-8.0} = \dfrac{1}{24} + \dfrac{1}{d_i}
+        note: The lens is concave, so the focal length is substituted as negative.
       - math: \dfrac{1}{d_i} = -\dfrac{1}{8.0} - \dfrac{1}{24} = -\dfrac{1}{6.0}
       - math: d_i = -6.0\ \text{cm}
       - math: m = \dfrac{d_i}{d_o} = \dfrac{-6.0}{24} = -0.25

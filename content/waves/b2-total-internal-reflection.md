@@ -197,9 +197,11 @@ questions:
   - ask: Light of wavelength $6.00 \times 10^{-7}\ \text{m}$ in air enters a liquid, where its wavelength becomes $4.50 \times 10^{-7}\ \text{m}$. Calculate the liquid's refractive index, then find the critical angle for light travelling from the liquid back into air.
     grade: excellence
     working:
+      - math: \dfrac{n}{n_{air}} = \dfrac{\lambda_{air}}{\lambda_{liquid}}
+        note: B1's relationship between refractive index and wavelength ratio, since neither speed nor angle is given.
       - math: n = \dfrac{6.00\times 10^{-7}}{4.50\times 10^{-7}} = 1.333
-        note: B1's relationship between refractive index and wavelength ratio, since neither speed nor angle is given. A guard digit carries through, since this result feeds the next calculation.
-      - math: \sin\theta_c = \dfrac{1.00}{1.333}
+        note: A guard digit carries through, since this result feeds the next calculation.
+      - math: \sin\theta_c = \dfrac{n_2}{n_1} = \dfrac{1.00}{1.333}
         note: The liquid is now the denser medium the light is leaving, so it takes the $n_1$ role in the critical-angle relationship.
       - math: \theta_c = 48.6°
 ```

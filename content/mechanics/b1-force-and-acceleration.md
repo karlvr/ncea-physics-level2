@@ -71,12 +71,14 @@ questions:
   - ask: A sail pushes a yacht forward with a force of $30\ \text{N}$ while the current pushes it sideways with a force of $40\ \text{N}$, perpendicular to the sail's force. Calculate the magnitude of the resultant force.
     grade: achieved
     working:
+      - math: F_{net} = \sqrt{F_1^2 + F_2^2}
+        note: The two forces act at right angles, so the resultant is the hypotenuse of the triangle they make.
       - math: F_{net} = \sqrt{30^2 + 40^2}
       - math: F_{net} = 50\ \text{N}
   - ask: A kayak is paddled forward with a force of $80\ \text{N}$ while the current pushes it sideways with a force of $60\ \text{N}$, perpendicular to the paddling force. Calculate the magnitude and direction of the resultant force.
     grade: merit
     working:
-      - math: F_{net} = \sqrt{80^2 + 60^2} = 100\ \text{N}
+      - math: F_{net} = \sqrt{F_1^2 + F_2^2} = \sqrt{80^2 + 60^2} = 100\ \text{N}
       - math: \tan\theta = \frac{60}{80} \quad\Rightarrow\quad \theta = 36.9^\circ
         note: Measured from the paddling direction.
 ```
@@ -203,13 +205,13 @@ questions:
   - ask: A packing crate of mass $50\ \text{kg}$ is pushed with a force of $300\ \text{N}$ while an opposing force of $50\ \text{N}$ acts against it. Calculate its acceleration.
     grade: merit
     working:
-      - math: F_{net} = 300 - 50 = 250\ \text{N}
-      - math: a = \frac{250}{50} = 5.0\ \text{m s}^{-2}
+      - math: F_{net} = F_{push} - F_{opposing} = 300 - 50 = 250\ \text{N}
+      - math: a = \frac{F_{net}}{m} = \frac{250}{50} = 5.0\ \text{m s}^{-2}
   - ask: Two ropes pull a canoe out of the water, perpendicular to each other — one along the sand with $50\ \text{N}$, the other up the bank with $120\ \text{N}$. The canoe and trailer have a combined mass of $65\ \text{kg}$. Calculate the acceleration.
     grade: merit
     working:
-      - math: F_{net} = \sqrt{50^2 + 120^2} = 130\ \text{N}
-      - math: a = \frac{130}{65} = 2.0\ \text{m s}^{-2}
+      - math: F_{net} = \sqrt{F_1^2 + F_2^2} = \sqrt{50^2 + 120^2} = 130\ \text{N}
+      - math: a = \frac{F_{net}}{m} = \frac{130}{65} = 2.0\ \text{m s}^{-2}
 ```
 
 ---
@@ -283,13 +285,12 @@ questions:
     grade: merit
     working:
       - math: F_{net} = ma = 60 \times 3.0 = 180\ \text{N}
-      - math: F_f = 300 - 180 = 120\ \text{N}
-        note: The tow force minus the net force required.
+      - math: F_{net} = F_{pull} - F_f \quad\Rightarrow\quad F_f = 300 - 180 = 120\ \text{N}
   - ask: A trolley of mass $15\ \text{kg}$ is pushed with a force of $90\ \text{N}$ and accelerates at $2.0\ \text{m s}^{-2}$. Calculate the friction force acting on it.
     grade: merit
     working:
       - math: F_{net} = ma = 15 \times 2.0 = 30\ \text{N}
-      - math: F_f = 90 - 30 = 60\ \text{N}
+      - math: F_{net} = F_{push} - F_f \quad\Rightarrow\quad F_f = 90 - 30 = 60\ \text{N}
 ```
 
 ---
@@ -306,6 +307,7 @@ questions:
   - ask: Two tractors pull a stuck ute out of mud with ropes at right angles — one pulls with $900\ \text{N}$, the other with $1200\ \text{N}$. Calculate the magnitude of the resultant force.
     grade: achieved
     working:
+      - math: F_{net} = \sqrt{F_1^2 + F_2^2}
       - math: F_{net} = \sqrt{900^2 + 1200^2}
       - math: F_{net} = 1500\ \text{N}
   - ask: A tow rope pulls a dinghy up a slipway at $53^\circ$ to the horizontal with a tension of $250\ \text{N}$. Calculate the horizontal and vertical components of the tension.
@@ -318,13 +320,13 @@ questions:
   - ask: A wheelie bin of mass $25\ \text{kg}$ is pushed with a force of $140\ \text{N}$ while friction resists with $40\ \text{N}$. Calculate its acceleration.
     grade: merit
     working:
-      - math: F_{net} = 140 - 40 = 100\ \text{N}
-      - math: a = \frac{100}{25} = 4.0\ \text{m s}^{-2}
+      - math: F_{net} = F_{push} - F_f = 140 - 40 = 100\ \text{N}
+      - math: a = \frac{F_{net}}{m} = \frac{100}{25} = 4.0\ \text{m s}^{-2}
   - ask: A crate of onions, mass $70\ \text{kg}$, is dragged across a shed floor by a rope with a force of $280\ \text{N}$ and accelerates at $2.5\ \text{m s}^{-2}$. Calculate the friction force acting on it.
     grade: merit
     working:
       - math: F_{net} = ma = 70 \times 2.5 = 175\ \text{N}
-      - math: F_f = 280 - 175 = 105\ \text{N}
+      - math: F_{net} = F_{pull} - F_f \quad\Rightarrow\quad F_f = 280 - 175 = 105\ \text{N}
   - ask: Two stones of different mass are dropped from the same height at the same time, air resistance ignored. Explain why they land at the same time.
     grade: merit
     working:
@@ -336,10 +338,10 @@ questions:
   - ask: Two people pull a dinghy out of the water using ropes at right angles — one pulls with $100\ \text{N}$ along the sand, the other with $240\ \text{N}$ up the bank. The dinghy and trailer have a combined mass of $130\ \text{kg}$. Calculate the dinghy's acceleration.
     grade: merit
     working:
-      - math: F_{net} = \sqrt{100^2 + 240^2}
+      - math: F_{net} = \sqrt{F_1^2 + F_2^2} = \sqrt{100^2 + 240^2}
         note: The two pulls are perpendicular, so the resultant follows from Pythagoras' theorem before the acceleration can be found.
       - math: F_{net} = 260\ \text{N}
-      - math: a = \frac{260}{130} = 2.0\ \text{m s}^{-2}
+      - math: a = \frac{F_{net}}{m} = \frac{260}{130} = 2.0\ \text{m s}^{-2}
   - ask: A lift cage of mass $900\ \text{kg}$ accelerates upward at $1.2\ \text{m s}^{-2}$. Calculate the tension in the supporting cable.
     grade: excellence
     working:
@@ -352,8 +354,8 @@ questions:
   - ask: A jet ski of mass $300\ \text{kg}$ starts from rest. Its engine provides a driving force of $900\ \text{N}$ against water resistance of $300\ \text{N}$. Calculate the distance it travels in the first $6.0\ \text{s}$.
     grade: excellence
     working:
-      - math: F_{net} = 900 - 300 = 600\ \text{N}
-      - math: a = \frac{600}{300} = 2.0\ \text{m s}^{-2}
+      - math: F_{net} = F_{drive} - F_{water} = 900 - 300 = 600\ \text{N}
+      - math: a = \frac{F_{net}}{m} = \frac{600}{300} = 2.0\ \text{m s}^{-2}
         note: The acceleration found from the net force is what A1's equations of motion need next.
       - math: d = v_it + \frac{1}{2}at^2 = 0 + \frac{1}{2} \times 2.0 \times 6.0^2
         note: Starting from rest, and the time given directly, so this is the equation that omits final velocity.

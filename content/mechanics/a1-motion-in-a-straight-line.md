@@ -204,6 +204,8 @@ questions:
       yticks: [16]
     grade: achieved
     working:
+      - math: a = \dfrac{v_f - v_i}{t}
+        note: The gradient of a velocity–time graph is the acceleration.
       - math: a = \dfrac{16.0\ \text{m s}^{-1} - 0}{8.0\ \text{s} - 0}
       - math: a = 2.0\ \text{m s}^{-2}
   - ask: The graph shows a mountain bike's velocity as it speeds up and then holds a constant pace. Calculate the total distance the bike covers.
@@ -220,9 +222,9 @@ questions:
       yticks: [10]
     grade: merit
     working:
-      - math: d_1 = \tfrac{1}{2} \times 5.0\ \text{s} \times 10.0\ \text{m s}^{-1} = 25\ \text{m}
-        note: The triangle, while the bike is still speeding up.
-      - math: d_2 = 10.0\ \text{m s}^{-1} \times 4.0\ \text{s} = 40\ \text{m}
+      - math: d_1 = \dfrac{v_i + v_f}{2}t = \dfrac{0 + 10.0\ \text{m s}^{-1}}{2} \times 5.0\ \text{s} = 25\ \text{m}
+        note: The area of the triangle, while the bike is still speeding up — the same as the equation of motion that omits acceleration.
+      - math: d_2 = vt = 10.0\ \text{m s}^{-1} \times 4.0\ \text{s} = 40\ \text{m}
         note: The rectangle, at constant pace.
       - math: d = 25\ \text{m} + 40\ \text{m} = 65\ \text{m}
 ```
@@ -319,6 +321,8 @@ questions:
       yticks: [40, 115]
     grade: merit
     working:
+      - math: v = \dfrac{\Delta d}{\Delta t}
+        note: The gradient of a distance–time graph is the velocity.
       - math: v_1 = \dfrac{40\ \text{m} - 0\ \text{m}}{4.0\ \text{s} - 0\ \text{s}} = 10.0\ \text{m s}^{-1}
       - math: v_2 = \dfrac{115\ \text{m} - 40\ \text{m}}{9.0\ \text{s} - 4.0\ \text{s}} = 15.0\ \text{m s}^{-1}
       - note: The second section is faster.

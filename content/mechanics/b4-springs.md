@@ -127,7 +127,7 @@ questions:
       yticks: [30]
     grade: achieved
     working:
-      - math: E_p = \tfrac{1}{2} \times \text{base} \times \text{height}
+      - math: E_p = \tfrac{1}{2} \times \text{base} \times \text{height} = \tfrac{1}{2}Fx
         note: The area of the triangle beneath the line, up to the marked extension.
       - math: E_p = \tfrac{1}{2} \times 0.5 \times 30
       - math: E_p = 7.5\ \text{J}
@@ -269,7 +269,7 @@ questions:
   - ask: Three identical springs support a shelf evenly, in equilibrium. The combined system's force–extension graph is a straight line through the origin, reaching $0.030\ \text{m}$ extension at a force of $180\ \text{N}$. Calculate the elastic potential energy stored in one spring at that extension.
     grade: excellence
     working:
-      - math: k_{system} = \dfrac{180}{0.030} = 6000\ \text{N m}^{-1}
+      - math: k_{system} = \dfrac{F}{x} = \dfrac{180}{0.030} = 6000\ \text{N m}^{-1}
         note: The gradient of the combined system's graph, read as for a single spring.
       - math: k_{one} = \dfrac{6000}{3} = 2000\ \text{N m}^{-1}
         note: Shared equally among the three springs.

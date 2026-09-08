@@ -93,7 +93,7 @@ questions:
   - ask: A $4.0\ \Omega$ resistor and a $6.0\ \Omega$ resistor are connected in series across a $20\ \text{V}$ supply. Calculate the power converted in the $6.0\ \Omega$ resistor.
     grade: merit
     working:
-      - math: R_T = 4.0 + 6.0 = 10\ \Omega
+      - math: R_T = R_1 + R_2 = 4.0 + 6.0 = 10\ \Omega
         note: The series total, from B2.
       - math: I = \dfrac{V}{R_T} = \dfrac{20}{10} = 2.0\ \text{A}
         note: The one current every series component shares.
@@ -236,7 +236,7 @@ questions:
   - ask: A $15\ \Omega$ resistor is connected in series with a lamp of resistance $10\ \Omega$, across a $25\ \text{V}$ supply. Calculate the power converted in the lamp.
     grade: merit
     working:
-      - math: R_T = 15 + 10 = 25\ \Omega
+      - math: R_T = R_1 + R_2 = 15 + 10 = 25\ \Omega
       - math: I = \dfrac{V}{R_T} = \dfrac{25}{25} = 1.0\ \text{A}
       - math: P = I^2R = 1.0^2 \times 10 = 10\ \text{W}
   - ask: A $30\ \Omega$ lamp is connected in parallel with a $60\ \Omega$ resistor, across a $12\ \text{V}$ supply. Calculate the total power converted by the two together.
@@ -259,7 +259,7 @@ questions:
     working:
       - math: \dfrac{1}{R_P} = \dfrac{1}{12} + \dfrac{1}{6.0} \implies R_P = 4.0\ \Omega
         note: Collapse the parallel pair to one resistance first, as B2's combined circuits do.
-      - math: R_T = 4.0 + 5.0 = 9.0\ \Omega
+      - math: R_T = R_P + R_3 = 4.0 + 5.0 = 9.0\ \Omega
       - math: I = \dfrac{V}{R_T} = \dfrac{18}{9.0} = 2.0\ \text{A}
         note: The total current is also the current through the $5.0\ \Omega$ resistor, since it carries the whole circuit's current in series.
       - math: P = I^2R = 2.0^2 \times 5.0 = 20\ \text{W}
