@@ -2,15 +2,15 @@
 
 ---
 
-C1 found how one object's momentum changes under a force: $\Delta p = F\Delta t$. A collision puts two objects in contact, each pushing on the other, and each of those two forces changes one object's momentum by C1's own rule. What the pair does together is this lesson's question, and the standard's collision and explosion problems are all one calculation once it is answered.
+C1 found how one object's momentum changes under a force: $\Delta p = F\Delta t$. A collision puts two objects in contact, each pushing on the other. Each of those two forces changes one object's momentum by C1's rule. This lesson asks what the pair does together. Once that is answered, every collision and explosion problem in the standard is one calculation.
 
-Two objects meet in one of three ways: they can join and move off as one, they can bounce apart and keep their own velocities, or — the same idea run backward — start joined and fly apart. All three are examined in one dimension, along a single line, and all three reduce to one equation: total momentum before equals total momentum after, provided nothing outside the pair pushes on it.
+Two objects meet in one of three ways. They join and move off as one. They bounce apart and keep their own velocities. Or, the same idea in reverse, they start joined and fly apart. All three are examined along a single line, and all three reduce to one equation: total momentum before equals total momentum after, provided nothing outside the pair pushes on it.
 
 ---
 
 ## Conservation of momentum
 
-When two objects collide, each pushes on the other, and the two pushes are equal and opposite at every instant while contact lasts. The contact lasts the same time for both objects, so C1's $\Delta p = F\Delta t$ turns those equal and opposite forces into equal and opposite impulses.
+When two objects collide, each pushes on the other. The two pushes are equal and opposite at every instant of the contact. The contact lasts the same time for both objects, so C1's $\Delta p = F\Delta t$ turns equal and opposite forces into equal and opposite impulses.
 
 ```figure
 caption: Why the total does not change
@@ -20,20 +20,20 @@ steps:
   - math: F_{on1}\Delta t = -F_{on2}\Delta t
     note: The contact lasts the same time $\Delta t$ for both objects.
   - math: \Delta p_1 = -\Delta p_2
-    note: Each side is C1's impulse, $F\Delta t$ — the two changes in momentum are equal and opposite.
+    note: Each side is C1's impulse, $F\Delta t$. The two changes in momentum are equal and opposite.
   - math: \Delta p_1 + \Delta p_2 = 0
-    note: The two changes cancel, leaving the pair's total momentum after the collision the same as before it.
+    note: The two changes cancel. The pair's total momentum after the collision is the same as before it.
 ```
 
-Total momentum is therefore conserved: the total for the pair immediately after an interaction equals the total immediately before it, provided no outside force acts on the pair. Numbering the two objects 1 and 2, and marking the moment before the interaction $i$ and the moment after $f$, the law reads
+Total momentum is therefore conserved. The total for the pair immediately after an interaction equals the total immediately before it, provided no outside force acts on the pair. Number the two objects 1 and 2, and mark the moment before the interaction $i$ and the moment after $f$. The law reads
 
 $m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}$
 
-C1 fixed one direction as positive for a single object; with two objects the same direction has to serve for both. Take movement to the right as positive: an object moving right carries a positive velocity and a positive momentum, one moving left a negative velocity and a negative momentum. A momentum is not a size on its own — it is a size and a direction together, and the sum that makes the total has to carry the sign.
+C1 fixed one direction as positive for a single object. With two objects, the same direction must serve for both. Take movement to the right as positive. An object moving right has a positive velocity and a positive momentum. An object moving left has a negative velocity and a negative momentum. A momentum is a size and a direction together, and the sum that makes the total must carry the sign.
 
-The 2025 examiner's report names the error this produces: candidates "confused momentum with impulse, and sometimes did not recognise momentum as a vector quantity." A momentum written without its sign is only half an answer.
+The 2025 examiner's report names the error this produces: candidates "confused momentum with impulse, and sometimes did not recognise momentum as a vector quantity." Always write the sign with a momentum.
 
-That one equation — total momentum before equals total momentum after — covers every collision and explosion below; only the number of unknowns on each side changes.
+That one equation, total momentum before equals total momentum after, covers every collision and explosion below. Only the number of unknowns on each side changes.
 
 ```practice
 caption: conservation
@@ -56,13 +56,13 @@ questions:
     grade: merit
     working:
       - note: No outside force acts on the pair, so the only forces involved are the two bowls pushing on each other.
-      - note: Those two forces are equal and opposite, and act for the same contact time, so the changes in momentum they cause are equal and opposite.
+      - note: Those two forces are equal and opposite, and act for the same contact time. So the changes in momentum they cause are equal and opposite.
       - note: The changes cancel, so the pair's total momentum after the collision equals the total before it.
   - ask: Two supermarket trolleys roll toward each other across a car park and collide. Friction between the trolleys and the ground is small enough to ignore. Explain why the total momentum of the two trolleys is the same immediately before and immediately after the collision.
     grade: merit
     working:
       - note: No outside force acts on the pair, so the only forces involved are the two trolleys pushing on each other.
-      - note: Those two forces are equal and opposite, and act for the same contact time, so the changes in momentum they cause are equal and opposite.
+      - note: Those two forces are equal and opposite, and act for the same contact time. So the changes in momentum they cause are equal and opposite.
       - note: The changes cancel, so the pair's total momentum after the collision equals the total before it.
 ```
 
@@ -70,7 +70,7 @@ questions:
 
 ## Collisions that couple
 
-A collision couples when the two objects join and move on as one — a tackle, two carriages that lock together, a dart embedded in a board. From that moment there is only one object, of mass $m_1+m_2$, moving at one velocity $v_f$, so $v_{1f}$ and $v_{2f}$ become the same value and the general equation collapses to
+A collision couples when the two objects join and move on as one: a tackle, two carriages that lock together, a dart in a board. From that moment there is one object of mass $m_1+m_2$ moving at one velocity $v_f$. So $v_{1f}$ and $v_{2f}$ are the same value, and the general equation becomes
 
 $m_1v_{1i} + m_2v_{2i} = (m_1+m_2)v_f$
 
@@ -85,12 +85,12 @@ steps:
     note: Both trolleys move the same direction, so both terms on the left are positive.
   - math: 1350 = 1500v_f
   - math: v_f = 0.90\ \text{m s}^{-1}
-    note: Slower than the first trolley's own speed and faster than the second's — the coupled pair moves between the two.
+    note: Slower than the first trolley and faster than the second. The coupled pair moves at a speed between the two.
 ```
 
-The trolleys move on together slower than the first one was going and faster than the second — some of the motion the pair had separately is gone. A collision that couples generally loses kinetic energy this way; C3 accounts for where it goes.
+The trolleys move on together slower than the first was going and faster than the second. Some of the motion the pair had separately is gone. A coupling collision generally loses kinetic energy this way. C3 accounts for where it goes.
 
-Coupling leaves the fewest unknowns: one final velocity, shared by both objects, found or used exactly as above.
+Coupling leaves the fewest unknowns: one final velocity, shared by both objects.
 
 ```practice
 caption: coupling
@@ -120,7 +120,7 @@ questions:
     working:
       - math: m_1v_{1i} + m_2v_{2i} = (m_1+m_2)v_f
       - math: 25v + 75(0) = (25+75)(0.80)
-        note: The final combined momentum is known, so the equation is rearranged for the unknown initial velocity instead.
+        note: The final combined momentum is known, so rearrange the equation for the unknown initial velocity.
       - math: 25v = 80
       - math: v = 3.2\ \text{m s}^{-1}
   - ask: A $40\ \text{kg}$ trolley moving at $v$ collides with a stationary $60\ \text{kg}$ trolley, and the two couple together and move off at $1.6\ \text{m s}^{-1}$. Calculate $v$.
@@ -128,7 +128,7 @@ questions:
     working:
       - math: m_1v_{1i} + m_2v_{2i} = (m_1+m_2)v_f
       - math: 40v + 60(0) = (40+60)(1.6)
-        note: The final combined momentum is known, so the equation is rearranged for the unknown initial velocity instead.
+        note: The final combined momentum is known, so rearrange the equation for the unknown initial velocity.
       - math: 40v = 160
       - math: v = 4.0\ \text{m s}^{-1}
 ```
@@ -137,11 +137,11 @@ questions:
 
 ## Collisions that rebound
 
-A collision rebounds when the two objects keep their own identities afterwards — a ball off a wall, one trolley bouncing back from another. Both final velocities can differ from each other and from what they were before, so the general equation keeps all four velocities:
+A collision rebounds when the two objects stay separate afterwards: a ball off a wall, one trolley bouncing back from another. Both final velocities can differ from each other and from before, so the general equation keeps all four velocities:
 
 $m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}$
 
-Usually three of the four are known and the fourth is found by rearranging. A rebounding object often reverses direction, and its sign has to reverse with it — a final velocity that comes out negative means the object is now moving the opposite way to the one taken as positive, and the direction belongs in the answer, in words.
+Usually three of the four are known, and rearranging finds the fourth. A rebounding object often reverses direction, and its sign must reverse with it. A final velocity that comes out negative means the object now moves opposite to the positive direction. State the direction in the answer, in words.
 
 ```figure
 caption: A rebounding collision
@@ -149,14 +149,14 @@ steps:
   - math: m_1 = 1.0\ \text{kg} \qquad v_{1i} = 5.0\ \text{m s}^{-1} \qquad m_2 = 4.0\ \text{kg} \qquad v_{2i} = 0
     note: A trolley moving right strikes a second, stationary trolley.
   - math: v_{1f} = -1.0\ \text{m s}^{-1}
-    note: The first trolley bounces back — its velocity is now negative.
+    note: The first trolley bounces back, so its velocity is now negative.
   - math: 1.0(5.0) + 4.0(0) = 1.0(-1.0) + 4.0v_{2f}
   - math: 5.0 = -1.0 + 4.0v_{2f}
   - math: v_{2f} = 1.5\ \text{m s}^{-1}
     note: Positive, so the second trolley moves off in the direction the first one was originally travelling.
 ```
 
-Rebounding costs the equation nothing extra — it is the same total, split across two final velocities instead of one, and the sign of each is as much the answer as its size.
+Rebounding adds nothing to the equation. It is the same total, split across two final velocities instead of one. The sign of each is as much the answer as its size.
 
 ```practice
 caption: rebounding
@@ -165,7 +165,7 @@ questions:
     grade: achieved
     working:
       - math: m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}
-        note: The trolleys bounce apart, so each keeps its own final velocity and the general form is the one to use.
+        note: The trolleys bounce apart, so each keeps its own final velocity. Use the general form.
       - math: 2.0(5.0) + 3.0(0) = 2.0(-1.0) + 3.0v_{2f}
       - math: 10 = -2.0 + 3.0v_{2f}
       - math: v_{2f} = 4.0\ \text{m s}^{-1}
@@ -198,11 +198,11 @@ questions:
 
 ## Explosions and recoil
 
-An explosion runs the idea backward: two objects start joined, or moving together, and separate. The equation does not change — total momentum before equals total momentum after — only the situation resembles a coupling collision read from the other end. Where the pair starts at rest, the total momentum before is zero, so the two objects afterwards carry equal and opposite momenta:
+An explosion runs the idea in reverse. Two objects start joined, or moving together, and separate. The equation does not change: total momentum before equals total momentum after. The situation is a coupling collision read from the other end. Where the pair starts at rest, the total momentum before is zero, so the two objects afterwards have equal and opposite momenta:
 
 $0 = m_1v_{1f} + m_2v_{2f}$
 
-— one is the recoil, moving opposite to the other.
+One object is the recoil, and moves opposite to the other.
 
 ```figure
 caption: Recoil from rest
@@ -216,7 +216,7 @@ steps:
     note: Negative, so the boat moves away from the jetty as the person steps onto the jetty.
 ```
 
-An explosion is a coupling collision run in reverse — one starting velocity splits into two, rather than two ending velocities joining into one — and the same equation, and the same sign convention, carry it through.
+An explosion is a coupling collision in reverse. One starting velocity splits into two, instead of two ending velocities joining into one. The same equation and the same sign convention apply.
 
 ```practice
 caption: explosions and recoil
@@ -242,19 +242,19 @@ questions:
       - math: 0 = m_1v_{1f} + m_2v_{2f}
       - math: 0 = 1.2(10) + 0.80v_2
       - math: v_2 = -15\ \text{m s}^{-1}
-        note: The $0.80\ \text{kg}$ fragment moves off opposite to the $1.2\ \text{kg}$ fragment, and faster, since it carries the same momentum in a smaller mass.
+        note: The $0.80\ \text{kg}$ fragment moves off opposite to the $1.2\ \text{kg}$ fragment, and faster, because it carries the same momentum in a smaller mass.
   - ask: A $3.0\ \text{kg}$ model rocket is momentarily at rest at the top of its flight when it splits into two parts along the same line. The $1.0\ \text{kg}$ nose cone moves off at $12\ \text{m s}^{-1}$. Calculate the velocity of the $2.0\ \text{kg}$ body.
     grade: merit
     working:
       - math: 0 = m_1v_{1f} + m_2v_{2f}
       - math: 0 = 1.0(12) + 2.0v_2
       - math: v_2 = -6.0\ \text{m s}^{-1}
-        note: The $2.0\ \text{kg}$ body moves off opposite to the nose cone, and slower, since it carries the same momentum in a larger mass.
+        note: The $2.0\ \text{kg}$ body moves off opposite to the nose cone, and slower, because it carries the same momentum in a larger mass.
   - ask: Two coupled wagons of kiwifruit crates, total mass $2000\ \text{kg}$, roll along a level track at $2.0\ \text{m s}^{-1}$. Friction between the wagons and the track is small enough to ignore. A spring-loaded coupling releases, and the $1500\ \text{kg}$ wagon slows to $1.0\ \text{m s}^{-1}$ while the $500\ \text{kg}$ wagon speeds up. Calculate the velocity of the $500\ \text{kg}$ wagon after the coupling releases.
     grade: excellence
     working:
       - math: p_i = mv = 2000(2.0) = 4000\ \text{kg m s}^{-1}
-        note: The total momentum before the release has to be found first, from the two wagons moving together.
+        note: Find the total momentum before the release first, from the two wagons moving together.
       - math: p_i = m_1v_{1f} + m_2v_{2f}
         note: The release is an explosion, so the total after it equals the total before it.
       - math: 4000 = 1500(1.0) + 500v_2
@@ -286,7 +286,7 @@ questions:
     working:
       - note: Momentum is conserved for the pair whenever no outside force acts, whatever happens during the collision itself.
       - note: Kinetic energy is often converted to heat, sound, or deformation as the objects collide, so it is not conserved the same way.
-      - note: Momentum therefore gives a relationship that holds for every collision, which is why it is the more useful quantity for studying one.
+      - note: Momentum therefore gives a relationship that holds for every collision, so it is the more useful quantity.
   - ask: A $400\ \text{kg}$ dodgem car moving at $2.0\ \text{m s}^{-1}$ collides with a stationary $500\ \text{kg}$ dodgem car and bounces back at $0.50\ \text{m s}^{-1}$. Calculate the velocity of the $500\ \text{kg}$ dodgem car after the collision.
     grade: merit
     working:
@@ -300,7 +300,7 @@ questions:
     working:
       - math: m_1v_{1i} + m_2v_{2i} = (m_1+m_2)v_f
       - math: 90v + 60(-3.0) = (90+60)(1.2)
-        note: Left is negative, since right was taken as positive.
+        note: Left is negative, because right is positive.
       - math: 90v - 180 = 180
       - math: v = 4.0\ \text{m s}^{-1}
   - ask: A $1200\ \text{kg}$ car travelling north at $8.0\ \text{m s}^{-1}$ collides with a $1500\ \text{kg}$ car travelling south at $6.0\ \text{m s}^{-1}$. The cars do not stick together. After the collision the $1200\ \text{kg}$ car is moving south at $1.0\ \text{m s}^{-1}$. Calculate the velocity of the $1500\ \text{kg}$ car immediately after the collision, stating its direction.
@@ -308,38 +308,38 @@ questions:
     working:
       - math: m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}
       - math: 1200(8.0) + 1500(-6.0) = 1200(-1.0) + 1500v_2
-        note: North is taken as positive, so both the southward initial velocity and the reversed final velocity of the $1200\ \text{kg}$ car are negative.
+        note: North is positive, so the southward initial velocity and the reversed final velocity of the $1200\ \text{kg}$ car are both negative.
       - math: 600 = -1200 + 1500v_2
       - math: v_2 = 1.2\ \text{m s}^{-1}\ \text{north}
-        note: The lighter, faster car has reversed the heavier car's original direction as well as its own.
+        note: The lighter, faster car reversed the heavier car's direction as well as its own.
   - ask: Two $90\ \text{kg}$ rugby players run directly at each other, one at $5.0\ \text{m s}^{-1}$ and the other standing still. They collide, stick together, and the collision lasts $0.20\ \text{s}$. Calculate the average force the moving player experiences during the collision.
     grade: excellence
     working:
       - math: m_1v_{1i} + m_2v_{2i} = (m_1+m_2)v_f
       - math: 90(5.0) + 90(0) = (90+90)v_f
-        note: The shared final velocity has to be found first, before the force on either player can be.
+        note: Find the shared final velocity first. The force on either player needs it.
       - math: v_f = 2.5\ \text{m s}^{-1}
       - math: \Delta p = mv_f - mv_i = 90(2.5) - 90(5.0) = -225\ \text{kg m s}^{-1}
-        note: The change in momentum of the moving player alone, not the pair — the pair's total change is zero.
+        note: The change in momentum of the moving player alone, not the pair. The pair's total change is zero.
       - math: F = \dfrac{\Delta p}{\Delta t} = \dfrac{-225}{0.20} = -1.1 \times 10^3\ \text{N}
-        note: Negative, so the force acts backward on the player, decelerating him from $5.0\ \text{m s}^{-1}$ to $2.5\ \text{m s}^{-1}$.
+        note: Negative, so the force acts backward on the player and slows him from $5.0\ \text{m s}^{-1}$ to $2.5\ \text{m s}^{-1}$.
   - ask: Two $75\ \text{kg}$ hockey players run directly at each other, one at $4.0\ \text{m s}^{-1}$ and the other at $2.0\ \text{m s}^{-1}$, and collide and hold onto each other. The collision lasts $0.15\ \text{s}$. Calculate the average force the faster player experiences during the collision.
     grade: excellence
     working:
       - math: m_1v_{1i} + m_2v_{2i} = (m_1+m_2)v_f
       - math: 75(4.0) + 75(-2.0) = (75+75)v_f
-        note: The shared final velocity has to be found first, before the force on either player can be. The slower player moves in the opposite direction, so enters as negative.
+        note: Find the shared final velocity first. The force on either player needs it. The slower player moves in the opposite direction, so his velocity is negative.
       - math: v_f = 1.0\ \text{m s}^{-1}
       - math: \Delta p = mv_f - mv_i = 75(1.0) - 75(4.0) = -225\ \text{kg m s}^{-1}
-        note: The change in momentum of the faster player alone, not the pair — the pair's total change is zero.
+        note: The change in momentum of the faster player alone, not the pair. The pair's total change is zero.
       - math: F = \dfrac{\Delta p}{\Delta t} = \dfrac{-225}{0.15} = -1500\ \text{N}
-        note: Negative, so the force acts backward on the faster player, decelerating him from $4.0\ \text{m s}^{-1}$ to $1.0\ \text{m s}^{-1}$.
+        note: Negative, so the force acts backward on the faster player and slows him from $4.0\ \text{m s}^{-1}$ to $1.0\ \text{m s}^{-1}$.
 ```
 
 ---
 
 ## Summary
 
-Total momentum is conserved for any pair with no outside force on it, in one equation with the sign convention from C1 carried through: $m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}$. Coupling collisions solve it for one shared final velocity; rebounding collisions solve it for two separate final velocities; explosions and recoil run the same equation from a shared starting velocity — often zero — outward into two.
+Total momentum is conserved for any pair with no outside force on it. One equation, with C1's sign convention, covers it: $m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}$. Coupling collisions solve it for one shared final velocity. Rebounding collisions solve it for two separate final velocities. Explosions and recoil run the same equation from a shared starting velocity, often zero, into two.
 
-A collision generally leaves the pair with less kinetic energy than it started with. C3 takes up that accounting, and closes the mechanics standard by testing whether a collision like these still balances once energy, not just momentum, is added up.
+A collision generally leaves the pair with less kinetic energy than it started with. C3 accounts for that, and closes the mechanics standard by testing whether a collision like these conserves energy as well as momentum.

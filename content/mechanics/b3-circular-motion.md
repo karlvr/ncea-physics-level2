@@ -2,15 +2,15 @@
 
 ---
 
-B1 found the size and direction of a net force from $F = ma$; B2 found the arrangements where that net force comes to zero. Circular motion is neither balanced nor a straight-line acceleration: something moving at a constant speed around a circle carries a net force that is never zero, because its direction keeps turning to follow the curve. The force's size still comes from $F = ma$, exactly as B1 left it; what circular motion adds is where that force points.
+B1 found the size and direction of a net force from $F = ma$. B2 found the arrangements where that net force is zero. Circular motion is neither balanced nor a straight-line acceleration. An object moving at a constant speed around a circle has a net force that is never zero, because its direction keeps turning to follow the curve. The size of the force still comes from $F = ma$. Circular motion adds where that force points.
 
 ---
 
 ## Constant speed, changing velocity
 
-Velocity is a vector — a size and a direction together, the way B1 treated every force. Something moving around a circle at a constant speed keeps its size fixed, but its direction turns continuously to keep following the curve, so the velocity itself is constantly changing. A change in velocity is an acceleration, by A1's own definition $a = \dfrac{\Delta v}{\Delta t}$: constant-speed circular motion is still accelerating, even though the speed never changes.
+Velocity is a vector: a size and a direction together, as B1 treated every force. An object moving around a circle at a constant speed keeps the size fixed, but its direction turns continuously to follow the curve. So the velocity is always changing. A change in velocity is an acceleration, by A1's definition $a = \dfrac{\Delta v}{\Delta t}$. Constant-speed circular motion is still accelerating, even though the speed never changes.
 
-The direction of that acceleration follows from comparing the velocity a short time apart. Two velocity vectors of the same size, one taken a little before the other on the circle, differ only because the direction has turned; drawn from the same starting point, the vector from the tip of the earlier velocity to the tip of the later one is the change in velocity.
+The direction of that acceleration comes from comparing the velocity at two instants a short time apart. Two velocity vectors of the same size differ only because the direction has turned. Draw both from the same starting point. The vector from the tip of the earlier velocity to the tip of the later one is the change in velocity.
 
 ```figure
 caption: Where the change in velocity points
@@ -29,7 +29,7 @@ steps:
           arrow: true
           color: b
           label: v after
-    note: Two velocities of the same size, a short time apart on the circle — only the direction has turned.
+    note: Two velocities of the same size, a short time apart on the circle. Only the direction has turned.
   - graph:
       domain: [-1, 4]
       range: [-2, 3]
@@ -49,12 +49,12 @@ steps:
           arrow: true
           color: c
           label: change in v
-    note: The vector joining their tips is the change in velocity. It points in toward the centre of the turn — not forward, and not back along the path.
+    note: The vector joining their tips is the change in velocity. It points toward the centre of the turn, not forward and not back along the path.
 ```
 
-That direction holds everywhere on the circle, not only at the one point drawn: the acceleration of an object moving at a constant speed around a circle always points toward the centre, whatever point it is passing through. Centripetal — centre-seeking — is the word for that direction. It names which way the acceleration points, not a new physical quantity: it is the same acceleration $a$ that $F = ma$ has always used.
+That direction holds everywhere on the circle, not only at the point drawn. The acceleration of an object moving at a constant speed around a circle always points toward the centre. Centripetal, which means centre-seeking, is the word for that direction. It names which way the acceleration points, not a new quantity. It is the same acceleration $a$ that $F = ma$ uses.
 
-By $F = ma$, a net force in the same direction has to exist too, toward the centre. The forces on a circling object are not balanced, even though its speed is constant, so B2's equilibrium does not apply here. What supplies that net force is one of the forces B1 already named — tension, friction, weight, or a support force — never a new one. The standard describes the whole topic this way: constant speed with one force only providing the centripetal force. A force diagram for circular motion carries exactly one arrow pointing toward the centre, labelled with the name of the real force doing the pulling or pushing, and none pointing away from it.
+By $F = ma$, a net force toward the centre must exist too. The forces on a circling object are not balanced, even though its speed is constant, so B2's equilibrium does not apply. One of the forces B1 named supplies that net force: tension, friction, weight, or a support force. It is never a new force. The standard describes the whole topic this way: constant speed with one force only providing the centripetal force. A force diagram for circular motion has exactly one arrow toward the centre, labelled with the name of the real force. No arrow points away from the centre.
 
 ```figure
 caption: One instant of a poi's swing
@@ -83,10 +83,10 @@ steps:
           arrow: true
           color: a
           label: tension
-    note: The arrow toward the centre is the tension in the cord — a real, familiar force, not a new one. Nothing pulls the poi outward.
+    note: The arrow toward the centre is the tension in the cord, a real force and not a new one. Nothing pulls the poi outward.
 ```
 
-Usually that one arrow is the whole answer. Where more than one of the forces already acting happens to point toward the centre at the same instant — at the top of a loop on a fairground ride, where both weight and the seat's support force point down, into the centre — the two add together to reach the size the turn demands there, but the diagram still carries no arrow that is not the name of a force already known.
+Usually that one arrow is the whole answer. Sometimes two of the forces point toward the centre at the same instant. At the top of a loop on a fairground ride, both weight and the seat's support force point down, into the centre. The two add to the size the turn demands there. The diagram still has no arrow that is not a known force.
 
 ```practice
 caption: naming and explaining
@@ -111,7 +111,7 @@ questions:
 
 ## The size of the force
 
-The resource sheet gives the size of that acceleration directly: $a_c = \dfrac{v^2}{r}$, where $v$ is the speed and $r$ is the radius of the circle. Combined with $F = ma$ from B1, the size of the net force follows in the same step: $F_c = \dfrac{mv^2}{r}$. A tighter circle or a higher speed both demand a bigger force; a heavier object demands one too, exactly as $F = ma$ already said.
+The resource sheet gives the size of that acceleration: $a_c = \dfrac{v^2}{r}$, where $v$ is the speed and $r$ is the radius of the circle. With $F = ma$ from B1, the size of the net force follows: $F_c = \dfrac{mv^2}{r}$. A tighter circle or a higher speed demands a bigger force. A heavier object demands one too, as $F = ma$ says.
 
 ```figure
 caption: The size of the force, for a poi
@@ -123,7 +123,7 @@ steps:
   - math: a_c = 15\ \text{m s}^{-2}
     note: Directed toward the centre of the swing, at every instant.
   - math: F_c = ma_c = 0.20 \times 15
-    note: $F = ma$, from B1, turns the acceleration into the force size the turn demands.
+    note: $F = ma$, from B1, turns the acceleration into the size of force the turn demands.
   - math: F_c = 3.0\ \text{N}
     note: The size the cord's tension has to supply.
 ```
@@ -150,7 +150,7 @@ questions:
 
 ## Speed from the geometry of the circle
 
-A circling object's speed is not always given directly. One full lap covers a distance equal to the circle's circumference, $d = 2\pi r$; combined with A1's $v = \dfrac{d}{t}$, the time to complete one revolution converts straight into a speed: $v = \dfrac{2\pi r}{t}$.
+A circling object's speed is not always given directly. One full lap covers the circumference of the circle, $d = 2\pi r$. With A1's $v = \dfrac{d}{t}$, the time for one revolution converts into a speed: $v = \dfrac{2\pi r}{t}$.
 
 ```figure
 caption: Speed from the time for one revolution
@@ -177,7 +177,7 @@ questions:
     grade: merit
     working:
       - math: v = \dfrac{2\pi r}{t} = \dfrac{2\pi \times 3.0}{2.0} = 9.4\ \text{m s}^{-1}
-        note: The speed is found first, from the revolution, before the force can be.
+        note: Find the speed first, from the revolution. The force needs it.
       - math: F_c = \dfrac{mv^2}{r} = \dfrac{60 \times 9.4^2}{3.0}
       - math: F_c = 1800\ \text{N}
 ```
@@ -186,7 +186,7 @@ questions:
 
 ## When the force runs out
 
-The force supplying the centripetal force has a limit — tension snaps, friction has a maximum before a tyre or a shoe slides. Where the size that $F_c = \dfrac{mv^2}{r}$ demands is more than the real force can supply, the object cannot keep to that circle. $F = ma$ still holds: a net force smaller than the turn demands is not enough to bend the path as tightly, so the object drifts toward the outside of the intended curve. If the force is lost completely, the net force drops to zero, and $F = ma$ gives zero acceleration.
+The force that supplies the centripetal force has a limit. Tension snaps. Friction has a maximum before a tyre or a shoe slides. Where $F_c = \dfrac{mv^2}{r}$ demands more than the real force can supply, the object cannot keep to that circle. $F = ma$ still holds. A net force smaller than the turn demands cannot bend the path as tightly, so the object drifts toward the outside of the curve. If the force is lost completely, the net force is zero, and $F = ma$ gives zero acceleration.
 
 ```figure
 caption: The path once the force is lost
@@ -204,7 +204,7 @@ steps:
           arrow: true
           color: a
           label: path after
-    note: With no net force left, $F = ma$ gives zero acceleration — the object keeps the velocity it already had, same speed and same direction, in a straight line tangent to the circle at the point it left.
+    note: With no net force, $F = ma$ gives zero acceleration. The object keeps the velocity it had, same speed and same direction, in a straight line tangent to the circle at the point it left.
 ```
 
 ```practice
@@ -251,30 +251,30 @@ questions:
     grade: merit
     working:
       - math: v = \dfrac{2\pi r}{t} = \dfrac{2\pi \times 8.0}{4.0} = 12.57\ \text{m s}^{-1}
-        note: The speed has to be found from the turn's geometry before the force can be, and a guard digit carries through since it is about to be squared.
+        note: Find the speed from the geometry of the turn first. Keep an extra digit, because the speed is about to be squared.
       - math: F_c = \dfrac{mv^2}{r} = \dfrac{800 \times 12.57^2}{8.0}
       - math: F_c = 1.6 \times 10^4\ \text{N}
   - ask: A speed advisory sign gives a lower recommended speed for a tight bend than for a gentle one on the same road surface. Use $F_c = \dfrac{mv^2}{r}$ to explain why.
     grade: merit
     working:
       - note: The maximum force the road's friction can supply does not depend on the bend's radius, so the biggest $F_c$ available is the same on every bend.
-      - note: Rearranged for speed, $v = \sqrt{\dfrac{F_c r}{m}}$ — for the same $F_c$, a smaller radius $r$ only balances the equation at a smaller $v$.
-      - note: A tighter bend therefore has a lower safe speed for the same grip, which is why its advisory sign reads lower.
+      - note: Rearranged for speed, $v = \sqrt{\dfrac{F_c r}{m}}$. For the same $F_c$, a smaller radius $r$ gives a smaller $v$.
+      - note: A tighter bend therefore has a lower safe speed for the same grip, so its advisory sign reads lower.
   - ask: A ute, mass $1400\ \text{kg}$, corners on a gravel road of radius $25\ \text{m}$ at $12\ \text{m s}^{-1}$. The loose gravel can supply a maximum friction force of $6000\ \text{N}$ before the tyres lose grip. Determine whether the ute completes the corner without skidding.
     grade: excellence
     working:
       - math: F_c = \dfrac{mv^2}{r} = \dfrac{1400 \times 12^2}{25}
-        note: The force this corner demands has to be found before it can be compared with what the gravel can supply.
+        note: Find the force the corner demands, then compare it with what the gravel can supply.
       - math: F_c = 8100\ \text{N}
       - note: The required force, $8100\ \text{N}$, is greater than the $6000\ \text{N}$ the gravel can supply.
-      - note: Friction alone cannot reach the size this corner demands, so the ute cannot bend its path as tightly as the road — it drifts wide and skids toward the outside of the corner.
+      - note: Friction cannot reach the size this corner demands, so the ute cannot bend its path as tightly as the road. It drifts wide and skids toward the outside of the corner.
   - ask: A parent swings their child around by the hands, in a horizontal circle at a constant speed. Explain how it is possible for the child to be moving at a constant speed and yet be accelerating, and name the force that supplies the centripetal force.
     grade: excellence
     from: "2025"
     working:
       - note: Velocity is a vector, with a direction as well as a size.
       - note: The child's direction keeps turning to follow the circle, so the velocity keeps changing even though its size, the speed, does not.
-      - note: A changing velocity is an acceleration, directed toward the centre of the circle — the child is accelerating despite the constant speed.
+      - note: A changing velocity is an acceleration, directed toward the centre of the circle. The child is accelerating despite the constant speed.
       - note: The parent's grip supplies the force, as tension through the arms, pulling the child's hands toward the centre.
 ```
 
@@ -282,6 +282,6 @@ questions:
 
 ## Summary
 
-Circular motion at a constant speed is still accelerating, because the direction of the velocity keeps turning even though its size does not. That acceleration points toward the centre of the circle, sized by $a_c = \dfrac{v^2}{r}$; by $F = ma$, so does the net force, sized by $F_c = \dfrac{mv^2}{r}$. Centripetal names a direction the net force takes, not a force in its own right — the real force supplying it is always one already known: tension, friction, weight, or a support force, and a diagram never carries an extra arrow for it. Where that real force cannot reach the size the turn demands, the object drifts wide of the curve or, if the force is lost completely, leaves it altogether in a straight line tangent to the point it left.
+Circular motion at a constant speed is still accelerating, because the direction of the velocity keeps turning even though its size does not. That acceleration points toward the centre of the circle, with size $a_c = \dfrac{v^2}{r}$. By $F = ma$, so does the net force, with size $F_c = \dfrac{mv^2}{r}$. Centripetal names the direction of the net force, not a force of its own. The real force that supplies it is always a known one: tension, friction, weight, or a support force. A diagram never carries an extra arrow for it. Where that real force cannot reach the size the turn demands, the object drifts wide of the curve. If the force is lost completely, the object leaves the curve in a straight line tangent to the point it left.
 
-B4 turns to a force that has not appeared yet: the push or pull a stretched or compressed spring exerts, sized by how far it has been deformed rather than by anything moving in a circle.
+B4 turns to a force that has not appeared yet: the push or pull of a stretched or compressed spring, with a size set by how far the spring is deformed.

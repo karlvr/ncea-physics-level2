@@ -2,15 +2,15 @@
 
 ---
 
-This page is the whole of Level 2 mechanics in one list: three modules, nine topics, and the skills inside each topic. Nothing is taught here. The list shows the size of the subject before you start on it, because a textbook shows one page at a time and never states how much there is altogether.
+This page is the whole of Level 2 mechanics in one list: three modules, nine topics, and the skills in each topic. Nothing is taught here. The list shows the size of the subject before you start. A textbook shows one page at a time and never says how much there is altogether.
 
-Read the list now, and again before the exam. In between, treat it as a checklist and mark the skills you can already do. Several of them are Year 11 work carried one step further, so the list starts partly marked.
+Read the list now, and again before the exam. Between those times, use it as a checklist and mark the skills you can already do. Several skills are Year 11 work taken one step further, so the list starts partly marked.
 
 ---
 
 ## Module A—Motion
 
-Describing movement, without yet asking what causes it.
+Describing movement, without asking what causes it.
 
 **A1—Motion in a straight line.** Three quantities and the four equations that connect them.
 
@@ -24,7 +24,7 @@ Describing movement, without yet asking what causes it.
 **A2—Projectile motion.** One motion split into two that share only time.
 
 - resolving a launch velocity into components with sine and cosine
-- horizontal motion at constant velocity; vertical motion in free fall
+- horizontal motion at constant velocity, and vertical motion in free fall
 - time of flight, from the vertical motion alone
 - range, from the horizontal motion and the shared time
 - maximum height, where the vertical velocity is zero
@@ -38,7 +38,7 @@ Why motion changes, and why some things do not move at all.
 
 - adding forces tip to tail, and perpendicular forces by Pythagoras and tangent
 - splitting a force into components
-- the net force, and $F = ma$ applied to it — never to one force alone
+- the net force, and $F = ma$ applied to it, never to one force alone
 - weight $F = mg$ against mass, and what changes between planets
 - finding a friction force from the motion it permits
 
@@ -54,7 +54,7 @@ Why motion changes, and why some things do not move at all.
 
 - why a change of direction is a change of velocity
 - $a_c = \dfrac{v^2}{r}$, pointing at the centre
-- $F_c = \dfrac{mv^2}{r}$ as a size the net force must have, supplied by a real named force
+- $F_c = \dfrac{mv^2}{r}$ as the size the net force must have, supplied by a real named force
 - speed from the circle's geometry: circumference over period
 - what the path becomes the instant the force is removed
 
@@ -67,7 +67,7 @@ Why motion changes, and why some things do not move at all.
 
 ## Module C—Momentum and energy
 
-The two quantities that survive a collision, and the accounting they allow.
+Two quantities that a collision conserves, and what conservation lets you calculate.
 
 **C1—Momentum and impulse.** How hard motion is to stop.
 
@@ -84,12 +84,12 @@ The two quantities that survive a collision, and the accounting they allow.
 - collisions where they rebound, with signs carrying the directions
 - explosions and recoil from rest
 
-**C3—Work, energy and power.** The bookkeeping that crosses every topic.
+**C3—Work, energy and power.** The quantity that connects every topic.
 
 - work $W = Fd$, including the component of an angled force
-- kinetic energy, and braking questions run through work
+- kinetic energy, and braking questions solved through work
 - gravitational potential energy $\Delta E_p = mg\Delta h$
 - spring energy carried in from B4
 - conservation of energy chains, including energy lost to friction
 - power $P = \dfrac{W}{t}$
-- testing a collision from C2 for whether kinetic energy survived
+- testing whether a collision from C2 conserved kinetic energy

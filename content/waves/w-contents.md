@@ -2,9 +2,9 @@
 
 ---
 
-This page is the whole of Level 2 waves in one list: two modules, seven topics, and the skills inside each topic. Nothing is taught here. The list shows the size of the subject before you start on it, because a textbook shows one page at a time and never states how much there is altogether.
+This page is the whole of Level 2 waves in one list: two modules, seven topics, and the skills in each topic. Nothing is taught here. The list shows the size of the subject before you start. A textbook shows one page at a time and never says how much there is altogether.
 
-Read the list now, and again before the exam. In between, treat it as a checklist and mark the skills you can already do.
+Read the list now, and again before the exam. Between those times, use it as a checklist and mark the skills you can already do.
 
 ---
 
@@ -20,7 +20,7 @@ True of every wave: water, sound, light, a pulse on a rope.
 - $v = f\lambda$, and $v = \dfrac{d}{t}$ where distance and time are given instead
 - frequency from a count of waves in a time
 - wavefronts and rays, and how each is drawn
-- electromagnetic against mechanical waves — medium, speed, what oscillates
+- electromagnetic against mechanical waves: medium, speed, what oscillates
 
 **A2—Reflection, refraction and superposition.** A wave meets a boundary, or another wave.
 
@@ -42,9 +42,9 @@ True of every wave: water, sound, light, a pulse on a rope.
 
 The same behaviours, quantitative, for the wave the exam favours.
 
-**B1—Refraction and Snell's law.** Numbers on the bending.
+**B1—Refraction and Snell's law.** Refraction with numbers.
 
-- refractive index as the slowness of a medium
+- refractive index as a measure of how much a medium slows light
 - $n_1\sin\theta_1 = n_2\sin\theta_2$, with angles measured from the normal
 - the ratio relationship, and which way its subscripts cross
 - which way light bends at each kind of boundary, and why

@@ -2,13 +2,13 @@
 
 ---
 
-A1 modelled motion along a single line: one distance, one velocity, one acceleration, and free fall as the case where that acceleration is fixed at $g$. A projectile — a ball kicked, thrown, or hit into the air — moves along two directions at once, and neither affects the other: what happens to it sideways has nothing to do with what happens to it up and down. The angle of the launch decides how much of the speed goes each way; a right-angled triangle separates the two, and A1's equations then apply along each direction exactly as they did in one dimension.
+A1 described motion along a single line: one distance, one velocity, one acceleration, and free fall as the case where that acceleration is $g$. A projectile is a ball kicked, thrown, or hit into the air. It moves in two directions at once, and neither affects the other. What happens sideways has nothing to do with what happens up and down. The launch angle decides how much of the speed goes each way. A right-angled triangle separates the two. Then A1's equations apply along each direction as they did in one dimension.
 
 ---
 
 ## Resolving a velocity into components
 
-A projectile leaves the ground, a hand, or a bat with one launch speed, $v_i$, at one angle above the horizontal, $\theta$. That single velocity acts sideways and upward together, and splitting it into the two is a right-angled triangle: $v_i$ as the hypotenuse, $\theta$ the angle between the hypotenuse and the horizontal side.
+A projectile leaves the ground, a hand, or a bat with one launch speed $v_i$, at one angle $\theta$ above the horizontal. That single velocity acts sideways and upward together. A right-angled triangle splits it into the two: $v_i$ is the hypotenuse, and $\theta$ is the angle between the hypotenuse and the horizontal side.
 
 ```figure
 caption: Splitting a launch velocity into components
@@ -33,16 +33,16 @@ steps:
           color: b
           dashed: true
           label: vertical component
-    note: The launch velocity $v_i$, at angle $\theta$ above the horizontal, is the hypotenuse of a right-angled triangle; its horizontal and vertical sides are the two components.
+    note: The launch velocity $v_i$, at angle $\theta$ above the horizontal, is the hypotenuse of a right-angled triangle. Its horizontal and vertical sides are the two components.
   - math: \ca{v_i\cos\theta} \qquad \cb{v_i\sin\theta}
-    note: Cosine multiplies the hypotenuse for the side next to the angle; sine multiplies it for the side opposite it — the horizontal component and the vertical component.
+    note: Cosine gives the side next to the angle, the horizontal component. Sine gives the side opposite the angle, the vertical component.
   - math: v_i = 20.0\ \text{m s}^{-1} \qquad \theta = 30.0^\circ
     note: A player kicks a rugby ball at this speed and angle above the ground.
   - math: v_i\cos\theta = 20.0\cos(30.0^\circ) = 17.3\ \text{m s}^{-1} \qquad v_i\sin\theta = 20.0\sin(30.0^\circ) = 10.0\ \text{m s}^{-1}
     note: The horizontal and vertical components of the kick.
 ```
 
-The two components are independent of each other from the moment of the kick: nothing that happens to one affects the other. That independence is what turns a single flight in two dimensions into two of A1's motions in one dimension, run together and sharing only the time between launch and landing.
+The two components are independent from the moment of the kick. Nothing that happens to one affects the other. That independence turns one flight in two dimensions into two of A1's motions in one dimension. The two motions share only the time between launch and landing.
 
 ```practice
 caption: resolving into components
@@ -68,9 +68,9 @@ questions:
 
 ## Horizontal and vertical motion
 
-Ignoring air resistance — the assumption behind every calculation in this lesson — nothing acts on a projectile sideways once it leaves the hand or boot, so its horizontal component of velocity never changes. A1's distance equation, $d = v_i t + \tfrac{1}{2}at^2$, becomes $d = v_i t$ once the acceleration is zero, and that is the whole of the horizontal motion: constant velocity, using the horizontal component $v_i\cos\theta$ in place of A1's general $v_i$.
+Every calculation in this lesson ignores air resistance. Then nothing acts on a projectile sideways once it leaves the hand or boot, so its horizontal velocity never changes. A1's distance equation, $d = v_i t + \tfrac{1}{2}at^2$, becomes $d = v_i t$ when the acceleration is zero. That is the whole horizontal motion: constant velocity, with the horizontal component $v_i\cos\theta$ in place of A1's $v_i$.
 
-The vertical component is a different motion entirely. Gravity acts on the ball for the whole time it is in the air, giving it the same downward acceleration A1 used for free fall. Taking upward as positive, as A1 did, the acceleration is $a = -9.8\ \text{m s}^{-2}$ throughout the flight — while the ball is rising and while it is falling alike — and the vertical component of the initial velocity, $v_i\sin\theta$, plays the part of A1's $v_i$ in whichever of the four equations the question needs.
+The vertical component is a different motion. Gravity acts on the ball for the whole time it is in the air, and gives it the same downward acceleration A1 used for free fall. Take upward as positive, as A1 did. Then the acceleration is $a = -9.8\ \text{m s}^{-2}$ throughout the flight, while the ball rises and while it falls. The vertical component of the initial velocity, $v_i\sin\theta$, takes the place of A1's $v_i$ in whichever of the four equations the question needs.
 
 ```figure
 caption: The flight, 0.500 s after the kick
@@ -84,7 +84,7 @@ steps:
     note: Still positive, so the ball is still climbing at this instant.
 ```
 
-The horizontal component of the velocity stays fixed for the whole flight; the vertical component does not, changing at the constant rate gravity sets, in exactly the pattern A1 already described for an object thrown straight up.
+The horizontal component of the velocity stays fixed for the whole flight. The vertical component changes at the constant rate gravity sets, in the pattern A1 described for an object thrown straight up.
 
 ```practice
 caption: horizontal and vertical motion
@@ -102,22 +102,22 @@ questions:
   - ask: Explain why the horizontal component of the javelin's velocity stays the same throughout its flight, while the vertical component does not.
     grade: merit
     working:
-      - note: Ignoring air resistance, nothing acts on the javelin sideways once it leaves the hand, so its horizontal acceleration is zero and its horizontal velocity cannot change.
-      - note: Gravity acts on the javelin for the whole flight, giving the vertical component a constant downward acceleration of $9.8\ \text{m s}^{-2}$ — the free fall of A1.
-      - note: The vertical component therefore steadily decreases, reaches zero at the highest point, and reverses.
+      - note: Ignoring air resistance, nothing acts on the javelin sideways once it leaves the hand. Its horizontal acceleration is zero, so its horizontal velocity cannot change.
+      - note: Gravity acts on the javelin for the whole flight. It gives the vertical component a constant downward acceleration of $9.8\ \text{m s}^{-2}$, the free fall of A1.
+      - note: The vertical component therefore decreases steadily, reaches zero at the highest point, and reverses.
 ```
 
 ---
 
 ## Time of flight and range
 
-Time is the one quantity the two directions share, and it is found from the vertical motion: a projectile launched from the ground returns to the ground when its vertical displacement is zero again. A1's distance equation, applied to the vertical direction, gives this as an equation with two solutions — the launch itself, at $t = 0$, and the landing.
+Time is the one quantity the two directions share. It comes from the vertical motion. A projectile launched from the ground returns to the ground when its vertical displacement is zero again. A1's distance equation, applied to the vertical direction, has two solutions: the launch at $t = 0$, and the landing.
 
 ```figure
 caption: Time of flight, from the vertical motion returning to zero
 steps:
   - math: d = v_i t + \tfrac{1}{2}at^2
-    note: Vertical displacement is zero both at the launch and at the landing, since the ball returns to the height it left from.
+    note: Vertical displacement is zero at the launch and at the landing, because the ball returns to the height it left from.
   - math: 0 = 10.0t - 4.9t^2
     note: Substitute the vertical component of the initial velocity and $a = -9.8\ \text{m s}^{-2}$.
   - math: 0 = t(10.0 - 4.9t)
@@ -125,19 +125,19 @@ steps:
     note: The nonzero solution is the time of flight.
 ```
 
-The same total comes just as quickly from the symmetry of the flight: a projectile launched and landing at the same height takes as long to fall as it took to rise, so the time of flight is twice the time to the highest point, where the vertical component of the velocity is momentarily zero.
+The symmetry of the flight gives the same total. A projectile that lands at its launch height takes as long to fall as it took to rise. The time of flight is twice the time to the highest point, where the vertical component of the velocity is momentarily zero.
 
-Once the time of flight is known, the range — the horizontal distance travelled before landing — follows from the horizontal motion already established.
+The range is the horizontal distance travelled before landing. Once the time of flight is known, the range follows from the horizontal motion.
 
 ```figure
 caption: Range, from the shared time of flight
 steps:
   - math: d = (v_i\cos\theta)t
   - math: d = 17.3 \times 2.04 = 35.3\ \text{m}
-    note: The horizontal component found earlier, carried forward across the whole time of flight.
+    note: The horizontal component found earlier, over the whole time of flight.
 ```
 
-Time of flight and range both depend on the launch and the landing being at the same height. Where they are not — a ball kicked from a raised tee, or one that must clear an obstacle partway along its path — the vertical equation has to be solved for the particular moment asked about instead of set to zero.
+Time of flight and range both assume the launch and the landing are at the same height. Where they are not, as for a ball kicked from a raised tee or a ball that must clear an obstacle, solve the vertical equation for the moment the question asks about instead.
 
 ```practice
 caption: time of flight and range
@@ -166,7 +166,7 @@ questions:
 
 ## Maximum height
 
-At the highest point of the flight the ball is momentarily still in the vertical direction — its horizontal velocity is unaffected, but the vertical component reaches zero before reversing. A1's third equation, $v_f^2 = v_i^2 + 2ad$, applied to the vertical direction with $v_f = 0$, gives the height directly, without needing the time at all.
+At the highest point the ball is momentarily still in the vertical direction. Its horizontal velocity is unchanged, but the vertical component reaches zero before it reverses. A1's equation $v_f^2 = v_i^2 + 2ad$, applied to the vertical direction with $v_f = 0$, gives the height directly. The time is not needed.
 
 ```figure
 caption: Maximum height, where the vertical velocity is momentarily zero
@@ -179,7 +179,7 @@ steps:
     note: The greatest height the ball reaches above the ground it was kicked from.
 ```
 
-Maximum height, time of flight and range are three different questions about the same flight, and every one of them is answered by choosing the right one of A1's four equations and applying it to whichever direction — horizontal or vertical — the question is actually about.
+Maximum height, time of flight and range are three questions about the same flight. Each is answered by choosing one of A1's four equations and applying it to the direction the question is about, horizontal or vertical.
 
 ```practice
 caption: maximum height
@@ -218,8 +218,8 @@ questions:
   - ask: State why the acceleration of a projectile is the same throughout its flight, both while it is rising and while it is falling, ignoring air resistance.
     grade: achieved
     working:
-      - note: Gravity is the only force acting on the projectile once it is released, and it acts the whole time the projectile is in the air, without pausing or reversing at the highest point.
-      - note: The acceleration is therefore a constant $9.8\ \text{m s}^{-2}$ downward, while the projectile rises and while it falls alike.
+      - note: Gravity is the only force on the projectile once it is released. It acts the whole time the projectile is in the air, and does not pause or reverse at the highest point.
+      - note: The acceleration is therefore a constant $9.8\ \text{m s}^{-2}$ downward, while the projectile rises and while it falls.
   - ask: A golfer drives the ball into the air at $24.0\ \text{m s}^{-1}$, at $32.0^\circ$ above the horizontal. Show that the vertical component of the initial velocity is $12.7\ \text{m s}^{-1}$.
     grade: achieved
     from: "2023"
@@ -230,14 +230,14 @@ questions:
     grade: excellence
     from: "2025"
     working:
-      - note: Ignoring air resistance, gravity gives every object the same acceleration, $9.8\ \text{m s}^{-2}$ downward, regardless of its mass — the free fall result A1 already established.
-      - note: Both balls are kicked at the same speed and angle, so their vertical components of initial velocity, $v_i\sin\theta$, are also the same.
-      - note: The vertical motion is fixed entirely by the initial velocity and the acceleration, and mass appears in neither — so the maximum height and the time in the air are the same for both balls.
+      - note: Ignoring air resistance, gravity gives every object the same acceleration, $9.8\ \text{m s}^{-2}$ downward, whatever its mass. This is the free fall result from A1.
+      - note: Both balls are kicked at the same speed and angle, so their vertical components of initial velocity, $v_i\sin\theta$, are the same.
+      - note: The initial velocity and the acceleration fix the vertical motion, and mass appears in neither. So the maximum height and the time in the air are the same for both balls.
   - ask: At a kiwifruit-throwing competition, a competitor throws a kiwifruit at $14.0\ \text{m s}^{-1}$, at $45.0^\circ$ above the horizontal. Calculate the horizontal distance it travels before landing.
     grade: merit
     working:
       - math: v_i\cos\theta = v_i\sin\theta = 14.0\cos(45.0^\circ) = 9.90\ \text{m s}^{-1}
-        note: At $45.0^\circ$ the two components are equal, since cosine and sine of $45^\circ$ are equal.
+        note: At $45.0^\circ$ the two components are equal, because cosine and sine of $45^\circ$ are equal.
       - math: t = \tfrac{2v_i}{g} = \tfrac{2 \times 9.90}{9.8} = 2.02\ \text{s}
       - math: d = v_i t = 9.90 \times 2.02 = 20.0\ \text{m}
   - ask: A fielder throws the ball in at $26.0\ \text{m s}^{-1}$, at $36.0^\circ$ above the horizontal, releasing it from a height of $2.00\ \text{m}$ above the ground. Calculate the maximum height the ball reaches above the ground.
@@ -268,18 +268,18 @@ questions:
     grade: excellence
     working:
       - math: v_i\cos\theta = 20.0\cos(30.0^\circ) = 17.3\ \text{m s}^{-1}
-        note: The horizontal component is the same at landing as at launch — ignoring air resistance, nothing acts on the ball horizontally.
+        note: The horizontal component is the same at landing as at launch. Ignoring air resistance, nothing acts on the ball horizontally.
       - math: v_i\sin\theta = 20.0\sin(30.0^\circ) = 10.0\ \text{m s}^{-1}
-        note: The flight is symmetric about its highest point, so at landing the vertical component has returned to this size, now directed downward.
-      - note: Both components match the launch values with the vertical one reversed, so the landing velocity is $20.0\ \text{m s}^{-1}$ at $30.0^\circ$ below the horizontal — the launch velocity mirrored in the ground.
+        note: The flight is symmetric about its highest point, so at landing the vertical component has the same size, now directed downward.
+      - note: Both components match the launch values, with the vertical one reversed. The landing velocity is $20.0\ \text{m s}^{-1}$ at $30.0^\circ$ below the horizontal, the launch velocity mirrored in the ground.
 ```
 
 ---
 
 ## Summary
 
-A launch velocity splits into a horizontal component, $v_i\cos\theta$, and a vertical component, $v_i\sin\theta$ — the two sides of a right-angled triangle, found by the ordinary trigonometry of any right-angled triangle. From there the flight is two of A1's motions run at once: the horizontal component constant, because ignoring air resistance nothing acts on it; the vertical component in free fall exactly as A1 described; the two sharing nothing but the time between launch and landing.
+A launch velocity splits into a horizontal component $v_i\cos\theta$ and a vertical component $v_i\sin\theta$, the two sides of a right-angled triangle. From there the flight is two of A1's motions at once. The horizontal component is constant, because without air resistance nothing acts on it. The vertical component is in free fall as A1 described. The two share only the time between launch and landing.
 
-Time of flight comes from the vertical motion returning to its launch height, or from the symmetry of the parabola, which halves and doubles the same number. Range comes from multiplying that time by the horizontal component. Maximum height comes from the vertical motion's own equation with $v_f = 0$. Where the launch and the landing are not at the same height, the vertical equation has to be solved for the particular height asked about instead.
+Time of flight comes from the vertical motion returning to its launch height, or from the symmetry of the flight. Range is that time multiplied by the horizontal component. Maximum height comes from the vertical equation with $v_f = 0$. Where the launch and the landing are not at the same height, solve the vertical equation for the height the question asks about.
 
-The next lesson resolves a different kind of arrow into the same two components — not a velocity but a force — and adds several of them together, tip to tail, before asking what the net result does to an object's motion.
+The next lesson resolves a force into the same two components, adds several forces tip to tail, and asks what the net force does to an object's motion.

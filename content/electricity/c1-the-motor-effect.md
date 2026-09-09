@@ -2,15 +2,15 @@
 
 ---
 
-Module B worked out how current, voltage and resistance behave inside a circuit, closing with power and the combined arrangement the exam sets. This module turns from what happens inside a circuit to what a current can do outside it: run a current through a magnetic field, and the wire carrying it feels a mechanical force. AS91173 calls this the motor effect.
+Module B worked out how current, voltage and resistance behave inside a circuit, and closed with power and the combined arrangement the exam sets. This module turns to what a current can do outside a circuit. Run a current through a magnetic field, and the wire carrying it feels a mechanical force. AS91173 calls this the motor effect.
 
-The standard allows motors and generators only as a setting for a question, not as content of their own: how the current is fed in, the coil's mounting, how it keeps turning are not examined. What is examined is the force the field puts on a current—how large it is, and which way it points.
+The standard allows motors and generators only as a setting for a question, not as content of their own. How the current is fed in, how the coil is mounted, and how it keeps turning are not examined. The force the field puts on a current is examined: how large it is, and which way it points.
 
 ---
 
 ## The force on a current in a field
 
-A magnetic field has a strength, $B$, measured in tesla ($\text{T}$), in the same way an electric field's strength was measured in volts per metre. A straight length of wire carrying a current $I$—conventional current, as in Module B—feels a force when it crosses that field. The size of the force is $F = BIL$, where $L$ is the length of wire that actually lies inside the field, in metres; wire outside the field, however much of it there is, contributes nothing to $L$.
+A magnetic field has a strength $B$, measured in tesla ($\text{T}$), as an electric field's strength was measured in volts per metre. A straight length of wire carrying a conventional current $I$ feels a force when it crosses that field. The size of the force is $F = BIL$, where $L$ is the length of wire inside the field, in metres. Wire outside the field, however much of it there is, adds nothing to $L$.
 
 ```figure
 caption: The force on a current in a field
@@ -58,7 +58,7 @@ questions:
 
 ## Direction: the right-hand rule
 
-A magnetic field has a direction as well as a strength: outside a magnet, by convention, it runs from the north pole to the south. The force on a current crossing that field is perpendicular to both the field and the current—a direction in three dimensions that a flat diagram cannot show directly, so it is found with a rule rather than read off a picture.
+A magnetic field has a direction as well as a strength. Outside a magnet, by convention, it runs from the north pole to the south. The force on a current crossing that field is perpendicular to both the field and the current. A flat diagram cannot show that direction in three dimensions, so a rule finds it.
 
 Point the fingers of the right hand along the field, the thumb along the conventional current, and the force pushes flat out of the palm.
 
@@ -81,10 +81,10 @@ steps:
           color: b
       xlabel: east
       ylabel: north
-    note: A wire lies flat on a bench, viewed from directly above. The field points east and the current flows south along the wire, perpendicular to it, so the force is at full strength. Point the fingers east, the thumb south, and the palm faces straight up—the force lifts the wire off the bench.
+    note: A wire lies flat on a bench, viewed from directly above. The field points east and the current flows south along the wire, perpendicular to the field, so the force is at full strength. Point the fingers east and the thumb south. The palm faces straight up, so the force lifts the wire off the bench.
 ```
 
-The same rule runs backwards. Given the current and the force, turning the hand until the thumb and the palm match them shows where the fingers—and so the field—point.
+The same rule works in reverse. Given the current and the force, turn the hand until the thumb and the palm match them. The fingers then show where the field points.
 
 ```practice
 caption: direction
@@ -124,13 +124,13 @@ questions:
 
 ## Maximum and zero force
 
-$F = BIL$ is the force on a wire crossing the field at right angles—the strongest arrangement possible. Turn the same wire until it runs along the field lines instead, and the force drops to nothing, however large the current: the wire no longer crosses the field, and only the current that crosses it can feel a push.
+$F = BIL$ is the force on a wire crossing the field at right angles, the strongest arrangement. Turn the same wire until it runs along the field lines, and the force drops to zero, however large the current. The wire no longer crosses the field, and only a current that crosses the field feels a push.
 
 ```figure
 caption: Turning the wire in the field
 steps:
   - math: F = 0.40 \times 3.0 \times 0.25 = 0.30\ \text{N}
-    note: Current at right angles to the field—the full length feels the push.
+    note: Current at right angles to the field. The full length feels the push.
   - math: F = 0\ \text{N}
     note: The same wire turned to run along the field lines instead. No force at all, whatever the current.
 ```
@@ -143,26 +143,26 @@ questions:
     working:
       - math: F = BIL = 0.40 \times 5.0 \times 0.20
       - math: F = 0.40\ \text{N}
-      - note: The largest possible force, since the current crosses the field at right angles.
+      - note: The largest possible force, because the current crosses the field at right angles.
   - ask: The wire above is turned until the current runs parallel to the field instead. State the size of the force now, and explain why it changes.
     grade: merit
     working:
       - math: F = 0\ \text{N}
       - note: The current now runs along the field instead of across it.
-      - note: Only the part of a current that crosses a field can feel a force from it, so a current running parallel to the field feels none at all.
+      - note: Only a current that crosses a field feels a force from it, so a current parallel to the field feels none.
 ```
 
-A coil built from two sides crossing the field and two sides running along it uses both extremes at once.
+A coil with two sides crossing the field and two sides running along it uses both extremes at once.
 
 ---
 
 ## Motors as context
 
-A coil of wire, free to turn in a magnetic field, is a motor—and the question the standard asks about it is why the coil turns, never how it is built.
+A coil of wire, free to turn in a magnetic field, is a motor. The standard asks why the coil turns, never how it is built.
 
-A coil is a loop, so the current runs one way along one side and the opposite way along the side across from it. Where both sides cross the field at right angles, both feel the full force $F = BIL$—but because the current runs opposite ways along them, the right-hand rule gives opposite directions for the two forces. One side is pushed one way, the other pushed the opposite way, and the coil turns. The sides connecting them usually run along the field instead of across it, so they feel no force at all.
+A coil is a loop, so the current runs one way along one side and the opposite way along the side across from it. Where both sides cross the field at right angles, both feel the full force $F = BIL$. The current runs opposite ways along them, so the right-hand rule gives opposite directions for the two forces. One side is pushed one way, the other the opposite way, and the coil turns. The sides that connect them usually run along the field, so they feel no force.
 
-Beyond this, the standard does not ask how the current continues to flow as the coil turns, or what carries it in and out: the parts of a motor are not examinable, only the force they produce.
+The standard does not ask how the current continues to flow as the coil turns, or what carries it in and out. The parts of a motor are not examinable, only the force they produce.
 
 ```practice
 caption: coils
@@ -172,7 +172,7 @@ questions:
     from: "2025"
     working:
       - math: F = BIL \quad\Rightarrow\quad I_{tot} = \dfrac{F}{BL}
-        note: Each of the twenty turns adds its own length to the side, so the current this gives is the combined current of all the turns together.
+        note: Each of the twenty turns adds its own length to the side, so this current is the combined current of all the turns.
       - math: I_{tot} = \dfrac{9.6}{1.2 \times 0.40} = 20\ \text{A}
       - math: I = \dfrac{20}{20} = 1.0\ \text{A}
         note: The same current flows through every turn, so the coil's own current is the combined current divided by the number of turns.
@@ -181,7 +181,7 @@ questions:
     working:
       - note: Both sides cross the field at right angles, so both feel the full force $F = BIL$.
       - note: The current runs opposite ways along the two sides, so by the right-hand rule the forces on them point in opposite directions.
-      - note: Equal forces in opposite directions, on opposite sides of the coil, push it round—so the coil turns.
+      - note: Equal forces in opposite directions, on opposite sides of the coil, push it round. The coil turns.
 ```
 
 ---
@@ -209,7 +209,7 @@ questions:
       - math: F = 0.96\ \text{N}
         note: The first wire, crossing the field at right angles.
       - math: F = 0\ \text{N}
-        note: The second wire, running along the field—no force, however large the current.
+        note: The second wire, running along the field. No force, however large the current.
   - ask: A wire $0.60\ \text{m}$ long, crossing a magnetic field at right angles, carries a current of $3.0\ \text{A}$ and feels a force of $0.36\ \text{N}$. Calculate the strength of the field.
     grade: merit
     working:
@@ -221,7 +221,7 @@ questions:
     from: "2023"
     working:
       - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R} = \dfrac{100}{40} = 2.5\ \text{A}
-        note: The force needs the current, which is not given directly—only the voltage and resistance that produce it.
+        note: The force needs the current. The question gives only the voltage and resistance that produce it.
       - math: F = BIL
       - math: F = 6.0 \times 10^{-3} \times 2.5 \times 0.80
       - math: F = 1.2 \times 10^{-2}\ \text{N}
@@ -244,8 +244,8 @@ questions:
 
 ## Summary
 
-A current crossing a magnetic field feels a force, $F = BIL$, with $B$ the field's strength, $I$ the current, and $L$ the length actually inside the field. The direction follows one rule, stated once for the whole subject: point the fingers along the field, the thumb along the conventional current, and the force pushes flat out of the palm.
+A current crossing a magnetic field feels a force, $F = BIL$, with $B$ the field's strength, $I$ the current, and $L$ the length inside the field. One rule gives the direction for the whole subject. Point the fingers along the field and the thumb along the conventional current. The force pushes flat out of the palm.
 
-The force is greatest when the current crosses the field at right angles and disappears entirely when it runs parallel to it. A coil's two sides, carrying current opposite ways round the loop, feel opposite forces for exactly this reason, and turn it—though the standard asks nothing about how the current keeps flowing as it does.
+The force is greatest when the current crosses the field at right angles, and zero when it runs parallel to the field. A coil's two sides carry current opposite ways round the loop, so they feel opposite forces, and the coil turns. The standard asks nothing about how the current keeps flowing as it turns.
 
-The next lesson keeps the same rule but replaces the wire with something smaller: a single charged particle moving through a field, its own motion standing in for the current.
+The next lesson keeps the same rule but replaces the wire with a single charged particle moving through a field. Its motion takes the place of the current.

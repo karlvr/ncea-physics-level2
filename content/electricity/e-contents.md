@@ -2,9 +2,9 @@
 
 ---
 
-This page is the whole of Level 2 electricity and electromagnetism in one list: three modules, eight topics, and the skills inside each topic. Nothing is taught here. The list shows the size of the subject before you start on it, because a textbook shows one page at a time and never states how much there is altogether.
+This page is the whole of Level 2 electricity and electromagnetism in one list: three modules, eight topics, and the skills in each topic. Nothing is taught here. The list shows the size of the subject before you start. A textbook shows one page at a time and never says how much there is altogether.
 
-Read the list now, and again before the exam. In between, treat it as a checklist and mark the skills you can already do.
+Read the list now, and again before the exam. Between those times, use it as a checklist and mark the skills you can already do.
 
 ---
 
@@ -17,7 +17,7 @@ The uniform field between parallel plates, and a charge inside it.
 - the field between parallel plates, drawn from positive to negative
 - field strength $E = \dfrac{V}{d}$, and its two equivalent units
 - force on a charge $F = Eq$, with direction from the sign of the charge
-- balancing the electric force against weight — the suspended drop
+- balancing the electric force against weight, the suspended drop
 
 **A2—Energy in the field.** What crossing the field costs or pays.
 
@@ -43,14 +43,14 @@ Current, voltage and resistance, and the circuits the exam builds from them.
 - series: one path, same current, voltages adding, $R_T = R_1 + R_2 + \ldots$
 - parallel: same voltage, currents adding, $\dfrac{1}{R_T} = \dfrac{1}{R_1} + \dfrac{1}{R_2} + \ldots$
 - why a parallel total is smaller than its smallest branch
-- the combined circuit: collapse the parallel section, solve the loop, walk back to the branches
+- the combined circuit: replace the parallel section with one resistor, solve the loop, then return to the branches
 
 **B3—Power and energy.** What the circuit delivers.
 
 - $P = IV$ and $P = \dfrac{\Delta E}{t}$
 - deriving $P = I^2R$ and $P = \dfrac{V^2}{R}$, and choosing between the four
 - brightness as power
-- what a blown lamp or an opened switch changes, traced in order
+- what a blown lamp or an open switch changes, traced in order
 
 ## Module C—Electromagnetism
 
@@ -69,7 +69,7 @@ Fields pushing on currents and charges, and motion generating voltage.
 - why the force changes direction but never speed
 - the circular path, and its radius from $Bqv = \dfrac{mv^2}{r}$
 
-**C3—Electromagnetic induction.** The motor effect run backwards.
+**C3—Electromagnetic induction.** The motor effect in reverse.
 
 - why moving a rod through a field separates charge
 - the induced voltage $V = BvL$, and the balance that sets it

@@ -2,13 +2,13 @@
 
 ---
 
-Module A described how something moves without asking why: distance, velocity and acceleration, related by four equations that never mention force. A force is why — the push or pull that changes an object's motion — and $F = ma$, the relationship from the resource sheet, connects the two. A launch velocity was split into horizontal and vertical components in A2, using $v\cos\theta$ and $v\sin\theta$; a force is a vector in exactly the same sense, and splits the same way. Several forces acting on one object add together as vectors to a single net force, and that net force is the one $F = ma$ uses.
+Module A described how something moves without asking why: distance, velocity and acceleration, related by four equations that never mention force. A force is the push or pull that changes an object's motion, and $F = ma$ from the resource sheet connects force to motion. A2 split a launch velocity into horizontal and vertical components with $v\cos\theta$ and $v\sin\theta$. A force is a vector in the same sense, and splits the same way. Several forces on one object add as vectors to a single net force. That net force is the one $F = ma$ uses.
 
 ---
 
 ## Adding forces
 
-A force has a size and a direction, so two forces acting on the same object add the way any two vectors do: tip to tail. Draw the first force, then draw the second starting from the tip of the first — the order does not matter — and the resultant runs from the tail of the first to the tip of the last. This resultant is called the net force: the single force that has the same effect on the object as every force acting together.
+A force has a size and a direction, so two forces on the same object add the way any two vectors do: tip to tail. Draw the first force. Draw the second from the tip of the first. The order does not matter. The resultant runs from the tail of the first to the tip of the last. This resultant is the net force: the single force with the same effect on the object as all the forces together.
 
 ```figure
 caption: Adding two forces tip to tail
@@ -38,7 +38,7 @@ steps:
           label: 600 N sideways
       xlabel: sideways force (N)
       ylabel: forward force (N)
-    note: The current pushes the boat sideways with a force of $600\ \text{N}$, drawn from the tip of the first force — forces add tip to tail, in whichever order they are drawn.
+    note: The current pushes the boat sideways with a force of $600\ \text{N}$, drawn from the tip of the first force. Forces add tip to tail, in either order.
   - graph:
       domain: [0, 700]
       range: [0, 900]
@@ -60,7 +60,7 @@ steps:
       ylabel: forward force (N)
     note: The resultant closes the triangle, from the tail of the first force to the tip of the last.
   - math: F_{net} = \sqrt{800^2 + 600^2} = 1000\ \text{N}
-    note: The two forces are perpendicular, so the resultant is the hypotenuse of a right triangle — its magnitude follows from Pythagoras' theorem.
+    note: The two forces are perpendicular, so the resultant is the hypotenuse of a right triangle. Its magnitude follows from Pythagoras' theorem.
   - math: \theta = \tan^{-1}\left(\frac{600}{800}\right) = 36.9^\circ
     note: The direction follows from the tangent ratio, measured here from the forward direction.
 ```
@@ -83,13 +83,13 @@ questions:
         note: Measured from the paddling direction.
 ```
 
-Two forces at any angle reduce to a single net force this way. Where they happen to lie perpendicular, Pythagoras and the tangent ratio give it directly; the net force found either way is the one $F = ma$ will need once acceleration enters.
+Two forces at any angle reduce to a single net force this way. Where they are perpendicular, Pythagoras and the tangent ratio give it directly. Either way, the net force is the one $F = ma$ needs once acceleration enters.
 
 ---
 
 ## Components of a force
 
-A force can also be split apart, the reverse of adding: a single force at an angle becomes two forces, one along each of two perpendicular directions, that together would have exactly the same effect as the original one. The split uses the same ratios A2 used to resolve a launch velocity: the component along the reference direction is $F\cos\theta$, and the component perpendicular to it is $F\sin\theta$, where $\theta$ is the angle between the force and the reference direction.
+A force can also be split, the reverse of adding. A single force at an angle becomes two forces along two perpendicular directions. Together the two have the same effect as the original force. The split uses the same ratios A2 used for a launch velocity. The component along the reference direction is $F\cos\theta$. The component perpendicular to it is $F\sin\theta$. Here $\theta$ is the angle between the force and the reference direction.
 
 ```figure
 caption: Splitting a force into components
@@ -121,9 +121,9 @@ steps:
           arrow: true
           dashed: true
           label: vertical component
-    note: Drop the force onto each axis — the horizontal and vertical components are the legs of a right triangle with the force itself as the hypotenuse.
+    note: The horizontal and vertical components are the legs of a right triangle. The force is the hypotenuse.
   - math: F\cos 30^\circ = 200 \times \cos 30^\circ = 173\ \text{N}
-    note: The horizontal component uses cosine, because the angle is measured from the horizontal — the same rule A2 used to split a launch velocity into components.
+    note: The horizontal component uses cosine, because the angle is measured from the horizontal. This is the rule A2 used for a launch velocity.
   - math: F\sin 30^\circ = 200 \times \sin 30^\circ = 100\ \text{N}
     note: The vertical component uses sine, the remaining leg of the triangle.
 ```
@@ -145,15 +145,15 @@ questions:
         note: The vertical component.
 ```
 
-Splitting a force into components makes it possible to combine it with forces that already lie along an axis — a rope pulling at an angle, added to a friction force that acts only along the ground.
+Components let a force at an angle combine with forces that already lie along an axis. A rope pulling at an angle can then add to a friction force that acts only along the ground.
 
 ---
 
 ## Net force and $F = ma$
 
-Forces acting along the same line combine by addition alone: forces pushing the same way add, and a force pushing the opposite way subtracts. The result is the net force — the same vector sum as tip-to-tail addition, simplified because every force lies on one line. When the net force is zero, the forces are balanced and nothing about the object's motion changes; B2 studies that case. When the net force is not zero, the object accelerates. The resource sheet writes this as $F = ma$; because several forces are usually involved, this lesson writes the net force as $F_{net}$, so $F_{net} = ma$.
+Forces along the same line combine by addition alone. Forces pushing the same way add. A force pushing the opposite way subtracts. The result is the net force, the same vector sum as tip-to-tail addition, made simple because every force lies on one line. When the net force is zero, the forces are balanced and the object's motion does not change. B2 studies that case. When the net force is not zero, the object accelerates. The resource sheet writes this as $F = ma$. Several forces are usually involved, so this lesson writes the net force as $F_{net}$, and $F_{net} = ma$.
 
-A force diagram usually draws every force from the object itself, rather than tip to tail — the construction that finds the resultant is a separate step from the diagram of what is acting.
+A force diagram usually draws every force from the object itself, not tip to tail. The construction that finds the resultant is a separate step from the diagram of what acts.
 
 ```figure
 caption: Combining forces along one line
@@ -179,9 +179,9 @@ steps:
           to: [-400, 0]
           arrow: true
           label: 400 N resisting
-    note: The trailer's wheels resist the motion with $400\ \text{N}$, acting the opposite way — drawn from the same point, opposing forces are easy to compare.
+    note: The trailer's wheels resist the motion with $400\ \text{N}$, acting the opposite way. Drawn from the same point, opposing forces are easy to compare.
   - math: F_{net} = 2400 - 400 = 2000\ \text{N}
-    note: Forces acting along the same line combine by addition alone — the one opposing the motion subtracts.
+    note: Forces along the same line combine by addition alone. The one opposing the motion subtracts.
   - math: a = \frac{F_{net}}{m} = \frac{2000}{800} = 2.5\ \text{m s}^{-2}
     note: The net force accelerates the whole trailer, so the mass is the total being towed.
 ```
@@ -190,7 +190,7 @@ steps:
 caption: Two perpendicular forces, one acceleration
 steps:
   - math: F_{net} = \sqrt{3000^2 + 4000^2} = 5000\ \text{N}
-    note: Two tugboats tow a barge of mass $5000\ \text{kg}$. One pulls with $3000\ \text{N}$; the other, perpendicular to the first, pulls with $4000\ \text{N}$. The two forces act on the barge as a single resultant.
+    note: Two tugboats tow a barge of mass $5000\ \text{kg}$. One pulls with $3000\ \text{N}$. The other, perpendicular to the first, pulls with $4000\ \text{N}$. The two forces act on the barge as a single resultant.
   - math: a = \frac{F_{net}}{m} = \frac{5000}{5000} = 1.0\ \text{m s}^{-2}
 ```
 
@@ -208,7 +208,7 @@ questions:
     working:
       - math: F_{net} = F_{push} - F_{opposing} = 300 - 50 = 250\ \text{N}
       - math: a = \frac{F_{net}}{m} = \frac{250}{50} = 5.0\ \text{m s}^{-2}
-  - ask: Two ropes pull a canoe out of the water, perpendicular to each other — one along the sand with $50\ \text{N}$, the other up the bank with $120\ \text{N}$. The canoe and trailer have a combined mass of $65\ \text{kg}$. Calculate the acceleration.
+  - ask: Two ropes pull a canoe out of the water, perpendicular to each other. One pulls along the sand with $50\ \text{N}$, the other up the bank with $120\ \text{N}$. The canoe and trailer have a combined mass of $65\ \text{kg}$. Calculate the acceleration.
     grade: merit
     working:
       - math: F_{net} = \sqrt{F_1^2 + F_2^2} = \sqrt{50^2 + 120^2} = 130\ \text{N}
@@ -219,13 +219,13 @@ questions:
 
 ## Weight
 
-Every object near Earth's surface is pulled downward by gravity, with a force called weight: $F_w = mg$, where $g = 9.8\ \text{m s}^{-2}$ is given on every paper. Weight is a force, in newtons; mass is the amount of matter in the object, in kilograms — the two are proportional, not the same quantity, and a question that gives one is not giving the other.
+Gravity pulls every object near Earth's surface downward with a force called weight: $F_w = mg$, where $g = 9.8\ \text{m s}^{-2}$ is given on every paper. Weight is a force, in newtons. Mass is the amount of matter in the object, in kilograms. The two are proportional, not the same quantity. A question that gives one does not give the other.
 
 ```figure
 caption: Weight and mass
 steps:
   - math: F_w = mg = 12 \times 9.8 = 120\ \text{N}
-    note: Weight is the pull of gravity on a $12\ \text{kg}$ crate's mass. Mass is a property of the crate; weight is the force gravity exerts on that mass — a beam balance measures one, a spring scale the other.
+    note: Weight is the pull of gravity on a $12\ \text{kg}$ crate. Mass is a property of the crate. Weight is the force gravity exerts on that mass. A beam balance measures one, a spring scale the other.
   - graph:
       domain: [-100, 100]
       range: [-150, 150]
@@ -238,7 +238,7 @@ steps:
           to: [0, 120]
           arrow: true
           label: support force
-    note: While the crate sits on the table, the table pushes back with a support force. The two vertical forces are equal and opposite — the balance B2 studies in general.
+    note: While the crate sits on the table, the table pushes up with a support force. The two vertical forces are equal and opposite. B2 studies that balance in general.
 ```
 
 ```practice
@@ -254,24 +254,24 @@ questions:
     working:
       - math: F_w = mg \quad\Rightarrow\quad m = \frac{245}{9.8}
       - math: m = 25\ \text{kg}
-        note: Rearranged — weight is given, and mass is what the question wants, not the other way around.
+        note: Rearranged, because weight is given and mass is wanted.
 ```
 
-Weight is one more force to include whenever an object's forces are summed — often the only vertical one, balanced by a support force exactly as large while the object stays on its support.
+Include weight whenever you sum the forces on an object. It is often the only vertical force, and a support force of the same size balances it while the object rests on its support.
 
 ---
 
 ## Friction
 
-Friction is the force between two surfaces in contact that resists one sliding across the other, acting along the surface and opposing the direction of sliding — or the direction an object would slide, if it is not moving yet. Nothing on the resource sheet gives its size directly; friction is found the way any other unknown force is, by rearranging $F_{net} = ma$ once every other force and the acceleration are known.
+Friction is the force between two surfaces in contact that resists sliding. It acts along the surface and opposes the direction of sliding, or the direction the object would slide if it is not yet moving. Nothing on the resource sheet gives its size directly. Find friction the way you find any unknown force: rearrange $F_{net} = ma$ once every other force and the acceleration are known.
 
 ```figure
 caption: Friction from the net force
 steps:
   - math: F_{net} = ma = 25 \times 2.0 = 50\ \text{N}
-    note: A kayak of mass $25\ \text{kg}$ is towed up a boat ramp by a rope pulling with $150\ \text{N}$, and accelerates at $2.0\ \text{m s}^{-2}$. This is the net force needed to produce that acceleration — friction has not entered yet.
+    note: A rope pulls a kayak of mass $25\ \text{kg}$ up a boat ramp with $150\ \text{N}$, and the kayak accelerates at $2.0\ \text{m s}^{-2}$. This is the net force needed for that acceleration. Friction has not entered yet.
   - math: F_{net} = F - F_f \quad\Rightarrow\quad F_f = F - F_{net}
-    note: Friction is one more force in the sum, opposing the motion, so it subtracts from the tow force to leave the net force above.
+    note: Friction is one more force in the sum. It opposes the motion, so it subtracts from the tow force to leave the net force above.
   - math: F_f = 150 - 50 = 100\ \text{N}
 ```
 
@@ -281,7 +281,7 @@ questions:
   - ask: A crate slides to the right across a rough floor. State the direction friction acts on the crate.
     grade: achieved
     working:
-      - note: Friction opposes the sliding, so it acts to the left, opposite the direction the crate moves across the floor.
+      - note: Friction opposes the sliding, so it acts to the left, opposite to the crate's motion.
   - ask: A toboggan of mass $60\ \text{kg}$ is pulled by a rope with a force of $300\ \text{N}$ and accelerates at $3.0\ \text{m s}^{-2}$. Calculate the friction force acting on it.
     grade: merit
     working:
@@ -305,7 +305,7 @@ questions:
     working:
       - math: F_w = mg = 10 \times 9.8
       - math: F_w = 98\ \text{N}
-  - ask: Two tractors pull a stuck ute out of mud with ropes at right angles — one pulls with $900\ \text{N}$, the other with $1200\ \text{N}$. Calculate the magnitude of the resultant force.
+  - ask: Two tractors pull a stuck ute out of mud with ropes at right angles. One pulls with $900\ \text{N}$, the other with $1200\ \text{N}$. Calculate the magnitude of the resultant force.
     grade: achieved
     working:
       - math: F_{net} = \sqrt{F_1^2 + F_2^2}
@@ -336,30 +336,30 @@ questions:
       - math: a = \frac{F_{net}}{m} = \frac{mg}{m} = g
         note: The mass cancels, so every object has the same acceleration whatever it weighs.
       - note: Both stones accelerate at $g$ from the same height, so they land at the same time.
-  - ask: Two people pull a dinghy out of the water using ropes at right angles — one pulls with $100\ \text{N}$ along the sand, the other with $240\ \text{N}$ up the bank. The dinghy and trailer have a combined mass of $130\ \text{kg}$. Calculate the dinghy's acceleration.
+  - ask: Two people pull a dinghy out of the water with ropes at right angles. One pulls with $100\ \text{N}$ along the sand, the other with $240\ \text{N}$ up the bank. The dinghy and trailer have a combined mass of $130\ \text{kg}$. Calculate the dinghy's acceleration.
     grade: merit
     working:
       - math: F_{net} = \sqrt{F_1^2 + F_2^2} = \sqrt{100^2 + 240^2}
-        note: The two pulls are perpendicular, so the resultant follows from Pythagoras' theorem before the acceleration can be found.
+        note: The two pulls are perpendicular, so Pythagoras' theorem gives the resultant. The acceleration needs it first.
       - math: F_{net} = 260\ \text{N}
       - math: a = \frac{F_{net}}{m} = \frac{260}{130} = 2.0\ \text{m s}^{-2}
   - ask: A lift cage of mass $900\ \text{kg}$ accelerates upward at $1.2\ \text{m s}^{-2}$. Calculate the tension in the supporting cable.
     grade: excellence
     working:
       - math: F_w = mg = 900 \times 9.8 = 8820\ \text{N}
-        note: The weight has to be found before the tension can be, since both act on the cage.
+        note: Find the weight first. Both the weight and the tension act on the cage.
       - math: F_{net} = ma = 900 \times 1.2 = 1080\ \text{N}
       - math: F_{net} = F_T - F_w \quad\Rightarrow\quad F_T = F_{net} + F_w
-        note: The tension acts upward and the weight downward, so the tension must supply both the net force and enough to balance the weight.
+        note: The tension acts upward and the weight downward. The tension must supply the net force and also balance the weight.
       - math: F_T = 1080 + 8820 = 9900\ \text{N}
   - ask: A jet ski of mass $300\ \text{kg}$ starts from rest. Its engine provides a driving force of $900\ \text{N}$ against water resistance of $300\ \text{N}$. Calculate the distance it travels in the first $6.0\ \text{s}$.
     grade: excellence
     working:
       - math: F_{net} = F_{drive} - F_{water} = 900 - 300 = 600\ \text{N}
       - math: a = \frac{F_{net}}{m} = \frac{600}{300} = 2.0\ \text{m s}^{-2}
-        note: The acceleration found from the net force is what A1's equations of motion need next.
+        note: A1's equations of motion need this acceleration next.
       - math: d = v_it + \frac{1}{2}at^2 = 0 + \frac{1}{2} \times 2.0 \times 6.0^2
-        note: Starting from rest, and the time given directly, so this is the equation that omits final velocity.
+        note: The jet ski starts from rest and the time is given, so use the equation that omits final velocity.
       - math: d = 36\ \text{m}
 ```
 
@@ -367,6 +367,6 @@ questions:
 
 ## Summary
 
-Any group of forces acting on one object reduces to a single net force, $F_{net}$: tip to tail in general, by Pythagoras and the tangent ratio when two are perpendicular, and by addition and subtraction alone when they share a line. A force splits into components the same way a velocity does, $F\cos\theta$ and $F\sin\theta$, which is how a force at an angle joins forces already lying along an axis. $F_{net} = ma$ turns that net force into an acceleration — the resource sheet's $F = ma$, with the sum made explicit. Weight, $F_w = mg$, and friction, opposing whichever way an object slides, are two forces nearly every diagram needs, alongside whatever pushes or pulls the object on purpose.
+Any group of forces on one object reduces to a single net force $F_{net}$. Add them tip to tail in general, by Pythagoras and the tangent ratio when two are perpendicular, and by addition and subtraction alone when they share a line. A force splits into components $F\cos\theta$ and $F\sin\theta$ the same way a velocity does. That is how a force at an angle joins forces that already lie along an axis. $F_{net} = ma$ turns the net force into an acceleration. It is the resource sheet's $F = ma$ with the sum made explicit. Weight, $F_w = mg$, and friction, which opposes sliding, appear in nearly every diagram, alongside whatever pushes or pulls the object on purpose.
 
-Where the net force works out to zero, nothing here changes — B2 studies that balance directly, for forces and for the torques they exert about a pivot. Where it does not, the acceleration found from $F_{net} = ma$ is exactly the acceleration A1's four equations use — the same quantity, arrived at from force rather than given outright.
+Where the net force is zero, nothing here changes. B2 studies that balance directly, for forces and for the torques they exert about a pivot. Where the net force is not zero, the acceleration from $F_{net} = ma$ is the acceleration A1's four equations use. It is the same quantity, found from force instead of given.

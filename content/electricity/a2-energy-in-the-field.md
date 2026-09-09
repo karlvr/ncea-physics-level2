@@ -2,15 +2,15 @@
 
 ---
 
-A1 gave the field between charged plates a strength, $E = \dfrac{V}{d}$, and a force on a charge crossing it, $F = Eq$. A force acting through a distance does work, and the field does work on every charge that moves through it — energy transferred from the field to the charge, or from the charge back into the field, depending on which way it moves against the force.
+A1 gave the field between charged plates a strength, $E = \dfrac{V}{d}$, and a force on a charge inside it, $F = Eq$. A force acting through a distance does work. The field does work on every charge that moves through it. Energy transfers from the field to the charge, or from the charge back into the field, depending on which way the charge moves against the force.
 
-That transfer has its own equation, $\Delta E_p = Eqd$, and the voltage already used to find the field's strength is the same quantity read a different way: energy transferred per unit charge. Read forwards, from rest, the field becomes an accelerator — the potential energy a charge loses crossing the plates becomes the kinetic energy it arrives with, and finding that final speed is a calculation the standard returns to every year.
+That transfer has its own equation, $\Delta E_p = Eqd$. The voltage used to find the field's strength is the same quantity read a different way: energy transferred per unit charge. A charge released from rest makes the field an accelerator. The potential energy the charge loses crossing the plates becomes the kinetic energy it arrives with. The standard sets that final speed as a calculation every year.
 
 ---
 
 ## Work done crossing the field
 
-A constant force does work $W = Fd$ when it acts through a distance $d$ — mechanics' own definition, unchanged here. Substituting the field's force on a charge, $F = Eq$, gives the energy transferred moving a charge a distance $d$ along the field: its change in electric potential energy, $\Delta E_p = Eqd$. The resource sheet carries $\Delta E_p = Eqd$ ready made, so a question can quote it. The derivation says which distance $d$ measures.
+A constant force does work $W = Fd$ when it acts through a distance $d$. This is the definition from mechanics, unchanged. Substitute the field's force on a charge, $F = Eq$. The energy transferred when a charge moves a distance $d$ along the field is its change in electric potential energy, $\Delta E_p = Eqd$. The resource sheet carries $\Delta E_p = Eqd$, so a question can quote it. The derivation says which distance $d$ measures.
 
 ```figure
 caption: A charge crossing the field
@@ -25,9 +25,9 @@ steps:
     note: A charge of $4.0 \times 10^{-6}\ \text{C}$ crossing a field of $2.0 \times 10^{3}\ \text{V m}^{-1}$ over $0.030\ \text{m}$.
 ```
 
-Whether that energy is gained or lost depends on which way the charge moves against the force. Moving with the force — in the direction it already pushes the charge — needs no outside push at all: the field does work on the charge, and its potential energy converts into motion. Moving against the force takes outside work to push the charge the other way, storing that energy as potential energy instead. The charge is substituted into $\Delta E_p = Eqd$ as a magnitude; its sign already decided the force's direction in A1, and does not decide the sign of the energy change a second time — the direction of the movement does that.
+Whether that energy is gained or lost depends on which way the charge moves against the force. Moving with the force needs no outside push. The field does work on the charge, and its potential energy becomes motion. Moving against the force takes outside work, which is stored as potential energy. Substitute the charge into $\Delta E_p = Eqd$ as a magnitude. Its sign decided the direction of the force in A1. The direction of the movement, not the sign of the charge, decides the sign of the energy change.
 
-The distance $d$ is measured along the field, not along whatever path the charge actually takes. A charge that moves parallel to the plates, the same distance from each of them throughout, has not moved along the field at all: $d = 0$, so $\Delta E_p = 0$, however far it travels sideways.
+The distance $d$ is measured along the field, not along the path the charge takes. A charge that moves parallel to the plates, the same distance from each throughout, has not moved along the field. Then $d = 0$, so $\Delta E_p = 0$, however far it travels sideways.
 
 ```practice
 caption: work done crossing the field
@@ -63,7 +63,7 @@ questions:
 
 ## Voltage as energy per charge
 
-The voltage across the plates was already used in A1 to find the field's strength, $E = \dfrac{V}{d}$, without saying what a voltage is beyond that. A voltage is a ratio: the energy transferred per unit charge, $V = \dfrac{\Delta E}{q}$. Rearranged, that gives the energy a charge $q$ transfers crossing a voltage $V$. The field relationships of A1 reach the same place, with the distance and the field strength cancelling out.
+A1 used the voltage across the plates to find the field's strength, $E = \dfrac{V}{d}$, without saying what a voltage is. A voltage is a ratio: the energy transferred per unit charge, $V = \dfrac{\Delta E}{q}$. Rearranged, that gives the energy a charge $q$ transfers when it crosses a voltage $V$. The field relationships of A1 reach the same result, with the distance and the field strength cancelling.
 
 ```figure
 caption: Voltage as a shortcut
@@ -73,10 +73,10 @@ steps:
   - math: \Delta E_p = Eqd \qquad E = \dfrac{V}{d}
     note: The field relationship from A1, alongside this lesson's work done.
   - math: \Delta E_p = \dfrac{V}{d} \cdot qd = qV
-    note: The distance cancels — the energy transferred depends on the voltage crossed, not on how far apart the plates are.
+    note: The distance cancels. The energy transferred depends on the voltage crossed, not on how far apart the plates are.
 ```
 
-A charge crossing the full voltage across the plates gains or loses that much energy, whether or not the plate separation is known. That shortcut only works because $E$, $E_p$ and $V$ stay three different quantities, each with its own unit, however close together they sit on the page.
+A charge that crosses the full voltage across the plates gains or loses that much energy, whether or not the plate separation is known. $E$, $E_p$ and $V$ are three different quantities, each with its own unit, however similar they look on the page.
 
 ```figure
 caption: Three quantities, three symbols
@@ -87,7 +87,7 @@ steps:
       \textsf{field strength} & \textsf{potential energy} & \textsf{voltage} \\[2pt]
       \text{V m}^{-1} & \text{J} & \text{V}
       \end{array}
-    note: Three different quantities with similar symbols — the units tell them apart.
+    note: Three different quantities with similar symbols. The units tell them apart.
 ```
 
 ```practice
@@ -119,7 +119,7 @@ questions:
 
 ## The field as an accelerator
 
-A charge released from rest, free to move only under the force the field puts on it, moves in the direction of that force — there is nothing else to move it any other way. All the electric potential energy it loses becomes kinetic energy, $\Delta E_p = E_k$. Combined with $E_k = \dfrac{1}{2}mv^2$, this finds the speed the charge reaches by the time it crosses the field: an electron gun, in the standard's own shape, using the resource sheet's charge and mass of the electron. Weight acts on an electron too, but a charge this light feels an electric force many orders of magnitude larger, so the questions that set this calculation say to ignore it.
+A charge released from rest, with only the field's force on it, moves in the direction of that force. All the electric potential energy it loses becomes kinetic energy, $\Delta E_p = E_k$. With $E_k = \dfrac{1}{2}mv^2$, this gives the speed the charge reaches when it has crossed the field. The standard sets this as an electron gun, with the resource sheet's charge and mass of the electron. Weight acts on an electron too, but the electric force on it is many orders of magnitude larger, so the questions say to ignore weight.
 
 ```figure
 caption: The electron gun
@@ -129,7 +129,7 @@ steps:
   - math: \Delta E_p = 1.60\times10^{-19} \times 800 = 1.28\times10^{-16}\ \text{J}
     note: The resource sheet's charge of the electron, substituted as a magnitude.
   - math: E_k = \Delta E_p = 1.28\times10^{-16}\ \text{J}
-    note: Starting from rest, with nothing else acting on the electron between the plates, all of this becomes kinetic energy.
+    note: The electron starts from rest, with nothing else acting on it between the plates, so all of this becomes kinetic energy.
   - math: \dfrac{1}{2}mv^2 = 1.28\times10^{-16}
     note: The resource sheet's mass of the electron, $9.11\times10^{-31}\ \text{kg}$, substituted next.
   - math: v^2 = \dfrac{2 \times 1.28\times10^{-16}}{9.11\times10^{-31}} = 2.81\times10^{14}
@@ -159,7 +159,7 @@ questions:
     grade: merit
     working:
       - math: E_k = \dfrac{1}{2}mv^2 = \dfrac{1}{2} \times 9.11\times10^{-31} \times (1.2\times10^{7})^2 = 6.56\times10^{-17}\ \text{J}
-        note: The speed gives the kinetic energy, and starting from rest that is also the energy the electron gained.
+        note: The speed gives the kinetic energy. From rest, that is also the energy the electron gained.
       - math: V = \dfrac{\Delta E}{q}
       - math: V = \dfrac{6.56\times10^{-17}}{1.60\times10^{-19}} = 410\ \text{V}
 ```
@@ -208,7 +208,7 @@ questions:
     from: "2024"
     working:
       - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad \Delta E_p = qV
-        note: Released at the negative plate, the electron crosses the full voltage across the plates — the separation is given, but the energy does not need it.
+        note: Released at the negative plate, the electron crosses the full voltage across the plates. The separation is given, but the energy does not need it.
       - math: \Delta E_p = 1.60\times10^{-19} \times 500 = 8.0\times10^{-17}\ \text{J}
       - math: E_k = \Delta E_p = 8.0\times10^{-17}\ \text{J}
       - math: E_k = \dfrac{1}{2}mv^2 \quad\Rightarrow\quad v = \sqrt{\dfrac{2E_k}{m}}
@@ -230,8 +230,8 @@ questions:
 
 ## Summary
 
-Moving a charge through a field transfers energy, $\Delta E_p = Eqd$, and a voltage is that transfer read per unit charge, $V = \dfrac{\Delta E}{q}$ — so $\Delta E_p = qV$ whenever the voltage crossed is already known, without needing the field strength or the plate separation. Which way the energy moves depends on the charge's direction against the force on it: with the force, potential energy releases into motion; against it, work stores potential energy instead.
+Moving a charge through a field transfers energy, $\Delta E_p = Eqd$. A voltage is that transfer per unit charge, $V = \dfrac{\Delta E}{q}$. So $\Delta E_p = qV$ whenever the voltage crossed is known, without the field strength or the plate separation. Which way the energy moves depends on the charge's direction against the force on it. With the force, potential energy becomes motion. Against it, work stores potential energy.
 
-A charge released from rest and free to move under the field's force alone converts everything it loses in potential energy into kinetic energy, $\Delta E_p = E_k$ — the electron gun, and the calculation the standard sets on it every year.
+A charge released from rest under the field's force alone converts all the potential energy it loses into kinetic energy, $\Delta E_p = E_k$. This is the electron gun, and the standard sets the calculation every year.
 
-Module B picks up voltage again, this time across the components of a circuit rather than across a field, and finds it obeys the same definition: energy transferred per charge, wherever the charge crosses it.
+Module B uses voltage again, across the components of a circuit instead of across a field. It obeys the same definition: energy transferred per charge, wherever the charge crosses it.

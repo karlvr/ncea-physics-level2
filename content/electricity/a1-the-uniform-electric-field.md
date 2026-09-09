@@ -2,15 +2,15 @@
 
 ---
 
-Mechanics builds its forces from contact and from weight: a push, a pull, a spring's stretch, $F_w = mg$ pulling everything straight down. Electricity adds a force with nothing touching at all — a charge sitting inside a field feels a push simply because the field is there. The simplest field the standard sets is the one between two parallel charged plates, uniform between them, and this lesson works out what that field is worth and what it does to a charge sitting inside it.
+Mechanics builds its forces from contact and from weight: a push, a pull, a spring's stretch, $F_w = mg$ pulling everything down. Electricity adds a force with nothing touching. A charge inside a field feels a push because the field is there. The simplest field the standard sets is the one between two parallel charged plates, uniform between them. This lesson finds the strength of that field and what it does to a charge inside it.
 
-The two relationships come straight off the resource sheet: $E = \dfrac{V}{d}$ for the field itself, $F = Eq$ for the push it gives a charge. The lesson ends by bringing a force back from mechanics to combine with them: a charged drop, held motionless between the plates because the electric force pushing it one way exactly balances its weight pulling the other.
+The two relationships come from the resource sheet: $E = \dfrac{V}{d}$ for the field, and $F = Eq$ for the push it gives a charge. The lesson ends with a force from mechanics: a charged drop held still between the plates, because the electric force pushing it one way balances its weight pulling the other.
 
 ---
 
 ## The field between the plates
 
-Connect two flat, parallel plates to a cell or a power supply and one becomes positively charged, the other negatively charged by exactly the same amount. Between them a field appears — a region where any charge placed there feels a force, whether or not a charge actually happens to be there. The field points from the positive plate to the negative plate, and it is uniform: the same size and the same direction at every point between the plates.
+Connect two flat, parallel plates to a cell or a power supply. One becomes positively charged, and the other negatively charged by the same amount. A field appears between them: a region where any charge placed there feels a force, whether or not a charge is there. The field points from the positive plate to the negative plate. It is uniform: the same size and the same direction at every point between the plates.
 
 ```figure
 caption: The field between two plates
@@ -48,9 +48,9 @@ steps:
     note: The field between the plates is drawn as evenly spaced parallel lines, pointing from the positive plate to the negative plate.
 ```
 
-A field line drawn this way carries two pieces of information at once: its direction shows the direction of the force a positive charge would feel there, and the even spacing shows the field is the same strength everywhere between the plates. Only very close to the edges of the plates does the field weaken and curve outward; everywhere well inside them it keeps this same straight, even pattern, and the standard's questions treat it as uniform throughout.
+A field line carries two pieces of information. Its direction shows the direction of the force a positive charge would feel there. The even spacing shows the field has the same strength everywhere between the plates. Only very close to the edges of the plates does the field weaken and curve outward. Well inside them it keeps the same straight, even pattern, and the standard's questions treat it as uniform throughout.
 
-That fixed, unchanging direction is what makes a single number enough to describe the whole field, rather than a different number at every point.
+Because the direction and strength do not change, a single number describes the whole field.
 
 ```practice
 caption: field direction
@@ -88,7 +88,7 @@ questions:
 
 ## Field strength
 
-Field strength $E$ says how strong the field is between the plates, and it depends on only two things: the voltage $V$ across them, set by the supply they are connected to, and the distance $d$ separating them.
+Field strength $E$ says how strong the field is between the plates. It depends on two things: the voltage $V$ across them, set by the supply, and the distance $d$ between them.
 
 ```figure
 caption: Finding the field strength
@@ -100,9 +100,9 @@ steps:
   - math: E = 300\ \text{V m}^{-1}
 ```
 
-Doubling the voltage doubles the field; doubling the separation halves it for the same voltage, because the same potential difference is now spread over twice the distance. Field strength carries the unit $\text{V m}^{-1}$; because $F = Eq$ gives the same quantity as force per charge, $\text{N C}^{-1}$ describes it equally, and either satisfies the examiner.
+Doubling the voltage doubles the field. Doubling the separation halves the field for the same voltage, because the same voltage is spread over twice the distance. Field strength has the unit $\text{V m}^{-1}$. Because $F = Eq$ gives the same quantity as force per charge, $\text{N C}^{-1}$ is also correct, and the examiner accepts either.
 
-Field strength is a single number, and the force on any charge placed inside the field is read from it.
+Field strength is a single number. The force on any charge inside the field comes from it.
 
 ```practice
 caption: field strength
@@ -132,7 +132,7 @@ questions:
 
 ## Force on a charge
 
-A charge $q$ placed anywhere inside the field feels a force $F = Eq$ — the same relationship for every charge, because the field itself is uniform. A larger charge feels a proportionally larger force, and a charge placed nearer one plate than the other feels exactly the same force as one placed in the middle, because the field does not change across the gap.
+A charge $q$ anywhere inside the field feels a force $F = Eq$. The relationship is the same for every charge, because the field is uniform. A larger charge feels a proportionally larger force. A charge near one plate feels the same force as one in the middle, because the field does not change across the gap.
 
 ```figure
 caption: Finding the force on a charge
@@ -144,9 +144,9 @@ steps:
   - math: F = 1.2 \times 10^{-3}\ \text{N}
 ```
 
-The direction depends on the sign of the charge, not on the field alone. A positive charge feels a force in the same direction as the field — from the positive plate towards the negative one. A negative charge feels the reverse: a force back towards the positive plate, against the field's own direction. An object with no charge feels no force at all, however strong the field: $F = Eq$ with $q = 0$ is zero. The 2025 report's Not Achieved list includes candidates who *stated that an object with no charge experienced an electrostatic force when in a uniform electric field*.
+The direction depends on the sign of the charge, not on the field alone. A positive charge feels a force in the direction of the field, from the positive plate toward the negative one. A negative charge feels the reverse: a force toward the positive plate, against the field. An object with no charge feels no force, however strong the field. $F = Eq$ with $q = 0$ is zero. The 2025 report's Not Achieved list includes candidates who *stated that an object with no charge experienced an electrostatic force when in a uniform electric field*.
 
-Field strength and force on a charge answer two separate questions — what the field is, and what it does to something placed inside it — and a problem that gives only a voltage and a charge is really asking both in sequence.
+Field strength and force on a charge answer two separate questions: what the field is, and what it does to a charge inside it. A problem that gives only a voltage and a charge asks both in sequence.
 
 ```practice
 caption: force on a charge
@@ -164,12 +164,12 @@ questions:
   - ask: A speck of dust carrying no charge drifts between the plates. State the electric force on it, and explain.
     grade: achieved
     working:
-      - note: Zero — $F = Eq$, and with $q = 0$ the field has nothing to push on, however strong it is.
+      - note: Zero. $F = Eq$, and with $q = 0$ the field has nothing to push on, however strong it is.
   - ask: Two plates $0.40\ \text{m}$ apart are connected to a $120\ \text{V}$ supply. Calculate the force on a charge of $5.0 \times 10^{-9}\ \text{C}$ placed between them.
     grade: merit
     working:
       - math: E = \dfrac{V}{d} = \dfrac{120}{0.40}
-        note: Field strength first — the force depends on the field, not directly on the voltage.
+        note: Field strength first. The force depends on the field, not directly on the voltage.
       - math: E = 300\ \text{V m}^{-1}
       - math: F = Eq = 300 \times 5.0 \times 10^{-9}
       - math: F = 1500 \times 10^{-9}
@@ -180,7 +180,7 @@ questions:
 
 ## Balancing the electric force and weight
 
-A charge inside the field also has weight, $F_w = mg$, acting straight down regardless of the field. Ordinarily the two forces add to whatever else is acting on the charge, but for the right combination of voltage, charge and mass, the electric force can be made to exactly cancel the weight, and the charge hangs motionless in the field. This is the shape behind Millikan's oil-drop experiment, which used exactly this balance to measure the charge on a single electron.
+A charge inside the field also has weight, $F_w = mg$, acting straight down whatever the field does. For the right combination of voltage, charge and mass, the electric force cancels the weight exactly, and the charge hangs still in the field. Millikan's oil-drop experiment used this balance to measure the charge on a single electron.
 
 ```figure
 caption: The two forces on a stationary drop
@@ -204,11 +204,11 @@ steps:
     note: Stationary, so the two forces are equal in size and opposite in direction.
 ```
 
-Millikan's drops picked up a negative charge from friction as they were sprayed into the space between the plates. For the electric force on a negative charge to point upward, against its weight, the field itself has to point downward — the arrangement drawn earlier, with the upper plate positive.
+Millikan's drops picked up a negative charge from friction as they were sprayed between the plates. For the electric force on a negative charge to point upward, against its weight, the field must point downward. That is the arrangement drawn earlier, with the upper plate positive.
 
-A drop that stays motionless has a net force of zero, which is mechanics' own condition for equilibrium. Only two forces act on the drop, so the two are equal in size and opposite in direction: the electric force $Eq$ upward against the weight $mg$ downward.
+A drop that stays still has a net force of zero, which is the condition for equilibrium in mechanics. Only two forces act on the drop, so the two are equal in size and opposite in direction: the electric force $Eq$ upward, and the weight $mg$ downward.
 
-$Eq = mg$ appears on no resource sheet. It exists only where this lesson's electric force meets mechanics' weight, and the sheet carries neither $F_w = mg$ nor the value of $g$ — the question supplies $g = 9.8\ \text{m s}^{-2}$ instead. Because the electric force also depends on the voltage through $E = \dfrac{V}{d}$, all three relationships this lesson has built combine into one equation.
+$Eq = mg$ is on no resource sheet. It exists only where this lesson's electric force meets weight from mechanics. The sheet carries neither $F_w = mg$ nor the value of $g$. The question supplies $g = 9.8\ \text{m s}^{-2}$. The electric force also depends on the voltage through $E = \dfrac{V}{d}$, so all three relationships in this lesson combine into one equation.
 
 ```figure
 caption: Finding the voltage that holds a drop stationary
@@ -222,13 +222,13 @@ steps:
   - math: \dfrac{V}{d}q = mg
     note: Field strength is voltage over separation, so the voltage carries the size of the electric force.
   - math: V = \dfrac{mgd}{q}
-    note: Rearranged for the voltage, the quantity the plates' supply actually sets.
+    note: Rearranged for the voltage, the quantity the supply sets.
   - math: V = \dfrac{5.0 \times 10^{-15}\ \text{kg} \times 9.8\ \text{m s}^{-2} \times 2.0 \times 10^{-3}\ \text{m}}{7.0 \times 10^{-19}\ \text{C}}
   - math: V = 14 \times 10^{1}
   - math: V = 1.4 \times 10^{2}\ \text{V}
 ```
 
-Whichever quantity a question asks for — the voltage needed, the charge on the drop, its mass — the method is the same: state the balance, substitute the field strength, and solve for the one unknown. The balance answers what keeps the drop still, not what happens once it starts to move.
+The method is the same whichever quantity a question asks for: the voltage, the charge on the drop, or its mass. State the balance, substitute the field strength, and solve for the one unknown. The balance says what keeps the drop still, not what happens once it moves.
 
 ```practice
 caption: balancing the forces
@@ -244,7 +244,7 @@ questions:
     grade: merit
     working:
       - note: The drop is stationary, so its velocity does not change and the net force on it is zero.
-      - note: Only two forces act on the drop — the electric force from the field, and its weight.
+      - note: Only two forces act on the drop, the electric force from the field and its weight.
       - note: Two forces sum to zero only when they are equal in size and opposite in direction, so the electric force equals the weight.
   - ask: A charged drop of mass $8.0 \times 10^{-15}\ \text{kg}$ carries a charge of magnitude $1.4 \times 10^{-18}\ \text{C}$ and is held stationary between two plates $5.0\ \text{mm}$ apart. Calculate the voltage across the plates.
     grade: merit
@@ -252,7 +252,7 @@ questions:
       - math: '\begin{gathered} m = 8.0 \times 10^{-15}\ \text{kg} \qquad q = 1.4 \times 10^{-18}\ \text{C} \\[4pt] d = 5.0\ \text{mm} = 5.0 \times 10^{-3}\ \text{m} \end{gathered}'
         note: The separation is given in millimetres. The relationships work in metres.
       - math: F_w = mg = 8.0 \times 10^{-15} \times 9.8 = 78.4 \times 10^{-15}
-        note: The weight the electric force has to match.
+        note: The weight the electric force must match.
       - math: F_w = 7.84 \times 10^{-14}\ \text{N}
       - math: F = Eq \quad\Rightarrow\quad E = \dfrac{F_w}{q}
         note: The balance makes the electric force equal the weight, so the weight gives the field strength.
@@ -279,7 +279,7 @@ questions:
     grade: achieved
     working:
       - math: F = Eq = 2.0 \times 10^5 \times 3.2 \times 10^{-19}
-        note: The magnitude of the charge gives the size of the force; the sign decides only its direction.
+        note: The magnitude of the charge gives the size of the force. The sign decides only its direction.
       - math: F = 6.4 \times 10^{-14}\ \text{N}
       - note: The direction is from right to left, opposite the field, because the charge is negative.
   - ask: Two parallel plates $3.0\ \text{cm}$ apart are connected across a $9.0\ \text{V}$ supply. Show that the electric field strength between them is $300\ \text{V m}^{-1}$.
@@ -297,7 +297,7 @@ questions:
       - math: '\begin{gathered} F = 6.00 \times 10^{-4}\ \text{N} \qquad q = 3.00 \times 10^{-10}\ \text{C} \\[4pt] d = 2.00\ \text{mm} = 2.00 \times 10^{-3}\ \text{m} \end{gathered}'
         note: The separation is given in millimetres. The relationships work in metres.
       - math: F = Eq \quad\Rightarrow\quad E = \dfrac{F}{q}
-        note: The field strength found from the force, before the voltage that produces it.
+        note: Find the field strength from the force, then the voltage that produces it.
       - math: E = \dfrac{6.00 \times 10^{-4}}{3.00 \times 10^{-10}}
       - math: E = 2.00 \times 10^6\ \text{V m}^{-1}
       - math: E = \dfrac{V}{d} \quad\Rightarrow\quad V = Ed
@@ -332,7 +332,7 @@ questions:
       - math: E = 400 \times 10^{2}
       - math: E = 4.0 \times 10^4\ \text{V m}^{-1}
       - math: q = \dfrac{mg}{E} = \dfrac{1.96 \times 10^{-15} \times 9.8}{4.0 \times 10^4}
-        note: The charge has to be found before the number of electrons can be.
+        note: Find the charge first, then the number of electrons.
       - math: q = 4.8 \times 10^{-19}\ \text{C}
       - math: n = \dfrac{q}{e} = \dfrac{4.8 \times 10^{-19}}{1.60 \times 10^{-19}}
       - math: n = 3
@@ -340,7 +340,7 @@ questions:
     grade: excellence
     working:
       - math: q = ne = 50 \times 1.60 \times 10^{-19}
-        note: The charge has to be found before the separation that balances it can be.
+        note: Find the charge first, then the separation that balances it.
       - math: q = 80 \times 10^{-19}
       - math: q = 8.0 \times 10^{-18}\ \text{C}
       - math: E = \dfrac{mg}{q} = \dfrac{2.0 \times 10^{-13} \times 9.8}{8.0 \times 10^{-18}}
@@ -354,8 +354,8 @@ questions:
 
 ## Summary
 
-Two parallel plates set up a field that is uniform between them — the same size and the same direction everywhere, from the positive plate to the negative plate — so one number, the field strength $E = \dfrac{V}{d}$, describes it throughout. That field pushes on any charge placed inside it, $F = Eq$, in the field's own direction for a positive charge and against it for a negative one.
+Two parallel plates set up a field that is uniform between them: the same size and the same direction everywhere, from the positive plate to the negative plate. One number, the field strength $E = \dfrac{V}{d}$, describes it throughout. The field pushes on any charge inside it, $F = Eq$, in the direction of the field for a positive charge and against it for a negative one.
 
-A charge's weight never goes away, and where the electric force is made to equal it, $Eq = mg$, the charge hangs still — a balance built from this lesson's field and mechanics' weight, not read off a resource sheet, and Millikan's own method for measuring the electron's charge.
+A charge's weight never goes away. Where the electric force equals it, $Eq = mg$, the charge hangs still. This balance combines the field from this lesson with weight from mechanics, and is not on the resource sheet. It was Millikan's method for measuring the electron's charge.
 
-The next lesson asks what the field costs or gives back when a charge is allowed to move through it instead of being held still: energy, not force, from the same field.
+The next lesson asks what energy a charge gains or loses when it moves through the field instead of being held still.
