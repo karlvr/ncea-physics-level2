@@ -74,19 +74,19 @@ questions:
   - ask: A $0.42\ \text{kg}$ rugby ball travelling at $18\ \text{m s}^{-1}$ is caught by a player who holds it still. Calculate the change in momentum of the ball.
     grade: achieved
     working:
-      - math: \Delta p = m v_f - m v_i
+      - math: p = mv \quad\Rightarrow\quad \Delta p = mv_f - mv_i
       - math: \Delta p = 0.42 \times 0 - 0.42 \times 18 = -7.6\ \text{kg m s}^{-1}
         note: Negative, since the ball loses all its momentum in the positive direction.
   - ask: A $0.16\ \text{kg}$ hockey ball travelling at $20\ \text{m s}^{-1}$ rebounds off a goalkeeper's pad at $15\ \text{m s}^{-1}$ in the opposite direction. Calculate the change in momentum of the ball.
     grade: merit
     working:
-      - math: \Delta p = m v_f - m v_i
+      - math: p = mv \quad\Rightarrow\quad \Delta p = mv_f - mv_i
       - math: \Delta p = 0.16 \times (-15) - 0.16 \times 20 = -5.6\ \text{kg m s}^{-1}
         note: The rebound velocity is negative, since it is opposite to the ball's original direction.
   - ask: A $0.16\ \text{kg}$ cricket ball is bowled at $20\ \text{m s}^{-1}$ toward the batter, taken as the negative direction, and is hit back down the pitch at $25\ \text{m s}^{-1}$. Calculate the change in momentum of the ball.
     grade: merit
     working:
-      - math: \Delta p = m v_f - m v_i
+      - math: p = mv \quad\Rightarrow\quad \Delta p = mv_f - mv_i
       - math: \Delta p = 0.16 \times 25 - 0.16 \times (-20) = 7.2\ \text{kg m s}^{-1}
         note: Subtracting the negative incoming velocity adds to the change rather than reducing it.
 ```
@@ -115,7 +115,7 @@ $F\Delta t$ is called impulse: the change in momentum a force produces by acting
 ```figure
 caption: Force from momentum change and time
 steps:
-  - math: \Delta p = F \Delta t
+  - math: \Delta p = F\Delta t
   - math: 3.5 = F \times 5.0\times 10^{-4}
     note: A golf club changes the ball's momentum by $3.5\ \text{kg m s}^{-1}$ in the $5.0\times 10^{-4}\ \text{s}$ it is in contact with the ball.
   - math: F = 7.0\times 10^3\ \text{N}
@@ -140,7 +140,7 @@ questions:
   - ask: A $0.058\ \text{kg}$ tennis ball travelling at $22\ \text{m s}^{-1}$ is returned in the opposite direction at $18\ \text{m s}^{-1}$ by a racquet, in a contact time of $5.0\times 10^{-3}\ \text{s}$. Calculate the average force the racquet applies to the ball.
     grade: merit
     working:
-      - math: \Delta p = m v_f - m v_i
+      - math: p = mv \quad\Rightarrow\quad \Delta p = mv_f - mv_i
       - math: \Delta p = 0.058 \times 18 - 0.058 \times (-22) = 2.3\ \text{kg m s}^{-1}
         note: The incoming direction is taken as negative, so the return trip adds to the change instead of cancelling it.
       - math: F = \dfrac{\Delta p}{\Delta t} = \dfrac{2.3}{5.0\times 10^{-3}} = 4.6\times 10^2\ \text{N}
@@ -207,7 +207,7 @@ questions:
   - ask: A $900\ \text{kg}$ car crashes into a rigid wall, its momentum changing by $1.8\times 10^4\ \text{kg m s}^{-1}$ over $0.040\ \text{s}$. Calculate the average force on the car.
     grade: achieved
     working:
-      - math: F = \dfrac{\Delta p}{\Delta t}
+      - math: \Delta p = F\Delta t \quad\Rightarrow\quad F = \dfrac{\Delta p}{\Delta t}
       - math: F = \dfrac{1.8\times 10^4}{0.040} = 4.5\times 10^5\ \text{N}
   - ask: The same car instead has a crumple zone, which extends the collision to $0.25\ \text{s}$ for the same change in momentum. Calculate the average force this time, and state what the comparison with the rigid wall shows.
     grade: merit
@@ -237,7 +237,7 @@ questions:
   - ask: Returning a smash, a $0.0050\ \text{kg}$ badminton shuttle travelling at $60\ \text{m s}^{-1}$ is stopped dead by the back curtain of the court. Calculate the change in momentum of the shuttle.
     grade: achieved
     working:
-      - math: \Delta p = m v_f - m v_i
+      - math: p = mv \quad\Rightarrow\quad \Delta p = mv_f - mv_i
       - math: \Delta p = 0.0050 \times 0 - 0.0050 \times 60 = -0.30\ \text{kg m s}^{-1}
   - ask: A $1600\ \text{kg}$ ute travelling at $15\ \text{m s}^{-1}$ brakes to a stop in $4.0\ \text{s}$. Calculate the average braking force.
     grade: merit
@@ -248,7 +248,7 @@ questions:
   - ask: A $0.024\ \text{kg}$ squash ball travelling at $28\ \text{m s}^{-1}$ rebounds off the front wall at $24\ \text{m s}^{-1}$ in the opposite direction. Calculate the change in momentum of the ball.
     grade: merit
     working:
-      - math: \Delta p = m v_f - m v_i
+      - math: p = mv \quad\Rightarrow\quad \Delta p = mv_f - mv_i
       - math: \Delta p = 0.024 \times (-24) - 0.024 \times 28 = -1.2\ \text{kg m s}^{-1}
   - ask: A $0.40\ \text{kg}$ netball travelling at $12\ \text{m s}^{-1}$ is caught by a goal shoot, who lets her hands move back with the ball, bringing it to rest in $0.60\ \text{s}$. State what impulse means, then calculate the average force the goal shoot's hands apply to the ball.
     grade: merit

@@ -17,8 +17,10 @@ Work is the energy transferred when a force acts through a displacement: $W = Fd
 ```figure
 caption: Work done by an angled pull
 steps:
+  - math: W = Fd \qquad F_{along} = F\cos\theta
+    note: The resource sheet's work done, with only the component of the force along the direction of motion doing any of it.
   - math: W = Fd\cos\theta
-    note: A shearer drags a wool bale across the shed floor with a rope, tension $F = 180\ \text{N}$, held at $40^\circ$ above the floor. Only the component of the force along the direction of motion does work.
+    note: A shearer drags a wool bale across the shed floor with a rope, tension $F = 180\ \text{N}$, held at $40^\circ$ above the floor.
   - math: W = 180 \times \cos 40^\circ \times 6.0
     note: The bale moves $d = 6.0\ \text{m}$ in a straight line; substitute the tension, the angle, and the distance together.
   - math: W = 830\ \text{J}
@@ -138,13 +140,13 @@ questions:
   - ask: A $0.095\ \text{kg}$ kiwifruit hangs $1.8\ \text{m}$ above the ground on the vine. Calculate its gravitational potential energy relative to the ground.
     grade: achieved
     working:
-      - math: E_p = mgh
-      - math: E_p = 0.095 \times 9.8 \times 1.8 = 1.7\ \text{J}
+      - math: \Delta E_p = mg\Delta h
+      - math: \Delta E_p = 0.095 \times 9.8 \times 1.8 = 1.7\ \text{J}
   - ask: A $0.11\ \text{kg}$ apple hangs $2.2\ \text{m}$ above the ground on the tree. Calculate its gravitational potential energy relative to the ground.
     grade: achieved
     working:
-      - math: E_p = mgh
-      - math: E_p = 0.11 \times 9.8 \times 2.2 = 2.4\ \text{J}
+      - math: \Delta E_p = mg\Delta h
+      - math: \Delta E_p = 0.11 \times 9.8 \times 2.2 = 2.4\ \text{J}
   - ask: A trolley launcher's spring has a spring constant of $250\ \text{N m}^{-1}$. Calculate the extension needed to store $4.5\ \text{J}$ of elastic potential energy.
     grade: merit
     working:
@@ -262,7 +264,7 @@ questions:
     grade: excellence
     from: "2024"
     working:
-      - math: W = mg\Delta h
+      - math: W = \Delta E_p = mg\Delta h
         note: The height gained is the same by either track, so the work done against gravity is the same.
       - note: The same work is spread over the steep track's shorter distance, so from $W = Fd$ the steep track needs the larger average force.
       - math: P = \dfrac{W}{t}

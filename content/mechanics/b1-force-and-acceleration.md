@@ -200,7 +200,8 @@ questions:
   - ask: A net force of $45\ \text{N}$ acts on a $15\ \text{kg}$ crate. Calculate its acceleration.
     grade: achieved
     working:
-      - math: a = \frac{F_{net}}{m} = \frac{45}{15}
+      - math: F = ma \quad\Rightarrow\quad a = \frac{F_{net}}{m}
+      - math: a = \frac{45}{15}
       - math: a = 3.0\ \text{m s}^{-2}
   - ask: A packing crate of mass $50\ \text{kg}$ is pushed with a force of $300\ \text{N}$ while an opposing force of $50\ \text{N}$ acts against it. Calculate its acceleration.
     grade: merit

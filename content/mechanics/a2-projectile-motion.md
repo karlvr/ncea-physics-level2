@@ -145,9 +145,10 @@ questions:
   - ask: A ball is launched with a vertical velocity component of $9.60\ \text{m s}^{-1}$, and lands at the same height it was launched from. Calculate the time it is in the air.
     grade: achieved
     working:
-      - math: t = \tfrac{2v_i}{g}
-        note: Twice the time to the highest point, where the vertical velocity is momentarily zero.
-      - math: t = \tfrac{2 \times 9.60}{9.8} = 1.96\ \text{s}
+      - math: v_f = v_i + at \quad\Rightarrow\quad t_{top} = \tfrac{v_i}{g}
+        note: At the highest point the vertical component of the velocity is momentarily zero.
+      - math: t = \tfrac{2v_i}{g} = \tfrac{2 \times 9.60}{9.8} = 1.96\ \text{s}
+        note: Twice the time to the highest point.
   - ask: A ball's horizontal velocity component is $12.0\ \text{m s}^{-1}$, and it is in the air for $1.50\ \text{s}$. Calculate the horizontal distance it travels.
     grade: achieved
     working:

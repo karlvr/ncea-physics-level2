@@ -191,6 +191,11 @@ Two kinds of relationship may open a working without appearing on the sheet:
    that are on the sheet — `Eq = mg` in electricity A1, `r = \dfrac{mv}{Bq}`
    in C2. Derive it once, then use it.
 
+Where the sheet carries nothing at all — the principle of moments, conservation
+of momentum, a mirror's `f = \dfrac{R}{2}` — the lesson's own definition is the
+starting point instead. State it plainly where the lesson introduces it, so the
+student knows it has to be remembered.
+
 Everything else is a rearrangement, and shows its arrow.
 
 ---

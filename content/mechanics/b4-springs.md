@@ -109,7 +109,7 @@ questions:
       yticks: [16]
     grade: achieved
     working:
-      - math: k = \dfrac{F}{x}
+      - math: F = kx \quad\Rightarrow\quad k = \dfrac{F}{x}
       - math: k = \dfrac{16}{0.2}
       - math: k = 80\ \text{N m}^{-1}
   - ask: The graph shows the force–extension line for a spring. Calculate the elastic potential energy stored at the marked extension.
@@ -236,7 +236,7 @@ questions:
       yticks: [15]
     grade: achieved
     working:
-      - math: k = \dfrac{F}{x}
+      - math: F = kx \quad\Rightarrow\quad k = \dfrac{F}{x}
       - math: k = \dfrac{15}{0.10}
       - math: k = 150\ \text{N m}^{-1}
   - ask: A car door's rubber seal behaves like a spring of spring constant $500\ \text{N m}^{-1}$. Calculate the elastic potential energy stored when it is compressed $0.040\ \text{m}$.

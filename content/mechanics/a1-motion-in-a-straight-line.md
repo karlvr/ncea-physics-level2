@@ -24,12 +24,12 @@ steps:
 
 Where the velocity itself changes, the same division gives an average over the interval, not the velocity at any one instant within it.
 
-Acceleration is the rate velocity changes, in the same way distance changes into velocity: $a = \dfrac{v_f - v_i}{t}$, the change in velocity divided by the time it takes. $v_i$ is the velocity at the start of the interval and $v_f$ the velocity at its end — the resource sheet's own symbols, and the only ones this course uses for velocity.
+Acceleration is the rate velocity changes, in the same way distance changes into velocity: $a = \dfrac{\Delta v}{\Delta t}$, the change in velocity divided by the time it takes. The change in velocity is $v_f - v_i$, where $v_i$ is the velocity at the start of the interval and $v_f$ the velocity at its end — the resource sheet's own symbols, and the only ones this course uses for velocity.
 
 ```figure
 caption: Average acceleration from a change in velocity
 steps:
-  - math: a = \dfrac{v_f - v_i}{t}
+  - math: a = \dfrac{\Delta v}{\Delta t} = \dfrac{v_f - v_i}{t}
     note: The change in velocity divided by the time it takes.
   - math: a = \dfrac{20.0\ \text{m s}^{-1} - 8.0\ \text{m s}^{-1}}{6.0\ \text{s}}
     note: A ute speeds up from $8.0\ \text{m s}^{-1}$ to $20.0\ \text{m s}^{-1}$ over $6.0\ \text{s}$ on the open road.
@@ -204,7 +204,7 @@ questions:
       yticks: [16]
     grade: achieved
     working:
-      - math: a = \dfrac{v_f - v_i}{t}
+      - math: a = \dfrac{\Delta v}{\Delta t} = \dfrac{v_f - v_i}{t}
         note: The gradient of a velocity–time graph is the acceleration.
       - math: a = \dfrac{16.0\ \text{m s}^{-1} - 0}{8.0\ \text{s} - 0}
       - math: a = 2.0\ \text{m s}^{-2}
@@ -330,7 +330,7 @@ questions:
     grade: merit
     from: "2023"
     working:
-      - math: a = \dfrac{v_f - v_i}{t} = \dfrac{6.0 - 0}{5.0}
+      - math: a = \dfrac{\Delta v}{\Delta t} = \dfrac{6.0 - 0}{5.0}
       - math: a = 1.2\ \text{m s}^{-2}
       - math: d = \dfrac{v_i + v_f}{2}t = \dfrac{0 + 6.0}{2} \times 5.0
       - math: d = 15\ \text{m}

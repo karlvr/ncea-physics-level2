@@ -40,8 +40,8 @@ questions:
   - ask: A hall's doorway is $3.0\ \text{m}$ wide. The bass line from the sound system inside has a frequency of $100\ \text{Hz}$ and the vocals have a frequency of $1700\ \text{Hz}$. Both travel through air at $340\ \text{m s}^{-1}$. Calculate the wavelength of each, and state which is diffracted more strongly through the doorway.
     grade: merit
     working:
-      - math: \lambda = \dfrac{v}{f}
-        note: Rearranging $v = f\lambda$ from A1.
+      - math: v = f\lambda \quad\Rightarrow\quad \lambda = \dfrac{v}{f}
+        note: The relationship A1 established, rearranged for the wavelength.
       - math: \lambda_1 = \dfrac{340}{100} = 3.4\ \text{m} \qquad \lambda_2 = \dfrac{340}{1700} = 0.20\ \text{m}
         note: The bass line's wavelength and the vocals' wavelength, from the same relationship.
       - note: The bass wavelength is about the width of the doorway; the vocals' wavelength is far smaller than it.
@@ -196,7 +196,7 @@ questions:
   - ask: A ute's stereo plays bass at $85\ \text{Hz}$ and treble at $3400\ \text{Hz}$, both travelling through air at $340\ \text{m s}^{-1}$. The speaker grille is $0.30\ \text{m}$ wide. Calculate each wavelength and state which is diffracted more strongly as it leaves the grille.
     grade: merit
     working:
-      - math: \lambda = \dfrac{v}{f}
+      - math: v = f\lambda \quad\Rightarrow\quad \lambda = \dfrac{v}{f}
       - math: \lambda_{bass} = \dfrac{340}{85} = 4.0\ \text{m} \qquad \lambda_{treble} = \dfrac{340}{3400} = 0.10\ \text{m}
       - math: '0.30\ \text{m} \ll \lambda_{bass}, \qquad 0.30\ \text{m} \gg \lambda_{treble}'
         note: The grille is narrow compared with the bass wavelength but wide compared with the treble wavelength.
@@ -204,7 +204,7 @@ questions:
   - ask: A wireless drone controller broadcasts at a frequency of $2.40 \times 10^9\ \text{Hz}$, at the speed of electromagnetic waves, $3.00 \times 10^8\ \text{m s}^{-1}$. Calculate the wavelength of the signal, and state whether it diffracts strongly or weakly around a $1.2\ \text{m}$ wide shed wall standing between the drone and its controller.
     grade: merit
     working:
-      - math: \lambda = \dfrac{v}{f}
+      - math: v = f\lambda \quad\Rightarrow\quad \lambda = \dfrac{v}{f}
       - math: \lambda = \dfrac{3.00 \times 10^8}{2.40 \times 10^9} = 0.125\ \text{m}
       - math: '0.125\ \text{m} \ll 1.2\ \text{m}'
         note: The wavelength is far smaller than the wall.
@@ -212,7 +212,7 @@ questions:
   - ask: Two speakers, in phase, both emit sound of frequency $500\ \text{Hz}$ into air at $340\ \text{m s}^{-1}$. At point S, the path difference is $1.02\ \text{m}$. Calculate the wavelength, and state whether S lies on an antinodal or a nodal line.
     grade: merit
     working:
-      - math: \lambda = \dfrac{v}{f}
+      - math: v = f\lambda \quad\Rightarrow\quad \lambda = \dfrac{v}{f}
       - math: \lambda = \dfrac{340}{500} = 0.68\ \text{m}
         note: The wavelength has to be found before the path difference can be counted in wavelengths.
       - math: 'd_2 - d_1 = n\lambda \quad\text{or}\quad d_2 - d_1 = \left(n - \tfrac{1}{2}\right)\lambda'

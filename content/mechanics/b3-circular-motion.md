@@ -155,6 +155,8 @@ A circling object's speed is not always given directly. One full lap covers a di
 ```figure
 caption: Speed from the time for one revolution
 steps:
+  - math: v = \dfrac{\Delta d}{\Delta t} \qquad d = 2\pi r
+    note: The resource sheet's speed, with one lap covering the circumference of the circle.
   - math: v = \dfrac{2\pi r}{t}
     note: A playground roundabout has a radius of $1.5\ \text{m}$ and completes one revolution every $3.0\ \text{s}$.
   - math: v = \dfrac{2\pi \times 1.5}{3.0}

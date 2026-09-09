@@ -182,8 +182,7 @@ questions:
   - ask: The core of an optical fibre has refractive index $1.50$. Light inside the core meets the core-cladding boundary at exactly the critical angle, $69.0°$. Calculate the refractive index of the cladding.
     grade: merit
     working:
-      - math: n_2 = n_1 \sin\theta_c
-        note: Rearranged from $\sin\theta_c = \dfrac{n_2}{n_1}$.
+      - math: \sin\theta_c = \dfrac{n_2}{n_1} \quad\Rightarrow\quad n_2 = n_1 \sin\theta_c
       - math: n_2 = 1.50 \times \sin 69.0°
       - math: n_2 = 1.40
   - ask: A periscope uses a right-angled glass prism, refractive index $1.50$, in place of a mirror. A ray enters one short face at right angles and strikes the hypotenuse at $45°$ to the normal. Use a calculation to explain why the ray reflects off the hypotenuse instead of refracting through it.
