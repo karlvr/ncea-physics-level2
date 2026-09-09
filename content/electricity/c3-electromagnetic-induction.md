@@ -122,15 +122,13 @@ questions:
   - ask: A tractor's boom, $2.0\ \text{m}$ long, moves across a paddock through the vertical component of the Earth's magnetic field, $50\times10^{-6}\ \text{T}$. The voltage induced between its ends is measured as $5.0\times10^{-4}\ \text{V}$. Calculate the speed of the tractor.
     grade: merit
     working:
-      - math: V = BvL
-      - math: v = \dfrac{V}{BL}
+      - math: V = BvL \quad\Rightarrow\quad v = \dfrac{V}{BL}
       - math: v = \dfrac{5.0\times10^{-4}}{50\times10^{-6} \times 2.0}
       - math: v = 5.0\ \text{m s}^{-1}
   - ask: A conducting rod $0.60\ \text{m}$ long is moved at $4.0\ \text{m s}^{-1}$ between the poles of a large magnet, and has $0.048\ \text{V}$ induced across it. Calculate the strength of the field.
     grade: merit
     working:
-      - math: V = BvL
-      - math: B = \dfrac{V}{vL}
+      - math: V = BvL \quad\Rightarrow\quad B = \dfrac{V}{vL}
       - math: B = \dfrac{0.048}{4.0 \times 0.60}
       - math: B = 2.0\times10^{-2}\ \text{T}
 ```
@@ -228,8 +226,7 @@ questions:
   - ask: A rod moving at $6.0\ \text{m s}^{-1}$ through a $0.30\ \text{T}$ field has $0.90\ \text{V}$ induced across it. Calculate the length of the rod in the field.
     grade: merit
     working:
-      - math: V = BvL
-      - math: L = \dfrac{V}{Bv}
+      - math: V = BvL \quad\Rightarrow\quad L = \dfrac{V}{Bv}
       - math: L = \dfrac{0.90}{0.30 \times 6.0}
       - math: L = 0.50\ \text{m}
   - ask: A rod induces a maximum voltage of $0.80\ \text{V}$ when it moves at right angles to a magnetic field, at a certain speed. What voltage would be induced if the same rod, at the same speed, instead moved directly along the field lines?

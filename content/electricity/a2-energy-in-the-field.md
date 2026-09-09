@@ -10,13 +10,15 @@ That transfer has its own equation, $\Delta E_p = Eqd$, and the voltage already 
 
 ## Work done crossing the field
 
-A constant force does work $W = Fd$ when it acts through a distance $d$ — mechanics' own definition, unchanged here. Substituting the field's force on a charge, $F = Eq$, gives the energy transferred moving a charge a distance $d$ along the field: its change in electric potential energy, $\Delta E_p = Eqd$.
+A constant force does work $W = Fd$ when it acts through a distance $d$ — mechanics' own definition, unchanged here. Substituting the field's force on a charge, $F = Eq$, gives the energy transferred moving a charge a distance $d$ along the field: its change in electric potential energy, $\Delta E_p = Eqd$. The resource sheet carries $\Delta E_p = Eqd$ ready made, so a question can quote it. The derivation says which distance $d$ measures.
 
 ```figure
 caption: A charge crossing the field
 steps:
-  - math: \Delta E_p = Fd \qquad F = Eq
-    note: The work a constant force does over a distance $d$, with the field's force on a charge substituted in.
+  - math: W = Fd \qquad F = Eq
+    note: The work a constant force does over a distance $d$, and the field's force on a charge from A1. The resource sheet carries both.
+  - math: \Delta E_p = W
+    note: Work done against the field is stored as potential energy, and work done by the field releases it.
   - math: \Delta E_p = Eqd
     note: The energy a charge gains or loses crossing a field, as far as the field extends.
   - math: \Delta E_p = 2.0\times10^{3} \times 4.0\times10^{-6} \times 0.030 = 2.4\times10^{-4}\ \text{J}
@@ -61,11 +63,13 @@ questions:
 
 ## Voltage as energy per charge
 
-The voltage across the plates was already used in A1 to find the field's strength, $E = \dfrac{V}{d}$, without saying what a voltage is beyond that. A voltage is a ratio: the energy transferred per unit charge, $V = \dfrac{\Delta E}{q}$. Combined with $\Delta E_p = Eqd$ and $E = \dfrac{V}{d}$, the distance and the field strength cancel out of the energy calculation entirely.
+The voltage across the plates was already used in A1 to find the field's strength, $E = \dfrac{V}{d}$, without saying what a voltage is beyond that. A voltage is a ratio: the energy transferred per unit charge, $V = \dfrac{\Delta E}{q}$. Rearranged, that gives the energy a charge $q$ transfers crossing a voltage $V$. The field relationships of A1 reach the same place, with the distance and the field strength cancelling out.
 
 ```figure
 caption: Voltage as a shortcut
 steps:
+  - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad \Delta E_p = qV
+    note: The resource sheet's own definition of voltage, rearranged for the energy.
   - math: \Delta E_p = Eqd \qquad E = \dfrac{V}{d}
     note: The field relationship from A1, alongside this lesson's work done.
   - math: \Delta E_p = \dfrac{V}{d} \cdot qd = qV
@@ -102,12 +106,12 @@ questions:
   - ask: Calculate the energy transferred to a charge of $4.0 \times 10^{-6}\ \text{C}$ crossing a voltage of $250\ \text{V}$.
     grade: achieved
     working:
-      - math: \Delta E_p = qV
+      - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad \Delta E_p = qV
       - math: \Delta E_p = 4.0\times10^{-6} \times 250 = 1.0\times10^{-3}\ \text{J}
   - ask: Calculate the energy transferred to a charge of $6.0 \times 10^{-6}\ \text{C}$ crossing a voltage of $150\ \text{V}$.
     grade: achieved
     working:
-      - math: \Delta E_p = qV
+      - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad \Delta E_p = qV
       - math: \Delta E_p = 6.0\times10^{-6} \times 150 = 9.0\times10^{-4}\ \text{J}
 ```
 
@@ -120,7 +124,7 @@ A charge released from rest, free to move only under the force the field puts on
 ```figure
 caption: The electron gun
 steps:
-  - math: \Delta E_p = qV
+  - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad \Delta E_p = qV
     note: An electron starts at rest at the negative plate and crosses a voltage of $800\ \text{V}$ to reach the positive plate.
   - math: \Delta E_p = 1.60\times10^{-19} \times 800 = 1.28\times10^{-16}\ \text{J}
     note: The resource sheet's charge of the electron, substituted as a magnitude.
@@ -138,14 +142,16 @@ questions:
   - ask: An electron gun accelerates an electron from rest through a voltage of $200\ \text{V}$. Calculate its speed when it reaches the positive plate.
     grade: merit
     working:
-      - math: \Delta E_p = qV = 1.60\times10^{-19} \times 200 = 3.2\times10^{-17}\ \text{J}
+      - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad \Delta E_p = qV
+      - math: \Delta E_p = 1.60\times10^{-19} \times 200 = 3.2\times10^{-17}\ \text{J}
       - math: E_k = \Delta E_p = 3.2\times10^{-17}\ \text{J}
       - math: E_k = \dfrac{1}{2}mv^2 \quad\Rightarrow\quad v = \sqrt{\dfrac{2E_k}{m}}
       - math: v = \sqrt{\dfrac{2\times3.2\times10^{-17}}{9.11\times10^{-31}}} = 8.4\times10^{6}\ \text{m s}^{-1}
   - ask: An electron gun accelerates an electron from rest through a voltage of $3000\ \text{V}$. Calculate its speed when it reaches the positive plate.
     grade: merit
     working:
-      - math: \Delta E_p = qV = 1.60\times10^{-19} \times 3000 = 4.8\times10^{-16}\ \text{J}
+      - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad \Delta E_p = qV
+      - math: \Delta E_p = 1.60\times10^{-19} \times 3000 = 4.8\times10^{-16}\ \text{J}
       - math: E_k = \Delta E_p = 4.8\times10^{-16}\ \text{J}
       - math: E_k = \dfrac{1}{2}mv^2 \quad\Rightarrow\quad v = \sqrt{\dfrac{2E_k}{m}}
       - math: v = \sqrt{\dfrac{2\times4.8\times10^{-16}}{9.11\times10^{-31}}} = 3.2\times10^{7}\ \text{m s}^{-1}
@@ -154,7 +160,8 @@ questions:
     working:
       - math: E_k = \dfrac{1}{2}mv^2 = \dfrac{1}{2} \times 9.11\times10^{-31} \times (1.2\times10^{7})^2 = 6.56\times10^{-17}\ \text{J}
         note: The speed gives the kinetic energy, and starting from rest that is also the energy the electron gained.
-      - math: V = \dfrac{\Delta E_p}{q} = \dfrac{6.56\times10^{-17}}{1.60\times10^{-19}} = 410\ \text{V}
+      - math: V = \dfrac{\Delta E}{q}
+      - math: V = \dfrac{6.56\times10^{-17}}{1.60\times10^{-19}} = 410\ \text{V}
 ```
 
 ---
@@ -184,7 +191,8 @@ questions:
     working:
       - math: '\begin{gathered} V = 2.4\ \text{kV} = 2.4\times10^{3}\ \text{V} \\[4pt] q = 1.60\times10^{-19}\ \text{C} \qquad m = 9.11\times10^{-31}\ \text{kg} \end{gathered}'
         note: The voltage is given in kilovolts. The charge and the mass of the electron come from the resource sheet.
-      - math: \Delta E_p = qV = 1.60\times10^{-19} \times 2.4\times10^{3} = 3.84\times10^{-16}\ \text{J}
+      - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad \Delta E_p = qV
+      - math: \Delta E_p = 1.60\times10^{-19} \times 2.4\times10^{3} = 3.84\times10^{-16}\ \text{J}
       - math: E_k = \Delta E_p = 3.84\times10^{-16}\ \text{J}
       - math: E_k = \dfrac{1}{2}mv^2 \quad\Rightarrow\quad v = \sqrt{\dfrac{2E_k}{m}}
       - math: v = \sqrt{\dfrac{2\times3.84\times10^{-16}}{9.11\times10^{-31}}} = 2.9\times10^{7}\ \text{m s}^{-1}
@@ -199,8 +207,9 @@ questions:
     grade: excellence
     from: "2024"
     working:
-      - math: \Delta E_p = qV = 1.60\times10^{-19} \times 500 = 8.0\times10^{-17}\ \text{J}
+      - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad \Delta E_p = qV
         note: Released at the negative plate, the electron crosses the full voltage across the plates — the separation is given, but the energy does not need it.
+      - math: \Delta E_p = 1.60\times10^{-19} \times 500 = 8.0\times10^{-17}\ \text{J}
       - math: E_k = \Delta E_p = 8.0\times10^{-17}\ \text{J}
       - math: E_k = \dfrac{1}{2}mv^2 \quad\Rightarrow\quad v = \sqrt{\dfrac{2E_k}{m}}
       - math: v = \sqrt{\dfrac{2\times8.0\times10^{-17}}{9.11\times10^{-31}}} = 1.3\times10^{7}\ \text{m s}^{-1}
@@ -210,7 +219,8 @@ questions:
     working:
       - math: q = 5.00\times10^{9} \times 1.60\times10^{-19} = 8.00\times10^{-10}\ \text{C}
         note: The charge comes from the number of excess electrons, each carrying the resource sheet's charge.
-      - math: \Delta E_p = qV = 8.00\times10^{-10} \times 2.00\times10^{3} = 1.60\times10^{-6}\ \text{J}
+      - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad \Delta E_p = qV
+      - math: \Delta E_p = 8.00\times10^{-10} \times 2.00\times10^{3} = 1.60\times10^{-6}\ \text{J}
       - math: E_k = \Delta E_p = 1.60\times10^{-6}\ \text{J}
       - math: E_k = \dfrac{1}{2}mv^2 \quad\Rightarrow\quad v = \sqrt{\dfrac{2E_k}{m}}
       - math: v = \sqrt{\dfrac{2\times1.60\times10^{-6}}{2.00\times10^{-11}}} = 4.00\times10^{2}\ \text{m s}^{-1}

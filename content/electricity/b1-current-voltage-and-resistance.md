@@ -30,12 +30,12 @@ questions:
   - ask: A kapa haka group's portable speaker draws a current of $2.5\ \text{A}$ from its battery. Calculate the charge that flows through it in $40\ \text{s}$.
     grade: achieved
     working:
-      - math: q = It
+      - math: I = \dfrac{q}{t} \quad\Rightarrow\quad q = It
       - math: q = 2.5 \times 40 = 100\ \text{C}
   - ask: A garden irrigation pump draws a current of $3.0\ \text{A}$ from its battery. Calculate the charge that flows through it in $50\ \text{s}$.
     grade: achieved
     working:
-      - math: q = It
+      - math: I = \dfrac{q}{t} \quad\Rightarrow\quad q = It
       - math: q = 3.0 \times 50 = 150\ \text{C}
   - ask: A ute's interior light is left on, and $90\ \text{C}$ of charge flows through it in $1.5$ minutes. Calculate the current.
     grade: achieved
@@ -89,12 +89,12 @@ questions:
   - ask: A ute's $12\ \text{V}$ battery transfers $180\ \text{J}$ of energy to its starter motor. Calculate the charge that flows through the motor.
     grade: achieved
     working:
-      - math: q = \dfrac{\Delta E}{V}
+      - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad q = \dfrac{\Delta E}{V}
       - math: q = \dfrac{180\ \text{J}}{12\ \text{V}} = 15\ \text{C}
   - ask: A marae kitchen's urn is connected to the $230\ \text{V}$ mains, and $10\ \text{C}$ of charge flows through its heating element. Calculate the energy transferred to the element.
     grade: achieved
     working:
-      - math: \Delta E = Vq
+      - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad \Delta E = Vq
       - math: \Delta E = 230 \times 10 = 2300\ \text{J}
 ```
 
@@ -123,22 +123,22 @@ questions:
   - ask: A garage door opener's motor has a resistance of $8.0\ \text{Ω}$, connected to a $24\ \text{V}$ supply. Calculate the current in the motor.
     grade: achieved
     working:
-      - math: I = \dfrac{V}{R}
+      - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R}
       - math: I = \dfrac{24\ \text{V}}{8.0\ \text{Ω}} = 3.0\ \text{A}
   - ask: A cordless drill's motor has a resistance of $9.0\ \text{Ω}$, connected to an $18\ \text{V}$ battery pack. Calculate the current in the motor.
     grade: achieved
     working:
-      - math: I = \dfrac{V}{R}
+      - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R}
       - math: I = \dfrac{18\ \text{V}}{9.0\ \text{Ω}} = 2.0\ \text{A}
   - ask: A security floodlight draws a current of $0.50\ \text{A}$ from a $12\ \text{V}$ supply. Calculate its resistance.
     grade: achieved
     working:
-      - math: R = \dfrac{V}{I}
+      - math: V = IR \quad\Rightarrow\quad R = \dfrac{V}{I}
       - math: R = \dfrac{12\ \text{V}}{0.50\ \text{A}} = 24\ \text{Ω}
   - ask: An electric kettle draws a current of $10\ \text{A}$ from the $230\ \text{V}$ mains. Calculate its resistance.
     grade: achieved
     working:
-      - math: R = \dfrac{V}{I}
+      - math: V = IR \quad\Rightarrow\quad R = \dfrac{V}{I}
       - math: R = \dfrac{230\ \text{V}}{10\ \text{A}} = 23\ \text{Ω}
   - ask: A marae kitchen's hot water urn has a heating element of resistance $23\ \text{Ω}$, connected to the $230\ \text{V}$ mains supply. Calculate the charge that flows through the element in $2.5$ minutes.
     grade: merit
@@ -146,9 +146,9 @@ questions:
     working:
       - math: V = 230\ \text{V} \qquad R = 23\ \text{Ω} \qquad t = 2.5\ \text{min} = 150\ \text{s}
         note: The time is given in minutes. Charge is current multiplied by a time in seconds.
-      - math: I = \dfrac{V}{R}
+      - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R}
       - math: I = \dfrac{230\ \text{V}}{23\ \text{Ω}} = 10\ \text{A}
-      - math: q = It
+      - math: I = \dfrac{q}{t} \quad\Rightarrow\quad q = It
       - math: q = 10 \times 150 = 1500\ \text{C}
 ```
 
@@ -206,30 +206,30 @@ questions:
   - ask: A caravan's water pump has a resistance of $8.0\ \text{Ω}$, connected to the $12\ \text{V}$ battery. Calculate the current in the pump.
     grade: achieved
     working:
-      - math: I = \dfrac{V}{R}
+      - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R}
       - math: I = \dfrac{12\ \text{V}}{8.0\ \text{Ω}} = 1.5\ \text{A}
   - ask: A boat's navigation light has a resistance of $20\ \text{Ω}$, connected to a $24\ \text{V}$ battery. Calculate the current in the light.
     grade: achieved
     working:
-      - math: I = \dfrac{V}{R}
+      - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R}
       - math: I = \dfrac{24\ \text{V}}{20\ \text{Ω}} = 1.2\ \text{A}
   - ask: A security floodlight has a resistance of $115\ \text{Ω}$, connected to the $230\ \text{V}$ mains. Calculate the charge that flows through it in $4.0$ minutes.
     grade: merit
     working:
       - math: V = 230\ \text{V} \qquad R = 115\ \text{Ω} \qquad t = 4.0\ \text{min} = 240\ \text{s}
         note: The time is given in minutes. Charge is current multiplied by a time in seconds.
-      - math: I = \dfrac{V}{R}
+      - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R}
       - math: I = \dfrac{230\ \text{V}}{115\ \text{Ω}} = 2.0\ \text{A}
-      - math: q = It
+      - math: I = \dfrac{q}{t} \quad\Rightarrow\quad q = It
       - math: q = 2.0 \times 240 = 480\ \text{C}
   - ask: A marae hall's fan heater element has a resistance of $46\ \text{Ω}$, connected to the $230\ \text{V}$ mains. Calculate the charge that flows through it in $5.0$ minutes.
     grade: merit
     working:
       - math: V = 230\ \text{V} \qquad R = 46\ \text{Ω} \qquad t = 5.0\ \text{min} = 300\ \text{s}
         note: The time is given in minutes. Charge is current multiplied by a time in seconds.
-      - math: I = \dfrac{V}{R}
+      - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R}
       - math: I = \dfrac{230\ \text{V}}{46\ \text{Ω}} = 5.0\ \text{A}
-      - math: q = It
+      - math: I = \dfrac{q}{t} \quad\Rightarrow\quad q = It
       - math: q = 5.0 \times 300 = 1500\ \text{C}
   - ask: A single resistor is connected to a battery of fixed voltage. Explain what happens to the current in the circuit if the resistor is replaced with one of greater resistance.
     grade: merit
@@ -250,11 +250,11 @@ questions:
     working:
       - math: V = 12\ \text{V} \qquad R = 6.0\ \text{Ω} \qquad t = 5.0\ \text{min} = 300\ \text{s}
         note: The time is given in minutes. Charge is current multiplied by a time in seconds.
-      - math: I = \dfrac{V}{R}
+      - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R}
       - math: I = \dfrac{12\ \text{V}}{6.0\ \text{Ω}} = 2.0\ \text{A}
-      - math: q = It
+      - math: I = \dfrac{q}{t} \quad\Rightarrow\quad q = It
       - math: q = 2.0 \times 300 = 600\ \text{C}
-      - math: \Delta E = Vq
+      - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad \Delta E = Vq
         note: The energy comes from the definition of voltage, not from a power relationship — the charge found along the way is what connects the two.
       - math: \Delta E = 12 \times 600 = 7200\ \text{J} = 7.2\ \text{kJ}
   - ask: A dinghy's bilge pump motor has a resistance of $4.0\ \text{Ω}$, connected to a $12\ \text{V}$ battery, and runs for $2.5$ minutes. Calculate the energy transferred to the pump.
@@ -262,11 +262,11 @@ questions:
     working:
       - math: V = 12\ \text{V} \qquad R = 4.0\ \text{Ω} \qquad t = 2.5\ \text{min} = 150\ \text{s}
         note: The time is given in minutes. Charge is current multiplied by a time in seconds.
-      - math: I = \dfrac{V}{R}
+      - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R}
       - math: I = \dfrac{12\ \text{V}}{4.0\ \text{Ω}} = 3.0\ \text{A}
-      - math: q = It
+      - math: I = \dfrac{q}{t} \quad\Rightarrow\quad q = It
       - math: q = 3.0 \times 150 = 450\ \text{C}
-      - math: \Delta E = Vq
+      - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad \Delta E = Vq
       - math: \Delta E = 12 \times 450 = 5400\ \text{J} = 5.4\ \text{kJ}
 ```
 

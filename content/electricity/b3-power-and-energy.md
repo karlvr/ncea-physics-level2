@@ -147,7 +147,7 @@ caption: A lamp's resistance drops, in series
 steps:
   - note: The supply voltage $V$ is fixed — nothing in the circuit can change what the supply itself provides.
   - note: The total resistance $R_T$ decreases — the faulty lamp's resistance drops, and the series total is the sum of every resistance.
-  - math: I = \dfrac{V}{R_T}
+  - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R_T}
     note: The fixed voltage over a smaller total resistance drives more current everywhere around the one loop — the current increases.
   - math: P = I^2R
     note: The other lamp's own resistance has not changed, so the larger current alone raises its power — it is brighter.
@@ -160,7 +160,7 @@ caption: A lamp fails open, in a parallel section
 steps:
   - note: The supply voltage $V$ is fixed — nothing in the circuit can change it.
   - note: The total resistance $R_T$ increases — one branch of the parallel section opens, raising that section's own resistance, and the total resistance with it.
-  - math: I = \dfrac{V}{R_T}
+  - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R_T}
     note: The fixed voltage over a larger total resistance means less current is drawn from the supply overall.
   - math: V_R = IR
     note: A smaller current means a smaller voltage across the series resistor.
@@ -177,7 +177,7 @@ caption: A lamp fails open, directly across the supply
 steps:
   - note: The supply voltage $V$ is fixed, and every branch is connected directly across it — with nothing else in series, each branch's own voltage is the supply voltage itself.
   - note: The total resistance $R_T$ increases — one branch opens, removing a path, so the combined resistance of what remains is larger.
-  - math: I = \dfrac{V}{R_T}
+  - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R_T}
     note: The fixed voltage over a larger total resistance means less total current is drawn from the supply.
   - note: The surviving branch is still connected across the same fixed voltage, and its own resistance has not changed.
   - math: P = \dfrac{V_{other}^2}{R_{other}}
@@ -198,7 +198,7 @@ questions:
     grade: merit
     working:
       - note: The total resistance $R_T$ decreases — the new lamp's own resistance is smaller, and the series total is the sum of both.
-      - math: I = \dfrac{V}{R_T}
+      - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R_T}
         note: The supply voltage is fixed, so a smaller total resistance drives more current around the loop.
       - math: P = I^2R
         note: The resistor's own resistance has not changed, so the larger current alone raises the power it converts.
@@ -207,7 +207,7 @@ questions:
     from: "2024"
     working:
       - note: The total resistance $R_T$ increases — one parallel branch is lost, so the parallel section's own resistance rises, and the total resistance rises with it.
-      - math: I = \dfrac{V}{R_T}
+      - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R_T}
         note: The battery voltage is fixed, so a larger total resistance draws less current overall.
       - math: V_{dimmer} = IR
         note: Less current means a smaller voltage across the dimmer resistor.
@@ -271,7 +271,7 @@ questions:
     from: "2025"
     working:
       - note: The total resistance $R_T$ increases — losing the lamp's branch removes a path for current, so the combined resistance rises.
-      - math: I = \dfrac{V}{R_T}
+      - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R_T}
         note: The mains voltage is fixed, so a larger combined resistance draws less total current from the supply.
       - note: The heater's own voltage and resistance are unchanged — it is still connected directly across the same $230\ \text{V}$ supply, with nothing else in series to take a share of it.
       - math: P = \dfrac{V_{heater}^2}{R_{heater}}

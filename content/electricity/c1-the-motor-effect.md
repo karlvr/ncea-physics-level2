@@ -42,14 +42,14 @@ questions:
   - ask: A wire $0.25\ \text{m}$ long, crossing a magnetic field at right angles, carries a current of $8.0\ \text{A}$ and feels a force of $0.60\ \text{N}$. Calculate the strength of the field.
     grade: merit
     working:
-      - math: F = BIL \qquad\Rightarrow\qquad B = \dfrac{F}{IL}
+      - math: F = BIL \quad\Rightarrow\quad B = \dfrac{F}{IL}
         note: Rearrange before substituting, rather than substituting into the original form and rearranging after.
       - math: B = \dfrac{0.60}{8.0 \times 0.25}
       - math: B = 0.30\ \text{T}
   - ask: A wire $0.40\ \text{m}$ long, crossing a magnetic field of strength $0.50\ \text{T}$ at right angles, feels a force of $2.0\ \text{N}$. Calculate the current in the wire.
     grade: merit
     working:
-      - math: F = BIL \qquad\Rightarrow\qquad I = \dfrac{F}{BL}
+      - math: F = BIL \quad\Rightarrow\quad I = \dfrac{F}{BL}
       - math: I = \dfrac{2.0}{0.50 \times 0.40}
       - math: I = 10\ \text{A}
 ```
@@ -171,7 +171,7 @@ questions:
     grade: merit
     from: "2025"
     working:
-      - math: F = BIL \qquad\Rightarrow\qquad I_{tot} = \dfrac{F}{BL}
+      - math: F = BIL \quad\Rightarrow\quad I_{tot} = \dfrac{F}{BL}
         note: Each of the twenty turns adds its own length to the side, so the current this gives is the combined current of all the turns together.
       - math: I_{tot} = \dfrac{9.6}{1.2 \times 0.40} = 20\ \text{A}
       - math: I = \dfrac{20}{20} = 1.0\ \text{A}
@@ -213,14 +213,14 @@ questions:
   - ask: A wire $0.60\ \text{m}$ long, crossing a magnetic field at right angles, carries a current of $3.0\ \text{A}$ and feels a force of $0.36\ \text{N}$. Calculate the strength of the field.
     grade: merit
     working:
-      - math: F = BIL \qquad\Rightarrow\qquad B = \dfrac{F}{IL}
+      - math: F = BIL \quad\Rightarrow\quad B = \dfrac{F}{IL}
       - math: B = \dfrac{0.36}{3.0 \times 0.60}
       - math: B = 0.20\ \text{T}
   - ask: A metal rod rests across two horizontal rails $0.80\ \text{m}$ apart, in a magnetic field of strength $6.0 \times 10^{-3}\ \text{T}$. The rails are connected to a $100\ \text{V}$ supply, and the total resistance of the circuit is $40\ \text{Ω}$. Calculate the force on the rod.
     grade: merit
     from: "2023"
     working:
-      - math: V = IR \qquad\Rightarrow\qquad I = \dfrac{V}{R} = \dfrac{100}{40} = 2.5\ \text{A}
+      - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R} = \dfrac{100}{40} = 2.5\ \text{A}
         note: The force needs the current, which is not given directly—only the voltage and resistance that produce it.
       - math: F = BIL
       - math: F = 6.0 \times 10^{-3} \times 2.5 \times 0.80
@@ -228,7 +228,7 @@ questions:
   - ask: A wire carries a current of $5.0\ \text{A}$, crossing a magnetic field of strength $0.60\ \text{T}$ at right angles, and feels a force of $1.5\ \text{N}$. Calculate the length of wire inside the field.
     grade: merit
     working:
-      - math: F = BIL \qquad\Rightarrow\qquad L = \dfrac{F}{BI}
+      - math: F = BIL \quad\Rightarrow\quad L = \dfrac{F}{BI}
       - math: L = \dfrac{1.5}{0.60 \times 5.0}
       - math: L = 0.50\ \text{m}
   - ask: A copper rod rests across two horizontal rails, in a magnetic field that points vertically downward. When a current is switched on, the rod rolls along the rails. Use physics principles to explain why the rod moves, and why swapping the connections to the battery would send it rolling the other way.

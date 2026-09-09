@@ -154,6 +154,47 @@ and weight force in electricity questions.
 
 ---
 
+## Working starts from the resource sheet
+
+`docs/l2-physr-2025.pdf` is the one sheet the candidate carries into all three
+papers. A working that opens on something the sheet does not print asks the
+student to remember what the sheet would have given them.
+
+**A step that states a relationship alone, before any numbers, states it as
+the sheet prints it.** Where the answer needs a different subject, the
+rearrangement follows on the same step, after `\quad\Rightarrow\quad`:
+
+```figure
+steps:
+  - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R}
+  - math: I = \dfrac{24}{8.0} = 3.0\ \text{A}
+```
+
+Never `I = \dfrac{V}{R}` on its own, and never `\Delta E_p = Fd` where the
+sheet says `W = Fd`. Use `\quad\Rightarrow\quad`, not `\qquad`, so the step
+still fits a narrow column.
+
+A step that names a relationship and substitutes into it on one line may keep
+the sheet's own form, `R_T = R_1 + R_2 = 15 + 25 = 40\ \Omega`, or an obvious
+one-symbol rearrangement of it, `I = \dfrac{V}{R} = \dfrac{24}{8.0}`. The
+numbers are the evidence there, and an arrow would only lengthen the line. A
+form the sheet does not carry at all still opens with its arrow, even when it
+substitutes: `\Delta E_p = qV` is not on the sheet, and `V = \dfrac{\Delta
+E}{q}` is.
+
+Two kinds of relationship may open a working without appearing on the sheet:
+
+1. **A form the marking schedules write themselves.** The schedules use
+   `F_w = mg` and `P = I^2R` bare, so those are the marker's own notation
+   rather than a shortcut. Read the schedule before claiming this.
+2. **A result the lesson derives in a figure of its own,** out of relationships
+   that are on the sheet — `Eq = mg` in electricity A1, `r = \dfrac{mv}{Bq}`
+   in C2. Derive it once, then use it.
+
+Everything else is a rearrangement, and shows its arrow.
+
+---
+
 ## Figures
 
 Full notation: [`content/FIGURE-NOTATION.md`](content/FIGURE-NOTATION.md). In

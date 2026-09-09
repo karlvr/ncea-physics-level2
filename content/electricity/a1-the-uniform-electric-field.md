@@ -254,10 +254,12 @@ questions:
       - math: F_w = mg = 8.0 \times 10^{-15} \times 9.8 = 78.4 \times 10^{-15}
         note: The weight the electric force has to match.
       - math: F_w = 7.84 \times 10^{-14}\ \text{N}
-      - math: E = \dfrac{mg}{q} = \dfrac{7.84 \times 10^{-14}}{1.4 \times 10^{-18}}
-        note: Field strength from the balance, before it is converted to a voltage.
+      - math: F = Eq \quad\Rightarrow\quad E = \dfrac{F_w}{q}
+        note: The balance makes the electric force equal the weight, so the weight gives the field strength.
+      - math: E = \dfrac{7.84 \times 10^{-14}}{1.4 \times 10^{-18}}
       - math: E = 5.6 \times 10^4\ \text{V m}^{-1}
-      - math: V = Ed = 5.6 \times 10^4 \times 5.0 \times 10^{-3}
+      - math: E = \dfrac{V}{d} \quad\Rightarrow\quad V = Ed
+      - math: V = 5.6 \times 10^4 \times 5.0 \times 10^{-3}
       - math: V = 28 \times 10^{1}
       - math: V = 2.8 \times 10^{2}\ \text{V}
 ```
@@ -294,10 +296,12 @@ questions:
     working:
       - math: '\begin{gathered} F = 6.00 \times 10^{-4}\ \text{N} \qquad q = 3.00 \times 10^{-10}\ \text{C} \\[4pt] d = 2.00\ \text{mm} = 2.00 \times 10^{-3}\ \text{m} \end{gathered}'
         note: The separation is given in millimetres. The relationships work in metres.
-      - math: E = \dfrac{F}{q} = \dfrac{6.00 \times 10^{-4}}{3.00 \times 10^{-10}}
+      - math: F = Eq \quad\Rightarrow\quad E = \dfrac{F}{q}
         note: The field strength found from the force, before the voltage that produces it.
+      - math: E = \dfrac{6.00 \times 10^{-4}}{3.00 \times 10^{-10}}
       - math: E = 2.00 \times 10^6\ \text{V m}^{-1}
-      - math: V = Ed = 2.00 \times 10^6 \times 2.00 \times 10^{-3}
+      - math: E = \dfrac{V}{d} \quad\Rightarrow\quad V = Ed
+      - math: V = 2.00 \times 10^6 \times 2.00 \times 10^{-3}
       - math: V = 4.00 \times 10^3\ \text{V}
   - ask: A charged drop of mass $6.0 \times 10^{-15}\ \text{kg}$ is held stationary between two plates $3.0\ \text{mm}$ apart, connected to a $147\ \text{V}$ supply. Calculate the magnitude of the charge on the drop.
     grade: merit
@@ -307,8 +311,9 @@ questions:
       - math: E = \dfrac{V}{d} = \dfrac{147}{3.0 \times 10^{-3}}
       - math: E = 49 \times 10^{3}
       - math: E = 4.9 \times 10^4\ \text{V m}^{-1}
-      - math: q = \dfrac{mg}{E} = \dfrac{6.0 \times 10^{-15} \times 9.8}{4.9 \times 10^4}
-        note: The balance rearranged for the charge, once the field strength is known.
+      - math: F = Eq \quad\Rightarrow\quad q = \dfrac{F_w}{E}
+        note: The balance makes the electric force equal the weight, so the weight gives the charge.
+      - math: q = \dfrac{6.0 \times 10^{-15} \times 9.8}{4.9 \times 10^4}
       - math: q = 12 \times 10^{-19}
       - math: q = 1.2 \times 10^{-18}\ \text{C}
   - ask: A negatively charged oil drop is held stationary between two horizontal plates, with the upper plate positive. Explain how the two forces acting on the drop combine to keep it stationary.

@@ -190,7 +190,8 @@ questions:
   - ask: Two resistors are wired in parallel. One is $6.0\ \Omega$, and the combination has a total resistance of $4.0\ \Omega$. Find the resistance of the other resistor.
     grade: merit
     working:
-      - math: \dfrac{1}{R_2} = \dfrac{1}{R_T} - \dfrac{1}{R_1} = \dfrac{1}{4.0} - \dfrac{1}{6.0} = \dfrac{3}{12} - \dfrac{2}{12} = \dfrac{1}{12}
+      - math: \dfrac{1}{R_T} = \dfrac{1}{R_1} + \dfrac{1}{R_2}
+      - math: \dfrac{1}{R_2} = \dfrac{1}{4.0} - \dfrac{1}{6.0} = \dfrac{3}{12} - \dfrac{2}{12} = \dfrac{1}{12}
       - math: R_2 = 12\ \Omega
   - ask: A circuit has a $5.0\ \Omega$ resistor in series with a parallel pair of $4.0\ \Omega$ and $12\ \Omega$ resistors, across a $24\ \text{V}$ supply. Calculate the total current the supply delivers, and the voltage across the parallel section.
     grade: merit

@@ -57,14 +57,14 @@ questions:
   - ask: An electron crosses a magnetic field of strength $0.30\ \text{T}$ at right angles, and feels a force of $4.8\times10^{-14}\ \text{N}$. Calculate the speed of the electron.
     grade: merit
     working:
-      - math: F = Bqv \qquad\Rightarrow\qquad v = \dfrac{F}{Bq}
+      - math: F = Bqv \quad\Rightarrow\quad v = \dfrac{F}{Bq}
         note: Rearrange before substituting, rather than substituting into the original form and rearranging after.
       - math: v = \dfrac{4.8\times10^{-14}}{0.30 \times 1.60\times10^{-19}}
       - math: v = 1.0\times10^{6}\ \text{m s}^{-1}
   - ask: An ion carrying a charge of $3.2\times10^{-19}\ \text{C}$ moves at $1.5\times10^5\ \text{m s}^{-1}$ across a magnetic field, at right angles to it, and feels a force of $2.4\times10^{-14}\ \text{N}$. Calculate the strength of the field.
     grade: merit
     working:
-      - math: F = Bqv \qquad\Rightarrow\qquad B = \dfrac{F}{qv}
+      - math: F = Bqv \quad\Rightarrow\quad B = \dfrac{F}{qv}
       - math: B = \dfrac{2.4\times10^{-14}}{3.2\times10^{-19} \times 1.5\times10^5}
       - math: B = 0.50\ \text{T}
 ```
@@ -253,13 +253,13 @@ questions:
   - ask: An electron follows a circular path of radius $1.0\times10^{-2}\ \text{m}$ in a magnetic field of strength $4.0\times10^{-4}\ \text{T}$. Calculate the speed of the electron.
     grade: merit
     working:
-      - math: r = \dfrac{mv}{Bq} \qquad\Rightarrow\qquad v = \dfrac{rBq}{m}
+      - math: r = \dfrac{mv}{Bq} \quad\Rightarrow\quad v = \dfrac{rBq}{m}
       - math: v = \dfrac{1.0\times10^{-2} \times 4.0\times10^{-4} \times 1.60\times10^{-19}}{9.11\times10^{-31}}
       - math: v = 7.0\times10^{5}\ \text{m s}^{-1}
   - ask: An ion of mass $3.3\times10^{-27}\ \text{kg}$ and charge $1.6\times10^{-19}\ \text{C}$ moves at $2.4\times10^5\ \text{m s}^{-1}$ in a circular path of radius $0.25\ \text{m}$. Calculate the strength of the magnetic field.
     grade: merit
     working:
-      - math: r = \dfrac{mv}{Bq} \qquad\Rightarrow\qquad B = \dfrac{mv}{rq}
+      - math: r = \dfrac{mv}{Bq} \quad\Rightarrow\quad B = \dfrac{mv}{rq}
       - math: B = \dfrac{3.3\times10^{-27} \times 2.4\times10^5}{0.25 \times 1.6\times10^{-19}}
       - math: B = 2.0\times10^{-2}\ \text{T}
 ```
@@ -300,13 +300,13 @@ questions:
   - ask: A proton, carrying a charge of $1.6\times10^{-19}\ \text{C}$, moves at $6.0\times10^5\ \text{m s}^{-1}$ across a magnetic field at right angles, and feels a force of $1.9\times10^{-14}\ \text{N}$. Calculate the strength of the field.
     grade: merit
     working:
-      - math: F = Bqv \qquad\Rightarrow\qquad B = \dfrac{F}{qv}
+      - math: F = Bqv \quad\Rightarrow\quad B = \dfrac{F}{qv}
       - math: B = \dfrac{1.9\times10^{-14}}{1.6\times10^{-19} \times 6.0\times10^5}
       - math: B = 0.20\ \text{T}
   - ask: A charged particle, carrying $3.2\times10^{-19}\ \text{C}$, moves at $5.0\times10^5\ \text{m s}^{-1}$ in a circular path of radius $0.50\ \text{m}$, inside a magnetic field of $0.020\ \text{T}$. Calculate the mass of the particle.
     grade: merit
     working:
-      - math: r = \dfrac{mv}{Bq} \qquad\Rightarrow\qquad m = \dfrac{rBq}{v}
+      - math: r = \dfrac{mv}{Bq} \quad\Rightarrow\quad m = \dfrac{rBq}{v}
       - math: m = \dfrac{0.50 \times 0.020 \times 3.2\times10^{-19}}{5.0\times10^5}
       - math: m = 6.4\times10^{-27}\ \text{kg}
   - ask: A charge moves through a uniform magnetic field, leaving it at the same speed it entered with, even though a force acts on it throughout. Use physics principles to explain why the charge's speed never changes.
@@ -324,8 +324,9 @@ questions:
   - ask: An electron, starting from rest, is accelerated through a voltage of $250\ \text{V}$ before entering a magnetic field of $5.0\times10^{-3}\ \text{T}$, at right angles to its motion. Calculate the radius of the electron's circular path in the field.
     grade: excellence
     working:
-      - math: qV = \dfrac{1}{2}mv^2
+      - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad \Delta E_p = qV
         note: The accelerating voltage first gives the electron its speed—A2's electron gun—and that speed has to be found before the radius can be.
+      - math: E_k = \Delta E_p \quad\Rightarrow\quad \dfrac{1}{2}mv^2 = qV
       - math: v = \sqrt{\dfrac{2qV}{m}} = \sqrt{\dfrac{2 \times 1.60\times10^{-19} \times 250}{9.11\times10^{-31}}}
       - math: v = 9.4\times10^{6}\ \text{m s}^{-1}
       - math: r = \dfrac{mv}{Bq} = \dfrac{9.11\times10^{-31} \times 9.4\times10^6}{5.0\times10^{-3} \times 1.60\times10^{-19}}
