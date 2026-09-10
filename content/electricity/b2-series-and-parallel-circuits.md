@@ -2,19 +2,19 @@
 
 ---
 
-B1 gave the relationship between voltage, current and resistance for one component, $V = IR$, and the conventions of a circuit diagram. No circuit the standard examines has only one resistor. Resistors are wired one after another, or side by side, or both at once. The standard names the last case: a parallel section in series with a resistor and the source. This lesson gives the arithmetic each arrangement needs, and ends with a method for the combined shape.
+B1 gave the relationship between voltage, current and resistance for one component, $V = IR$, and the conventions of a circuit diagram. No circuit the standard examines has only one resistor. Resistors are wired one after another, or side by side, or both at once. The standard names the last case: a parallel section in series with a resistor and the source. This lesson gives the rule for the total resistance of each arrangement, and ends with a method for the combined circuit.
 
 ---
 
 ## Series circuits
 
-Resistors in **series** are one after another in a single loop, so there is one path for charge to follow. Every charge that leaves the source passes through every resistor in turn, and none of it can leave the loop. So the current, the rate at which charge passes a point, is the same at every point in the loop. A resistor does not use up current. It converts the energy the charge carries, not the charge itself, and the same number of charges per second flows on. An answer that treats current as smaller after a resistor earns nothing. The 2024 report names this as a Not Achieved response, candidates who *"stated that current was used up in series."*
+Resistors in **series** are wired one after another in a single loop. There is one path for the charge to follow. Every charge that leaves the source passes through every resistor in turn, and no charge can leave the loop. Current is the rate at which charge passes a point. Because the same charge passes every point in the loop, the current is the same at every point in the loop. A resistor does not use up current. It converts the energy the charge carries, not the charge itself. The same amount of charge passes each second on both sides of the resistor. An answer that says the current is smaller after a resistor earns no marks. The 2024 report names this as a Not Achieved response, candidates who *"stated that current was used up in series."*
 
-Voltage is energy per charge, $V = \dfrac{\Delta E}{q}$. Each charge gives up some of its energy at each resistor it passes through. By the time it returns to the source it has given up all the energy the source gave it. So the voltages across the resistors add up to the source voltage. With the same current $I$ at every resistor, this gives the resource sheet's rule for combining them:
+Voltage is energy per charge, $V = \dfrac{\Delta E}{q}$. Each charge gives up part of its energy at each resistor it passes through. When the charge returns to the source, it has given up all the energy the source gave it. So the voltages across the resistors add up to the source voltage. The voltage across each resistor is the current multiplied by that resistance. The current $I$ is the same at every resistor. So the source voltage is the sum of the $IR$ terms, which is the resource sheet's rule for series resistors:
 
 $$V = IR_1 + IR_2 + \ldots = I(R_1 + R_2 + \ldots)$$
 
-A single resistor $R_T = R_1 + R_2 + \ldots$ would draw the same current from the same supply. Series resistors always add, so $R_T$ is larger than any one of them.
+One resistor of resistance $R_T = R_1 + R_2 + \ldots$ would draw the same current from the same supply. This is the total resistance of the series circuit. Each resistor adds to the total, so $R_T$ is larger than any one resistance in the loop.
 
 ```figure
 caption: Two resistors in series
@@ -28,7 +28,7 @@ steps:
     note: The two voltages add back to the 8.0 V supply.
 ```
 
-Any question about one resistor's share of the supply voltage follows this pattern. Find the current from the total resistance, then use $V = IR$ again on that one resistor. Reuse the current, do not recalculate it.
+Any question about the voltage across one resistor in series follows this pattern. Find the current from the total resistance, then use $V = IR$ on that one resistor. The current at that resistor is the same as the current in the whole loop, so use the same value.
 
 ```practice
 caption: series resistors
@@ -51,19 +51,19 @@ questions:
       - math: R_3 = R_T - R_1 - R_2 = 30 - 8.0 - 12 = 10\ \Omega
 ```
 
-The whole loop fixes the current before it reaches any single resistor. Every resistor added in series raises $R_T$ and lowers that current.
+The total resistance of the whole loop decides the current. That one current then flows through each resistor in the loop. Every resistor added in series raises $R_T$, so the current in the loop falls.
 
 ---
 
 ## Parallel circuits
 
-Resistors in **parallel** are wired side by side, each connected straight across the same two points. So each one has the full supply voltage across it, not a share of it. At the junction where the branches meet, current has a choice of paths, and none of it is destroyed there. The current leaving the source splits among the branches, and the branch currents add back to the current the source delivers. Saying the current "splits" is not, on its own, a physics statement. The 2025 report names that phrase as a Not Achieved response, candidates who *"made generic statements like 'current splits in parallel circuits'."* Say how much splits where. At the same voltage, $I = \dfrac{V}{R}$ gives more current to the branch with less resistance.
+Resistors in **parallel** are wired side by side. Each one is connected straight across the same two points. So each one has the full supply voltage across it, not a share of it. Each resistor is one branch of the circuit. At the junction where the branches meet, the current divides between the branches. No charge is lost at the junction. So the branch currents add up to the current the source delivers. Saying the current "splits" is not, on its own, a physics statement. The 2025 report names that phrase as a Not Achieved response, candidates who *"made generic statements like 'current splits in parallel circuits'."* An answer must say how much current goes into each branch, and why. Each branch has the same voltage across it. By $I = \dfrac{V}{R}$, the branch with the smaller resistance carries the larger current.
 
 Each branch obeys $I = \dfrac{V}{R}$ on its own, and the branch currents add to the total:
 
 $$I_T = \dfrac{V}{R_1} + \dfrac{V}{R_2} + \ldots = V\left(\dfrac{1}{R_1} + \dfrac{1}{R_2} + \ldots\right)$$
 
-A single resistor equivalent to the whole parallel section satisfies $\dfrac{1}{R_T} = \dfrac{1}{R_1} + \dfrac{1}{R_2} + \ldots$, the resource sheet's other rule. Adding a branch opens another route for current without closing any existing one, so more current flows at the same voltage. $R_T$, found from that larger current, is smaller than any one of the individual resistances.
+One resistor $R_T$ that draws the same total current from the same voltage has $I_T = \dfrac{V}{R_T}$. Compare this with the sum above. The voltage $V$ cancels, and what remains is the resource sheet's other rule, $\dfrac{1}{R_T} = \dfrac{1}{R_1} + \dfrac{1}{R_2} + \ldots$. Adding a branch opens another path for current, and no existing path closes. So more current flows at the same voltage. A larger current at the same voltage means a smaller total resistance. $R_T$ is smaller than any one of the branch resistances.
 
 ```figure
 caption: Two resistors in parallel
@@ -102,19 +102,19 @@ questions:
       - math: R_2 = 4.0\ \Omega
 ```
 
-Parallel resistors always combine to less than the smallest of them, the opposite of series. A circuit that mixes the two arrangements needs both rules, applied in the right order.
+The total resistance of a parallel section is always less than the smallest branch resistance. The total resistance of a series loop is always more than the largest resistance in it. A circuit that mixes the two arrangements needs both rules, applied in the right order.
 
 ---
 
 ## The combined circuit
 
-The circuit the standard names is a parallel section wired in series with a resistor and the source. Neither rule alone solves it, because the parallel resistors do not have the whole supply voltage across them. Some of it is spent across the series resistor first. The exam draws it as a loop from the source through one or more resistors to a junction. There it splits into two branches, which rejoin at a second junction before returning to the source. Anything drawn between the source and the nearer junction, or between the far junction and the source, is in series with the whole parallel section, not with either branch alone. The method is three stages, always in this order.
+The circuit the standard names is a parallel section wired in series with a resistor and the source. Neither rule alone solves it. The parallel resistors do not have the whole supply voltage across them, because part of the supply voltage is across the series resistor. The exam draws the circuit as a loop from the source, through one or more resistors, to a junction. At the junction the current divides into two branches. The branches rejoin at a second junction, and the loop returns to the source. Anything drawn between the source and the nearer junction, or between the far junction and the source, is in series with the whole parallel section, not with either branch alone. The method has three stages, always in this order.
 
 **Collapse** the parallel section to the single resistance it behaves as, with $\dfrac{1}{R_T} = \dfrac{1}{R_1} + \dfrac{1}{R_2} + \ldots$. For every purpose except the branch currents, the circuit is now a simple series loop: the collapsed resistance in series with whatever else was in series with it.
 
 **Solve** that series loop as in the first section. Add the series resistances to get $R_T$, then find the current the source delivers, $I_T = \dfrac{V}{R_T}$.
 
-**Return** to the branches. The series resistor's own voltage, $V = I_T R$, comes off the supply first. What remains is the voltage across the parallel section. It is not the full supply voltage. That is the mistake the collapse step prevents. Apply that remaining voltage to each branch's own resistance with $I = \dfrac{V}{R}$ to get each branch current.
+**Return** to the branches. The series resistor has its own voltage, $V = I_T R$. Subtract this from the supply voltage. What remains is the voltage across the parallel section. It is smaller than the supply voltage. A common mistake is to use the full supply voltage on the branches. Apply the remaining voltage to each branch's own resistance with $I = \dfrac{V}{R}$ to get each branch current.
 
 ```figure
 caption: A resistor in series with a parallel pair
@@ -260,8 +260,8 @@ questions:
 
 ## Summary
 
-Series resistors add: $R_T = R_1 + R_2 + \ldots$, because the same current crosses each one in turn and their voltages add to the supply. Parallel resistors combine by $\dfrac{1}{R_T} = \dfrac{1}{R_1} + \dfrac{1}{R_2} + \ldots$, because each branch has the full voltage and the branch currents add to the total. The result is always smaller than the smallest branch, because an extra path can only draw more current.
+Series resistors add: $R_T = R_1 + R_2 + \ldots$, because the same current flows through each one in turn and their voltages add up to the supply voltage. Parallel resistors combine by $\dfrac{1}{R_T} = \dfrac{1}{R_1} + \dfrac{1}{R_2} + \ldots$, because each branch has the full voltage and the branch currents add up to the total. The total resistance is always smaller than the smallest branch, because an extra path can only draw more current.
 
 The combined circuit, a parallel section in series with a resistor and the source, needs both rules in order. Collapse the parallel section to one resistance. Solve the series loop that remains for the total current. Then subtract the series resistor's own voltage to find the voltage across the parallel section, and from that each branch's own current.
 
-B3 turns the currents and voltages this lesson finds into power and energy, and asks what changes in a circuit like this one when a component fails.
+The next lesson, B3, uses the currents and voltages this lesson finds to calculate power and energy. It also asks what changes in a circuit like this one when a component fails.

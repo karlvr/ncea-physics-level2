@@ -2,15 +2,15 @@
 
 ---
 
-A2 showed what happens to a wave at a boundary between two media. Its speed changes, its wavelength changes to match, and its frequency does not change. A2 showed this with sketches, without numbers. This lesson supplies the numbers. The refractive index $n$ measures how much a medium slows a wave. Snell's law turns that measurement into the exact angle a ray takes at a boundary, and into the speed and wavelength it carries into the new medium.
+A2 showed what happens to a wave at a boundary between two media. Its speed changes, its wavelength changes to match, and its frequency does not change. A2 showed this with sketches, without numbers. This lesson supplies the numbers. The refractive index $n$ measures how much a medium slows a wave. Snell's law uses the refractive index to calculate the exact angle a ray takes at a boundary. A second relationship gives the speed and the wavelength in the new medium.
 
 ---
 
 ## Refractive index
 
-The **refractive index** $n$ of a medium says how much it slows a wave, compared with a reference medium. The reference is usually air, which for these questions is close enough to a vacuum to share its value, $n = 1.00$. A larger refractive index means a slower wave. Water has a refractive index of $1.33$, window glass around $1.5$, and diamond $2.42$. Each is a slower medium for light than the last. The medium with the larger refractive index of a pair is **optically denser**, whatever its physical density.
+The **refractive index** $n$ of a medium measures how much the medium slows a wave. It is the speed of the wave in a vacuum divided by its speed in the medium. Air is the usual reference. For these questions air is close enough to a vacuum to share its value, $n = 1.00$. A larger refractive index means a slower wave. Water has a refractive index of $1.33$, window glass around $1.5$, and diamond $2.42$. Light travels more slowly in each of these than in the one before it. Of two media, the one with the larger refractive index is **optically denser**. This has nothing to do with physical density. Optically denser means only that light travels more slowly there.
 
-An explanation built on the refractive index states this comparison directly. The principle is what a refractive index measures. The answer applies it to the two media named.
+A question that asks what a refractive index means wants this comparison. State that a larger refractive index means a slower wave. Then apply it to the two media the question names: light travels more slowly in the medium with the larger index.
 
 ```practice
 caption: what refractive index means
@@ -29,13 +29,13 @@ questions:
       - note: Light travels more slowly in the medium of index $2.4$ than in the medium of index $1.5$. Optically denser names the slower medium, whatever the physical densities.
 ```
 
-The refractive index compares two media. Snell's law turns that comparison into an exact angle at the boundary.
+The refractive index compares two media. Snell's law uses the two refractive indices to calculate the angle a ray takes at the boundary between them.
 
 ---
 
 ## Snell's law
 
-The angle a ray makes with a boundary is always measured from the **normal**, the line perpendicular to the boundary at the point the ray crosses it. It is never measured from the boundary itself. Snell's law relates the refractive indices of the two media to the angles on either side of the normal:
+A ray that crosses a boundary into a medium with a different refractive index changes speed. The change of speed bends the ray. This bending is refraction. The **normal** is the line perpendicular to the boundary at the point where the ray crosses it. Every angle in Snell's law is measured from the normal, never from the boundary itself. The angle of incidence $\theta_1$ is the angle between the incoming ray and the normal. The angle of refraction $\theta_2$ is the angle between the ray in the second medium and the normal. Snell's law relates the two angles to the refractive indices $n_1$ and $n_2$ of the two media:
 
 ```figure
 caption: Snell's law
@@ -122,7 +122,7 @@ steps:
     note: Leaving the denser medium, the wave speeds up and the ray bends away from the normal. The refracted ray is at a larger angle from the normal than the incident ray.
 ```
 
-Snell's law gives the reason. If the second medium is denser, $n_2$ is larger, so $\sin\theta_2$ must be smaller than $\sin\theta_1$ to keep the equation balanced. The ray bends toward the normal. Leaving a denser medium, $n_2$ is smaller, so $\sin\theta_2$ grows. The ray bends away. Both are the same equation, read for whichever side has the larger index.
+Snell's law gives the reason for the direction of the bend. The two sides of the equation are equal. If the second medium is denser, $n_2$ is larger than $n_1$. So $\sin\theta_2$ must be smaller than $\sin\theta_1$ to keep the two sides equal. A smaller sine means a smaller angle, so the ray bends toward the normal. If the ray leaves a denser medium, $n_2$ is smaller than $n_1$. So $\sin\theta_2$ must be larger than $\sin\theta_1$, and the ray bends away from the normal. Both cases come from the same equation.
 
 ```figure
 caption: Finding the angle of refraction
@@ -167,7 +167,7 @@ Snell's law fixes the angle. The speed and the wavelength in the new medium foll
 
 ## Speed and wavelength across a boundary
 
-The resource sheet gives a second relationship beside Snell's law. It connects the same two refractive indices to the speed and the wavelength on either side of the boundary. The refractive index ratio and the speed ratio run opposite ways. The common error is to match the subscripts straight across, $n_1/n_2 = v_1/v_2$. The medium with the larger refractive index has the smaller speed, so the ratio must flip: $n_1/n_2 = v_2/v_1$. The wavelength ratio follows the speed ratio, because frequency never changes at a boundary and $v = f\lambda$. A slower wave has a shorter wavelength at the same frequency.
+The resource sheet gives a second relationship beside Snell's law. It connects the same two refractive indices to the speed and the wavelength on each side of the boundary. The medium with the larger refractive index has the smaller speed. So the refractive index ratio and the speed ratio run opposite ways: $n_1/n_2 = v_2/v_1$. A common error is to match the subscripts straight across, as $n_1/n_2 = v_1/v_2$. That form is wrong. The wavelength ratio is the same as the speed ratio. The frequency does not change at a boundary, because the source sets it. With $v = f\lambda$ and the frequency fixed, the wavelength is proportional to the speed. A slower wave has a shorter wavelength.
 
 ```figure
 caption: The ratio form
@@ -212,7 +212,7 @@ questions:
       - note: The light slows as it enters the acrylic. The change of speed at the boundary bends the ray.
 ```
 
-Every quantity a boundary changes now has a calculation. The angle comes from Snell's law. The speed and wavelength come from the ratio that crosses against it.
+Every quantity a boundary changes now has a calculation. The angle comes from Snell's law. The speed and the wavelength come from the ratio form, with the refractive index ratio crossed against the speed ratio. If a question gives speeds or wavelengths but no refractive index, find the refractive index from the ratio form first, then use Snell's law.
 
 ---
 

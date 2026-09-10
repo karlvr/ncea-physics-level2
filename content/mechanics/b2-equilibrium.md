@@ -2,15 +2,13 @@
 
 ---
 
-B1 left one case aside: forces that sum to a net force of zero, where an object's motion does not change. Equilibrium is that case. An object at rest stays at rest. An object moving at a constant velocity keeps moving that way. Both hold for as long as the forces on it balance.
-
-Balanced forces are not the whole condition. A set of forces can sum to zero and still turn the object, if the forces do not act through the same point. A seesaw can carry the right total weight and still tip, if the weight is not shared correctly between its two sides. That turning effect is a torque. An object is in equilibrium only when both conditions hold: the forces balance, and the torques about any point balance.
+B1 left one case aside: forces that add to a net force of zero, so that an object's motion does not change. That case is equilibrium. An object in equilibrium stays at rest, or keeps moving at a constant velocity. This lesson gives the two conditions for equilibrium. The first is that the forces balance. The second is that the turning effects of the forces, the torques, balance too. The lesson ends with a beam on two supports, where both conditions are needed to find the two support forces.
 
 ---
 
 ## Balanced forces
 
-B1's crate on a table showed this balance: weight pulling down, a support force pushing up, equal in size because the crate's motion was not changing. Equilibrium extends that idea to any number of forces along one line, and to motion as well as rest. An object moving at a constant velocity has a net force of zero, the same as one at rest.
+The forces on an object are balanced when they add to a net force of zero. A crate on a table shows the simplest case. Its weight pulls down and the table's support force pushes up. The crate does not move, so the two forces are equal in size and opposite in direction. The same balance holds for any number of forces along one line. The forces that push one way add to the same total as the forces that push the other way. The balance also holds for an object that moves at a constant velocity. Its velocity does not change, so its acceleration is zero. By $F = ma$ the net force on it is zero, the same as for an object at rest.
 
 ```figure
 caption: Two ropes supporting a tyre swing
@@ -76,15 +74,15 @@ questions:
       - math: T_2 = 160\ \text{N}
 ```
 
-Where only one force on an object is unknown, balancing the forces finds it directly. A beam on two supports has two unknown forces at once. Balanced forces give one equation for two unknowns, which is not enough to find either.
+In a question, write the upward forces on one side and the downward forces on the other, and set the two sides equal. Where only one force is unknown, this equation finds it directly. A beam on two supports has two unknown support forces at once. Balanced forces give one equation with two unknowns, which is not enough to find either. The second condition of equilibrium supplies the second equation.
 
 ---
 
 ## Torque
 
-A force can leave an object's net force at zero and still make it turn. Push a door far from its hinges and it swings easily. Push it with the same force close to the hinges and it barely moves. The force is the same, but its effect on the door is not. That turning effect is torque, $\tau$. It depends on the size of the force and on how far from the pivot the force acts: $\tau = Fd$, where $d$ is the perpendicular distance from the pivot to the line of the force. Every example in this lesson is a horizontal beam with only vertical forces. There, the perpendicular distance is the distance measured along the beam.
+Torque is the turning effect of a force. A force can leave an object's net force at zero and still make the object turn about a point. Push a door far from its hinges, and it swings easily. Push it with the same force close to the hinges, and it barely moves. The force is the same, but its turning effect is not. The torque $\tau$ depends on two things: the size of the force $F$, and the perpendicular distance $d$ from the pivot to the line along which the force acts. The resource sheet prints the relationship as $\tau = Fd$. The unit of torque is the newton metre, $\text{N m}$. A larger force gives a larger torque. The same force further from the pivot also gives a larger torque. Every example in this lesson is a horizontal beam with only vertical forces. There, the perpendicular distance is the distance measured along the beam from the pivot to the force.
 
-Where several forces act on one object, some turn it clockwise about a chosen pivot and others anticlockwise. The object stays still only when the two turning effects are equal. Compare one side of the pivot against the other, as B1 did for forces on one line.
+Where several forces act on one object, each force has a torque about a chosen pivot. Some torques turn the object clockwise and others anticlockwise. The object does not turn only when the total clockwise torque equals the total anticlockwise torque. This is the second condition of equilibrium. In a question, add the clockwise torques on one side and the anticlockwise torques on the other, and set the two sides equal, the same way as for forces along one line.
 
 ```figure
 caption: Balancing a seesaw
@@ -155,7 +153,7 @@ questions:
       - math: F = 100\ \text{N}
 ```
 
-Torque can be taken about any point on an object in equilibrium, not only its physical pivot. If the object is not turning about one point, it is not turning about any other. That freedom matters when more than one force is unknown. Take torques about the point where an unknown force acts. Its perpendicular distance from that point is zero, so it leaves the equation, whatever its size.
+Torques can be taken about any point on an object in equilibrium, not only its physical pivot. An object that is not turning about one point is not turning about any other point. So the torques balance about every point. This choice matters when more than one force is unknown. Take torques about the point where one unknown force acts. That force's perpendicular distance from the point is zero, so its torque is zero whatever its size. The force leaves the equation, and the other unknown force can be found on its own.
 
 ```figure
 caption: A plank on two supports
@@ -231,7 +229,7 @@ questions:
       - math: d = 1.0\ \text{m}
 ```
 
-An object is in equilibrium only when both conditions hold: the forces on it sum to zero, and the torques about any point sum to zero. A beam can meet one and fail the other. It can carry the right total weight between its supports and still tip, because the supports do not share the weight in the right proportion. Solve an equilibrium problem against both conditions at once.
+An object is in equilibrium only when both conditions hold. The forces on it add to zero, and the torques about any point add to zero. A beam can meet one condition and fail the other. Its two supports can carry the right total weight and the beam can still tip, because the supports do not share the weight in the right proportion. For a beam with two unknown support forces, take torques about one support to find the other support force. Then balance the upward and downward forces to find the first.
 
 ---
 
@@ -289,7 +287,7 @@ questions:
     grade: merit
     working:
       - note: The forces balance, so the first condition holds. The plank does not accelerate up or down.
-      - note: The torques about a point do not balance. The weight is not shared between the supports in the proportion the load's position demands, so the clockwise torque exceeds the anticlockwise torque, or the reverse.
+      - note: The torques about a point do not balance. The weight is not shared between the supports in the proportion the load's position requires, so the clockwise torque exceeds the anticlockwise torque, or the reverse.
       - note: Equilibrium needs both conditions at once. A net torque turns the plank even though the net force is zero.
   - ask: A beam rests on two supports, A and B, and both support forces are unknown. Explain why taking torques about support A finds the force at support B directly.
     grade: merit
@@ -325,8 +323,8 @@ questions:
 
 ## Summary
 
-Equilibrium is two conditions together: the forces on an object sum to zero, and the torques about any point sum to zero. Where forces act along one line, up against down or clockwise against anticlockwise, each condition reduces to one side equalling the other. B1 used the same simplification for a net force.
+An object is in equilibrium when its motion does not change. It stays at rest, or it keeps a constant velocity. Equilibrium needs two conditions together. The forces on the object add to zero, and the torques about any point add to zero. Where the forces act along one line, each condition reduces to one side equalling the other: upward forces equal downward forces, and clockwise torques equal anticlockwise torques.
 
-The torque of a force is $\tau = Fd$, where $d$ is the perpendicular distance from the pivot to the line of the force. On a horizontal beam with only vertical forces, $d$ is measured along the beam. Torque can be taken about any point on an object that is not turning. Take it at an unknown force and that force leaves the equation. That turns a beam on two supports, with two unknown forces, into two equations solved one at a time.
+The torque of a force is its turning effect about a pivot, $\tau = Fd$, where $d$ is the perpendicular distance from the pivot to the line of the force. On a horizontal beam with only vertical forces, $d$ is measured along the beam. Torques can be taken about any point on an object that is not turning. Take them about the point where an unknown force acts, and that force leaves the equation. A beam on two supports, with two unknown forces, then gives two equations. The torque balance about one support finds the other support force. The force balance then finds the first.
 
 The next lesson leaves this balance. In circular motion an object's speed stays constant while a net force acts on it throughout. The net force is never zero, and always points toward the centre of the circle.

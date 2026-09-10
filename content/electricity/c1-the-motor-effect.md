@@ -2,15 +2,17 @@
 
 ---
 
-Module B worked out how current, voltage and resistance behave inside a circuit, and closed with power and the combined arrangement the exam sets. This module turns to what a current can do outside a circuit. Run a current through a magnetic field, and the wire carrying it feels a mechanical force. AS91173 calls this the motor effect.
+Module B found how current, voltage and resistance behave inside a circuit, and ended with power and combined circuits. This module asks what a current does outside a circuit. A wire that carries a current through a magnetic field feels a force. AS91173 calls this the motor effect.
 
-The standard allows motors and generators only as a setting for a question, not as content of their own. How the current is fed in, how the coil is mounted, and how it keeps turning are not examined. The force the field puts on a current is examined: how large it is, and which way it points.
+The standard uses motors and generators only as the setting for a question, not as content of their own. How the current enters the coil, how the coil is mounted, and how it keeps turning are not examined. The force the field puts on a current is examined: its size, and its direction.
 
 ---
 
 ## The force on a current in a field
 
-A magnetic field has a strength $B$, measured in tesla ($\text{T}$), as an electric field's strength was measured in volts per metre. A straight length of wire carrying a conventional current $I$ feels a force when it crosses that field. The size of the force is $F = BIL$, where $L$ is the length of wire inside the field, in metres. Wire outside the field, however much of it there is, adds nothing to $L$.
+A magnetic field is a region of space where a magnet, or a wire that carries a current, feels a force. A field exists around every magnet and around every current. The field has a strength $B$. Its unit is the tesla, $\text{T}$. A stronger field puts a larger force on the same current.
+
+A straight wire that carries a conventional current $I$ across the field feels a force. The force comes from the field acting on the moving charges inside the wire. The size of the force is $F = BIL$, where $L$ is the length of wire inside the field, in metres. A larger current, a stronger field or a longer length inside the field each give a larger force. Wire outside the field adds nothing to $L$, however much of it there is.
 
 ```figure
 caption: The force on a current in a field
@@ -58,9 +60,9 @@ questions:
 
 ## Direction: the right-hand rule
 
-A magnetic field has a direction as well as a strength. Outside a magnet, by convention, it runs from the north pole to the south. The force on a current crossing that field is perpendicular to both the field and the current. A flat diagram cannot show that direction in three dimensions, so a rule finds it.
+A magnetic field has a direction as well as a strength. The direction of the field is the direction a compass needle points in it. Outside a magnet, the field runs from the north pole to the south pole. The force on a current that crosses the field is at right angles to both the field and the current. Three directions at right angles to each other need three dimensions. A flat diagram can show only two, so a rule of the hand finds the third.
 
-Point the fingers of the right hand along the field, the thumb along the conventional current, and the force pushes flat out of the palm.
+Hold the right hand flat. Point the fingers along the field. Point the thumb along the conventional current, the direction a positive charge would move. The force on the wire points straight out of the palm.
 
 ```figure
 caption: The right-hand rule, seen from above
@@ -84,7 +86,7 @@ steps:
     note: A wire lies flat on a bench, viewed from directly above. The field points east and the current flows south along the wire, perpendicular to the field, so the force is at full strength. Point the fingers east and the thumb south. The palm faces straight up, so the force lifts the wire off the bench.
 ```
 
-The same rule works in reverse. Given the current and the force, turn the hand until the thumb and the palm match them. The fingers then show where the field points.
+The same rule also finds a missing field. If the question gives the current and the force, turn the hand until the thumb points along the current and the palm faces along the force. The fingers then point along the field.
 
 ```practice
 caption: direction
@@ -124,7 +126,7 @@ questions:
 
 ## Maximum and zero force
 
-$F = BIL$ is the force on a wire crossing the field at right angles, the strongest arrangement. Turn the same wire until it runs along the field lines, and the force drops to zero, however large the current. The wire no longer crosses the field, and only a current that crosses the field feels a push.
+$F = BIL$ gives the force on a wire that crosses the field at right angles. This is the largest force the field can put on that current. If the wire is turned until it runs along the field lines, the force falls to zero, however large the current. The wire no longer crosses the field. Only a current that crosses the field feels a force from it. Between the two positions the force is smaller than $BIL$ and larger than zero. The questions in the standard use the two extremes.
 
 ```figure
 caption: Turning the wire in the field
@@ -152,15 +154,15 @@ questions:
       - note: Only a current that crosses a field feels a force from it, so a current parallel to the field feels none.
 ```
 
-A coil with two sides crossing the field and two sides running along it uses both extremes at once.
+A coil in a motor has two sides that cross the field and two sides that run along it. The two sides that cross the field feel the full force. The two sides that run along it feel none.
 
 ---
 
 ## Motors as context
 
-A coil of wire, free to turn in a magnetic field, is a motor. The standard asks why the coil turns, never how it is built.
+A motor is a coil of wire that is free to turn in a magnetic field. The standard asks why the coil turns, never how the motor is built.
 
-A coil is a loop, so the current runs one way along one side and the opposite way along the side across from it. Where both sides cross the field at right angles, both feel the full force $F = BIL$. The current runs opposite ways along them, so the right-hand rule gives opposite directions for the two forces. One side is pushed one way, the other the opposite way, and the coil turns. The sides that connect them usually run along the field, so they feel no force.
+A coil is a loop of wire. The current flows round the loop, so it runs one way along one side and the opposite way along the side across from it. When both of these sides cross the field at right angles, both feel the full force $F = BIL$. The current runs in opposite directions along the two sides, so the right-hand rule gives opposite directions for the two forces. One side is pushed one way and the other side is pushed the opposite way, so the coil turns. The two sides that connect them usually run along the field, so they feel no force.
 
 The standard does not ask how the current continues to flow as the coil turns, or what carries it in and out. The parts of a motor are not examinable, only the force they produce.
 
@@ -261,8 +263,8 @@ questions:
 
 ## Summary
 
-A current crossing a magnetic field feels a force, $F = BIL$, with $B$ the field's strength, $I$ the current, and $L$ the length inside the field. One rule gives the direction for the whole subject. Point the fingers along the field and the thumb along the conventional current. The force pushes flat out of the palm.
+A current that crosses a magnetic field feels a force, $F = BIL$, where $B$ is the field strength, $I$ is the current, and $L$ is the length of wire inside the field. The right-hand rule gives the direction. Point the fingers along the field and the thumb along the conventional current. The force points straight out of the palm.
 
-The force is greatest when the current crosses the field at right angles, and zero when it runs parallel to the field. A coil's two sides carry current opposite ways round the loop, so they feel opposite forces, and the coil turns. The standard asks nothing about how the current keeps flowing as it turns.
+The force is greatest when the current crosses the field at right angles, and zero when it runs parallel to the field. The two sides of a coil carry current in opposite directions, so they feel opposite forces, and the coil turns. The standard asks nothing about how the current keeps flowing as the coil turns.
 
-The next lesson keeps the same rule but replaces the wire with a single charged particle moving through a field. Its motion takes the place of the current.
+The next lesson keeps the same rule, but replaces the wire with a single charged particle that moves through the field. The motion of the particle takes the place of the current.

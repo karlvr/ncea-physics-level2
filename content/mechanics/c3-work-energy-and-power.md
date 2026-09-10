@@ -2,9 +2,9 @@
 
 ---
 
-C2 conserved momentum through every collision, and named a quantity that generally is not conserved: kinetic energy. This lesson calculates kinetic energy, and every other form energy takes as a system moves, rises, falls, or compresses: work, potential energy, and power. It closes the standard, and it may use anything before it: A1's motion, B1's forces, B4's springs, and the momentum of C1 and C2. Energy is a second record of a system, alongside momentum, and the exam expects both.
+The previous lesson, C2, conserved momentum through every collision. It also named a quantity that a collision does not generally conserve: kinetic energy. This lesson calculates kinetic energy, and the other forms energy takes as an object moves, rises, falls, or compresses a spring: work, potential energy, and power. It closes the standard, and a question may combine it with any earlier topic: motion, forces, springs, and momentum. Energy gives a second way to describe a system, alongside momentum, and the exam expects both.
 
-A force does work when it acts through a displacement. The work done on an object is the energy delivered to it. Kinetic energy, potential energy, and power all build on that one idea, force through distance in joules. They name where the delivered energy sits and how fast it arrived.
+All of these quantities start from one idea. A force does work when it moves an object through a distance, and the work done is the energy given to the object. Kinetic energy and potential energy say where that energy is. Power says how fast it was given.
 
 ---
 
@@ -12,7 +12,7 @@ A force does work when it acts through a displacement. The work done on an objec
 
 ### Work
 
-Work is the energy transferred when a force acts through a displacement: $W = Fd$, in joules. Only the part of the force along the displacement does work. Where the force is at an angle $\theta$ to the motion, the working component is $F\cos\theta$. This is the resolving from A2, used again in B1 to split a force into components.
+Work is the energy a force gives to an object when the force moves the object through a distance. The work $W$ done by a force $F$ through a distance $d$ is $W = Fd$, in joules. One joule is the work done by a force of one newton through one metre. Only the part of the force along the direction of motion does work. Where the force is at an angle $\theta$ to the motion, the part along the motion is $F\cos\theta$, so the work is $W = Fd\cos\theta$. This is the same resolving into components that splits a launch velocity or a force. A force at right angles to the motion has no part along it, and does no work.
 
 ```figure
 caption: Work done by an angled pull
@@ -58,7 +58,9 @@ questions:
 
 ### Kinetic energy
 
-The work done by the net force on an object changes its kinetic energy: $W = \Delta E_k$, where $E_k = \tfrac12mv^2$, in joules. This is the work-energy theorem. It connects force and distance directly to speed, without the acceleration or the time that A1's equations need.
+Kinetic energy is the energy an object has because it is moving. An object of mass $m$ moving at speed $v$ has kinetic energy $E_k = \tfrac12mv^2$, in joules. Doubling the mass doubles the kinetic energy. Doubling the speed multiplies the kinetic energy by four, because the speed is squared.
+
+The work done by the net force on an object changes its kinetic energy: $W = \Delta E_k$. This is the work-energy theorem. A net force along the motion adds kinetic energy, and the speed increases. A net force against the motion, such as a braking force, removes kinetic energy, and the speed decreases. The theorem connects force and distance directly to speed, without the acceleration or the time that the equations of motion need.
 
 ```figure
 caption: Braking force from the work-energy theorem
@@ -100,17 +102,17 @@ questions:
       - math: d = 36\ \text{m}
 ```
 
-Work sets kinetic energy directly, without time. The two braking questions show the gain: the stopping distance follows from the force and the speed alone. A crumple zone reads the same way in energy terms as in C1's impulse terms. The same kinetic energy removed over a longer distance needs a smaller force.
+The work-energy theorem gives the stopping distance from the force and the speed alone, with no time and no acceleration. In a braking question, write the work done by the braking force equal to the kinetic energy removed, $Fd = \tfrac12mv_i^2$, then solve for the unknown. The same idea explains a crumple zone in terms of energy, as impulse explained it in terms of momentum. The same kinetic energy removed over a longer distance needs a smaller force.
 
 ---
 
 ## Potential energy
 
-Work can store energy as well as deliver it to motion. Raise an object, or compress a spring, and the work done on it does not appear as kinetic energy. It is stored as potential energy, and can be recovered in full if nothing else removes it first.
+Potential energy is energy stored in an object because of its position or its shape. Work can store energy as well as give it to motion. Raise an object slowly, or compress a spring, and the work done on it does not appear as kinetic energy. It is stored as potential energy. The stored energy can be recovered in full, as work or as kinetic energy, if nothing else removes it first.
 
 ### Gravitational potential energy
 
-To raise a mass $m$ through a height $\Delta h$ takes a force at least equal to its weight $mg$, acting through that height. The work done, $mg\Delta h$, is stored as gravitational potential energy: $\Delta E_p = mg\Delta h$. The height gained sets it. A track that zigzags up a hill stores the same $E_p$ at the top as one that climbs straight up, because both gain the same height for the same weight.
+Gravitational potential energy is the energy an object stores because of its height. To raise a mass $m$ through a height $\Delta h$ takes an upward force at least equal to the weight $mg$, acting through that height. The work done is force multiplied by distance, $mg\Delta h$. This work is stored as gravitational potential energy: $\Delta E_p = mg\Delta h$. Only the height gained matters, not the path taken. A track that zigzags up a hill stores the same energy at the top as one that climbs straight up, because both gain the same height with the same weight.
 
 ```figure
 caption: Gravitational potential energy gained on a climb
@@ -123,7 +125,7 @@ steps:
 
 ### Elastic potential energy in a spring
 
-B4 gives the same result for a spring. Stretching or compressing it a distance $x$ against $F = -kx$ stores $E_p = \tfrac12kx^2$, the area under the force–extension graph. Nothing changes here. A compressed or stretched spring holds energy as a raised mass does, ready to be released as work.
+Elastic potential energy is the energy a spring stores when it is stretched or compressed. Stretching or compressing a spring of spring constant $k$ by a distance $x$ takes a force that grows with the distance, $F = -kx$. The work done is the area under the force–extension graph, a triangle, and the springs lesson found that area. The work is stored as elastic potential energy: $E_p = \tfrac12kx^2$. A compressed or stretched spring holds energy as a raised mass does, ready to be released as work.
 
 ```figure
 caption: Elastic potential energy in a compressed spring
@@ -174,7 +176,9 @@ questions:
 
 ## Conservation of energy
 
-Where no force removes energy from a system, the total of its kinetic and potential energy stays the same as it changes form: $E_{k,i} + E_{p,i} = E_{k,f} + E_{p,f}$. A falling object exchanges $E_p$ for $E_k$. A spring that launches a mass exchanges its own $E_p$ for the mass's $E_k$, and then for the mass's $E_p$ as it rises. C2 said that a collision does not generally conserve kinetic energy, without saying where the energy goes. Friction, air resistance, and the deformation in a collision all remove energy, and convert it to heat and sound. The equation above balances only once the energy lost as heat or sound is written back in on one side.
+Energy changes from one form to another, but the total amount does not change. This is conservation of energy. Where no force removes energy from a system, the total of its kinetic and potential energy stays the same as the energy changes form: $E_{k,i} + E_{p,i} = E_{k,f} + E_{p,f}$. A falling object loses gravitational potential energy and gains the same amount of kinetic energy. A spring that launches a mass upward loses elastic potential energy. The mass gains that energy as kinetic energy, and then stores it as gravitational potential energy as it rises.
+
+The momentum lessons said that a collision does not generally conserve kinetic energy, without saying where the energy goes. Friction, air resistance, and the deformation in a collision all remove energy from the moving objects and convert it to heat and sound. That energy still exists, but it no longer belongs to the motion. The equation balances only when the energy lost as heat or sound is written on the final side, as a loss term.
 
 ```figure
 caption: A free fall, energy against motion
@@ -184,10 +188,10 @@ steps:
   - math: mgh = \tfrac12mv^2
     note: The mass cancels. Every object that falls from the same height, with no air resistance, reaches the same speed.
   - math: v = \sqrt{2 \times 9.8 \times 1.8} = 5.9\ \text{m s}^{-1}
-    note: A1's $v_f^2 = v_i^2 + 2ad$, with $a=g$ and $v_i=0$, gives the same speed. The energy method and the motion method describe the same fall, and agree.
+    note: The equation of motion $v_f^2 = v_i^2 + 2ad$, with $a=g$ and $v_i=0$, gives the same speed. The energy method and the motion method describe the same fall, and agree.
 ```
 
-Where a force such as friction acts, the equation needs a loss term. The height and the final speed together say how much energy left.
+Where a force such as friction acts, the equation needs a loss term. The potential energy at the top comes from the height. The kinetic energy at the bottom comes from the final speed. The difference between them is the energy that friction removed.
 
 ```figure
 caption: Energy lost to friction on a ramp
@@ -233,7 +237,7 @@ questions:
 
 ## Power
 
-Power is the rate at which energy is transferred, or work is done: $P = \dfrac{W}{t}$, in watts, one joule per second. Two systems can do the same work in very different times. A run to the same height takes less time than a walk, and delivers more power.
+Power is how fast work is done, or how fast energy is transferred. The power $P$ is the work $W$ divided by the time $t$ it took: $P = \dfrac{W}{t}$, in watts. One watt is one joule per second. Two people can do the same work in very different times. A run up a flight of stairs does the same work against gravity as a walk up the same stairs, because the height gained is the same. The run takes less time, so it delivers more power.
 
 ```figure
 caption: Average power on a climb
@@ -245,7 +249,7 @@ steps:
   - math: P = 140\ \text{W}
 ```
 
-The 2024 report notes that candidates "struggled with more complex explanations, particularly in relation to work and power". The three quantities are easy to calculate separately and easy to confuse in a comparison. Two tracks to the same hut at the same height do the same work against gravity, $W = mg\Delta h$, whichever way they climb. The height gained fixes it, not the path. A short, steep track needs a larger force, because the same work is done over a shorter distance. A long, gentle track needs less force, spread over more distance. Power depends on time, not distance. The track climbed faster delivers more power, whichever one it is.
+The 2024 report notes that candidates "struggled with more complex explanations, particularly in relation to work and power". Work, force, and power are easy to calculate separately and easy to confuse in a comparison. Compare the three quantities one at a time. Two tracks to the same hut do the same work against gravity, $W = mg\Delta h$, because the height gained is the same, whatever the path. The force is different. A short, steep track needs a larger force, because the same work is done over a shorter distance, $W = Fd$. A long, gentle track needs a smaller force, spread over a longer distance. The power is different again. Power depends on time, not on distance. The track climbed in less time delivers more power, whichever track it is.
 
 ```practice
 caption: power
@@ -348,7 +352,7 @@ questions:
     grade: excellence
     working:
       - math: m_1v_{1i} = (m_1+m_2)v_f
-        note: Momentum is conserved through the collision, as in C2.
+        note: Momentum is conserved through the collision, so the total before equals the total after.
       - math: 200 \times 3.0 = 500 \times v_f
       - math: v_f = 1.2\ \text{m s}^{-1}
         note: Find the combined speed first. The final kinetic energy needs it.
@@ -361,6 +365,6 @@ questions:
 
 ## Summary
 
-Work is force through distance, $W=Fd$, or $W=Fd\cos\theta$ where the two are not aligned. Work done on an object becomes its kinetic energy, $E_k = \tfrac12mv^2$, or is stored as potential energy. Gravitational potential energy is $\Delta E_p = mg\Delta h$. Elastic potential energy is $E_p = \tfrac12kx^2$, from B4. The total is conserved wherever nothing removes it. The equation balances only once the energy lost as heat, sound, or deformation is written back in. That is the answer C2 left open. Power is the rate of all of it, $P = \dfrac{W}{t}$.
+Work is the energy a force gives to an object when it moves the object through a distance, $W=Fd$, or $W=Fd\cos\theta$ where the force is at an angle to the motion. Work done on an object becomes its kinetic energy, $E_k = \tfrac12mv^2$, or is stored as potential energy. Gravitational potential energy is $\Delta E_p = mg\Delta h$. Elastic potential energy is $E_p = \tfrac12kx^2$, from the springs lesson, B4. The total energy is conserved wherever nothing removes it. Where friction, air resistance, or a collision removes energy, the equation balances only when the energy lost as heat, sound, or deformation is written in as a loss term. That is where the kinetic energy lost in the collisions of C2 goes. Power is the rate at which work is done, $P = \dfrac{W}{t}$.
 
 That is the whole of AS91171: motion, force, and energy, three ways of describing the same physical world. Check one against another wherever a question allows it. From here the preparation is the papers themselves, 2023, 2024, and 2025, sat under timed conditions and marked against the schedule for that year.

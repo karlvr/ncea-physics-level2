@@ -2,15 +2,17 @@
 
 ---
 
-Mechanics builds its forces from contact and from weight: a push, a pull, a spring's stretch, $F_w = mg$ pulling everything down. Electricity adds a force with nothing touching. A charge inside a field feels a push because the field is there. The simplest field the standard sets is the one between two parallel charged plates, uniform between them. This lesson finds the strength of that field and what it does to a charge inside it.
+In mechanics, a force needs contact or weight: a push, a pull, the stretch of a spring, or $F_w = mg$ pulling everything down. Electricity adds a force with nothing touching. A charge in an electric field feels a push from the field. The simplest field in the standard is the one between two parallel charged plates. This lesson finds the strength of that field and the force it puts on a charge.
 
-The two relationships come from the resource sheet: $E = \dfrac{V}{d}$ for the field, and $F = Eq$ for the push it gives a charge. The lesson ends with a force from mechanics: a charged drop held still between the plates, because the electric force pushing it one way balances its weight pulling the other.
+Both relationships are on the resource sheet: $E = \dfrac{V}{d}$ for the strength of the field, and $F = Eq$ for the force on a charge. The lesson ends with a charged drop held still between the plates. The electric force pushes the drop up, its weight pulls it down, and the two forces balance.
 
 ---
 
 ## The field between the plates
 
-Connect two flat, parallel plates to a cell or a power supply. One becomes positively charged, and the other negatively charged by the same amount. A field appears between them: a region where any charge placed there feels a force, whether or not a charge is there. The field points from the positive plate to the negative plate. It is uniform: the same size and the same direction at every point between the plates.
+An electric field is a region of space where a charge feels a force. The field is there whether or not a charge is in it. A charge only shows that the field is there.
+
+Connect two flat, parallel plates to a cell. One plate becomes positive, and the other becomes negative by the same amount. The space between the plates is now an electric field. The field points from the positive plate to the negative plate. This is the direction of the force on a positive charge. Between the plates the field is uniform. It has the same strength and the same direction at every point.
 
 ```figure
 caption: The field between two plates
@@ -48,9 +50,9 @@ steps:
     note: The field between the plates is drawn as evenly spaced parallel lines, pointing from the positive plate to the negative plate.
 ```
 
-A field line carries two pieces of information. Its direction shows the direction of the force a positive charge would feel there. The even spacing shows the field has the same strength everywhere between the plates. Only very close to the edges of the plates does the field weaken and curve outward. Well inside them it keeps the same straight, even pattern, and the standard's questions treat it as uniform throughout.
+A field line is drawn to show two things. Its direction is the direction of the force on a positive charge at that point. The spacing between the lines shows the strength of the field. Lines that are close together mean a strong field. Between the plates the lines are evenly spaced, because the field has the same strength everywhere. Near the edges of the plates the field weakens and the lines curve outward. The standard's questions ignore the edges and treat the field as uniform throughout.
 
-Because the direction and strength do not change, a single number describes the whole field.
+Because the strength and the direction are the same at every point, one number describes the whole field.
 
 ```practice
 caption: field direction
@@ -88,7 +90,7 @@ questions:
 
 ## Field strength
 
-Field strength $E$ says how strong the field is between the plates. It depends on two things: the voltage $V$ across them, set by the supply, and the distance $d$ between them.
+Field strength $E$ measures how hard the field pushes on a charge. It is the force on each coulomb of charge. A field of $300\ \text{V m}^{-1}$ puts a force of $300\ \text{N}$ on one coulomb, and a proportionally smaller force on a smaller charge. Between parallel plates, the field strength depends on two things: the voltage $V$ across the plates and the distance $d$ between them.
 
 ```figure
 caption: Finding the field strength
@@ -100,9 +102,9 @@ steps:
   - math: E = 300\ \text{V m}^{-1}
 ```
 
-Doubling the voltage doubles the field. Doubling the separation halves the field for the same voltage, because the same voltage is spread over twice the distance. Field strength has the unit $\text{V m}^{-1}$. Because $F = Eq$ gives the same quantity as force per charge, $\text{N C}^{-1}$ is also correct, and the examiner accepts either.
+A larger voltage gives a stronger field. Doubling the voltage doubles the field strength. A larger separation gives a weaker field. Doubling the separation halves the field strength, because the same voltage is spread over twice the distance. The unit of field strength is $\text{V m}^{-1}$, volts per metre, from $E = \dfrac{V}{d}$. The unit $\text{N C}^{-1}$, newtons per coulomb, is the same quantity from $F = Eq$. The examiner accepts either.
 
-Field strength is a single number. The force on any charge inside the field comes from it.
+Because the field is uniform, one value of $E$ describes the whole space between the plates. The force on any charge, at any point between the plates, comes from that one value.
 
 ```practice
 caption: field strength
@@ -132,7 +134,7 @@ questions:
 
 ## Force on a charge
 
-A charge $q$ anywhere inside the field feels a force $F = Eq$. The relationship is the same for every charge, because the field is uniform. A larger charge feels a proportionally larger force. A charge near one plate feels the same force as one in the middle, because the field does not change across the gap.
+A charge $q$ anywhere in the field feels a force $F = Eq$. The force is the field strength multiplied by the charge. A larger charge feels a proportionally larger force. A charge near one plate feels the same force as a charge in the middle, because the field strength is the same at both places.
 
 ```figure
 caption: Finding the force on a charge
@@ -144,11 +146,11 @@ steps:
   - math: F = 1.2 \times 10^{-3}\ \text{N}
 ```
 
-The direction depends on the sign of the charge, not on the field alone. A positive charge feels a force in the direction of the field, from the positive plate toward the negative one. A negative charge feels the reverse: a force toward the positive plate, against the field. An object with no charge feels no force, however strong the field. $F = Eq$ with $q = 0$ is zero. The 2025 report's Not Achieved list includes candidates who *stated that an object with no charge experienced an electrostatic force when in a uniform electric field*.
+The direction of the force depends on the sign of the charge. A positive charge feels a force in the direction of the field, from the positive plate toward the negative plate. A negative charge feels a force in the opposite direction, toward the positive plate. An object with no charge feels no force, however strong the field is, because $F = Eq$ with $q = 0$ is zero. The 2025 report's Not Achieved list includes candidates who *stated that an object with no charge experienced an electrostatic force when in a uniform electric field*.
 
-A charge that enters the field from the side, moving parallel to the plates, keeps that sideways motion, because the force acts only across the gap. Across the gap the constant force gives a constant acceleration, as gravity does for a projectile in mechanics. The charge curves toward one plate along a parabola. A positive charge curves toward the negative plate, and a negative charge toward the positive plate.
+A charge can enter the field from the side, moving parallel to the plates. The electric force acts only across the gap, so nothing changes the sideways motion. Across the gap, the constant force gives the charge a constant acceleration toward one plate. This is the same motion as a projectile in mechanics, where gravity gives a constant acceleration downward. The charge follows a parabola. A positive charge curves toward the negative plate, and a negative charge curves toward the positive plate.
 
-Field strength and force on a charge answer two separate questions: what the field is, and what it does to a charge inside it. A problem that gives only a voltage and a charge asks both in sequence.
+A question that gives a voltage, a separation and a charge needs two steps. First find the field strength from the voltage and the separation. Then find the force on the charge from the field strength.
 
 ```practice
 caption: force on a charge
@@ -182,7 +184,7 @@ questions:
 
 ## Balancing the electric force and weight
 
-A charge inside the field also has weight, $F_w = mg$, acting straight down whatever the field does. For the right combination of voltage, charge and mass, the electric force cancels the weight exactly, and the charge hangs still in the field. Millikan's oil-drop experiment used this balance to measure the charge on a single electron.
+A charged object in the field also has weight, $F_w = mg$, which acts straight down whatever the field does. If the electric force on the object points up and has the same size as the weight, the two forces cancel, and the object hangs still in the field. Millikan's oil-drop experiment used this balance to measure the charge on a single electron.
 
 ```figure
 caption: The two forces on a stationary drop
@@ -206,11 +208,11 @@ steps:
     note: Stationary, so the two forces are equal in size and opposite in direction.
 ```
 
-Millikan's drops picked up a negative charge from friction as they were sprayed between the plates. For the electric force on a negative charge to point upward, against its weight, the field must point downward. That is the arrangement drawn earlier, with the upper plate positive.
+Millikan's drops picked up a negative charge from friction as they were sprayed between the plates. The force on a negative charge is opposite to the field. For that force to point up, the field must point down, so the upper plate must be positive.
 
-A drop that stays still has a net force of zero, which is the condition for equilibrium in mechanics. Only two forces act on the drop, so the two are equal in size and opposite in direction: the electric force $Eq$ upward, and the weight $mg$ downward.
+A drop that stays still has zero net force. This is the equilibrium condition from mechanics. Only two forces act on the drop, the electric force $Eq$ upward and the weight $mg$ downward. Two forces add to zero only when they are equal in size and opposite in direction, so $Eq = mg$.
 
-$Eq = mg$ is on no resource sheet. It exists only where this lesson's electric force meets weight from mechanics. The sheet carries neither $F_w = mg$ nor the value of $g$. The question supplies $g = 9.8\ \text{m s}^{-2}$. The electric force also depends on the voltage through $E = \dfrac{V}{d}$, so all three relationships in this lesson combine into one equation.
+The resource sheet does not print $Eq = mg$. It also does not print $F_w = mg$ or the value of $g$. A question supplies $g = 9.8\ \text{m s}^{-2}$. Write the balance yourself: the electric force $Eq$ equals the weight $mg$. The field strength comes from the voltage, $E = \dfrac{V}{d}$, so the balance connects the voltage, the separation, the charge and the mass in one equation.
 
 ```figure
 caption: Finding the voltage that holds a drop stationary
@@ -222,7 +224,7 @@ steps:
   - math: Eq = mg
     note: Only two forces act, so the two are equal in size and opposite in direction.
   - math: \dfrac{V}{d}q = mg
-    note: Field strength is voltage over separation, so the voltage carries the size of the electric force.
+    note: Field strength is voltage divided by separation. Substitute it, so the voltage appears in the balance.
   - math: V = \dfrac{mgd}{q}
     note: Rearranged for the voltage, the quantity the supply sets.
   - math: V = \dfrac{5.0 \times 10^{-15}\ \text{kg} \times 9.8\ \text{m s}^{-2} \times 2.0 \times 10^{-3}\ \text{m}}{7.0 \times 10^{-19}\ \text{C}}
@@ -230,7 +232,7 @@ steps:
   - math: V = 1.4 \times 10^{2}\ \text{V}
 ```
 
-The method is the same whichever quantity a question asks for: the voltage, the charge on the drop, or its mass. State the balance, substitute the field strength, and solve for the one unknown. The balance says what keeps the drop still, not what happens once it moves.
+The method is the same whichever quantity the question asks for: the voltage, the charge on the drop, or its mass. State the balance, substitute the field strength, and solve for the one unknown. The balance describes a drop that stays still. It says nothing about a drop that moves.
 
 ```practice
 caption: balancing the forces
@@ -376,8 +378,8 @@ questions:
 
 ## Summary
 
-Two parallel plates set up a field that is uniform between them: the same size and the same direction everywhere, from the positive plate to the negative plate. One number, the field strength $E = \dfrac{V}{d}$, describes it throughout. The field pushes on any charge inside it, $F = Eq$, in the direction of the field for a positive charge and against it for a negative one.
+An electric field is a region where a charge feels a force. Between two parallel plates the field is uniform: the same strength and the same direction at every point, from the positive plate to the negative plate. One number, the field strength $E = \dfrac{V}{d}$, describes the whole field. The field pushes on any charge in it with a force $F = Eq$. The force is in the direction of the field for a positive charge, and opposite to the field for a negative charge.
 
-A charge's weight never goes away. Where the electric force equals it, $Eq = mg$, the charge hangs still. This balance combines the field from this lesson with weight from mechanics, and is not on the resource sheet. It was Millikan's method for measuring the electron's charge.
+A charged object also has weight. When the electric force on it is equal and opposite to its weight, $Eq = mg$, the object hangs still. This balance is not on the resource sheet. It was Millikan's method for measuring the charge on the electron.
 
-The next lesson asks what energy a charge gains or loses when it moves through the field instead of being held still.
+The next lesson lets the charge move through the field, and finds the energy it gains or loses.

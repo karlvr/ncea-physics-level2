@@ -2,30 +2,30 @@
 
 ---
 
-C1 found the force on a whole current crossing a magnetic field: many charges in a wire, all pushed the same way at once. A current is charge in motion, so the same field pushes a single moving charge too, with no wire to carry it. An electron in a vacuum tube, an ion in the upper atmosphere, or a proton in an accelerator. This lesson finds the force on one charge alone.
+C1 found the force on a current that crosses a magnetic field. A current is many charges in a wire, all moving the same way, and the field pushes all of them at once. The same field pushes a single moving charge too, with no wire to carry it: an electron in a vacuum tube, an ion in the upper atmosphere, or a proton in an accelerator. This lesson finds the force on one charge alone.
 
-The relationship comes from C1's force. The resource sheet's $F = Bqv$ is $F = BIL$ with a single charge's motion in place of a whole current. The same right-hand rule gives its direction, with one addition C1 did not need: the sign of the charge. A charge free under this force, with nothing else acting on it, does not travel in a straight line.
+The relationship is on the resource sheet as $F = Bqv$. It comes from $F = BIL$, with the motion of one charge in place of a whole current. The same right-hand rule gives the direction of the force, with one addition that a wire did not need: the sign of the charge. A charge with no other force on it does not travel in a straight line. It moves in a circle.
 
 ---
 
 ## The force on a moving charge
 
-A current is charge flowing past a point, $I = \dfrac{q}{t}$, Module B's definition. Inside a magnetic field, the length that matters is the distance a charge covers while it is in the field, $L = vt$ for a charge at speed $v$. Substitute both into $F = BIL$. A relationship about a whole wire becomes one about a single charge crossing the field.
+A current is the charge that flows past a point each second. A charge $q$ that passes in a time $t$ is a current $I = \dfrac{q}{t}$. One moving charge is a current on its own. The length of wire $L$ in $F = BIL$ becomes the distance the charge travels while it is in the field. A charge at speed $v$ travels a distance $L = vt$ in the time $t$. Substitute the current and the length into $F = BIL$. The time $t$ cancels, and the force on the single charge is $F = Bqv$.
 
 ```figure
 caption: From a current to a single charge
 steps:
   - math: F = BIL
-    note: The force on a current crossing a field, from C1. One moving charge is the same thing, seen close up.
+    note: The force on a current that crosses a field. A current is moving charge, so one moving charge feels the same kind of force.
   - math: I = \dfrac{q}{t} \qquad L = vt
-    note: The charge takes the place of the current. It takes time $t$ to cross the length it travels at speed $v$.
+    note: A charge $q$ that passes in a time $t$ is a current $I$. In that time, at speed $v$, the charge travels a length $L$.
   - math: F = B \times \dfrac{q}{t} \times vt
     note: Substitute both into $F = BIL$.
   - math: F = Bqv
     note: The time $t$ cancels. The force on one moving charge depends only on the charge, the field, and its speed, not on how long the crossing takes.
 ```
 
-$F = Bqv$ is the resource sheet's form: $B$ the field strength in tesla, $q$ the size of the charge in coulombs, and $v$ its speed in metres per second, for a charge crossing the field at right angles. The resource sheet gives the electron's charge as $-1.60\times10^{-19}\ \text{C}$ and its mass as $9.11\times10^{-31}\ \text{kg}$. The size of the force uses the magnitude of the charge. The direction rule carries the sign.
+The resource sheet prints $F = Bqv$. Here $B$ is the field strength in tesla, $q$ is the size of the charge in coulombs, and $v$ is the speed of the charge in metres per second. The relationship holds for a charge that crosses the field at right angles. A larger charge, a stronger field or a faster charge each give a larger force. The resource sheet gives the charge on the electron as $-1.60\times10^{-19}\ \text{C}$ and its mass as $9.11\times10^{-31}\ \text{kg}$. The size of the force uses the size of the charge, without the sign. The sign decides only the direction of the force.
 
 ```figure
 caption: The force on a moving charge
@@ -73,7 +73,7 @@ questions:
 
 ## Direction: the right-hand rule
 
-A magnetic field has a direction. The force it puts on a moving charge follows the rule C1 used for a current, because a current is charge in motion. Point the fingers of the right hand along the field and the thumb along the direction a positive charge moves. The force pushes flat out of the palm.
+A magnetic field has a direction, from the north pole to the south pole outside a magnet. The force on a moving charge is at right angles to both the field and the velocity of the charge. The right-hand rule that gives the force on a current also gives the force on a charge, because a current is charge in motion. Hold the right hand flat. Point the fingers along the field. Point the thumb along the direction a positive charge moves. The force points straight out of the palm.
 
 ```figure
 caption: The right-hand rule, applied to a moving charge
@@ -97,9 +97,9 @@ steps:
     note: A positive charge moves east through a field that points south, viewed from above. Point the fingers south, along the field, and the thumb east, along the charge's velocity. The palm faces down, so the force pushes the charge into the page.
 ```
 
-A negative charge feels the same size of force, from the same position of the hand, but reversed. Fingers along the field, thumb along the direction the charge moves, as before. The push on a negative charge is opposite to what the palm shows. The electron is the charge the questions set most often. Its velocity gives the thumb, as a positive charge's would, and the force it feels is the reverse of the rule's answer.
+A negative charge feels a force of the same size, in the opposite direction. The hand is held in the same position: fingers along the field, thumb along the direction the charge moves. The force on the negative charge is then opposite to the direction the palm faces. The questions set the electron most often. Its velocity gives the direction of the thumb, as for a positive charge, and the force on it is the reverse of the direction the palm faces.
 
-Every direction question in this module reduces to the same steps. Fingers on the field. Thumb on the charge's velocity. For a negative charge only, reverse the answer.
+Every direction question in this module uses the same three steps. Point the fingers along the field. Point the thumb along the velocity of the charge. If the charge is negative, reverse the direction the palm gives.
 
 ```practice
 caption: direction
@@ -142,18 +142,18 @@ questions:
 
 ## Maximum and zero force
 
-$F = Bqv$ holds for a charge crossing the field at right angles, the strongest arrangement, as C1 found for a current. A charge moving along the field lines feels no magnetic force, however fast it travels. It never crosses the field, and only motion that crosses a field feels a push from it.
+$F = Bqv$ gives the force on a charge that crosses the field at right angles. This is the largest force the field can put on that charge at that speed, as it is for a current. A charge that moves along the field lines feels no magnetic force, however fast it travels. It never crosses the field. Only motion that crosses the field produces a force.
 
 ```figure
 caption: Turning the charge's path through the field
 steps:
   - math: F = 0.25 \times 1.60\times10^{-19} \times 3.0\times10^6 = 1.2\times10^{-13}\ \text{N}
-    note: A charge crossing the field at right angles. The full speed feels the push.
+    note: A charge crossing the field at right angles. The whole velocity crosses the field, so the force has its full size.
   - math: F = 0\ \text{N}
     note: The same charge moving along the field lines instead. No force at all, however fast it travels.
 ```
 
-Between these two extremes the force takes every intermediate size. It is largest when the charge crosses at right angles, and shrinks to zero as the path turns toward the field lines. Every circular path in this module crosses the field at right angles, because only there does the charge feel the full force.
+Between these two extremes the force takes every size in between. It is largest when the charge crosses the field at right angles, and falls to zero as the path turns toward the field lines. Every circular path in this module is for a charge that crosses the field at right angles, where the charge feels the full force.
 
 ```practice
 caption: maximum and zero
@@ -176,9 +176,9 @@ questions:
 
 ## The circular path
 
-The force $F = Bqv$ points where the palm faces, and that direction is always perpendicular to the charge's velocity. Whatever angle the velocity makes with the field, the palm can never face along the thumb. A force perpendicular to a velocity cannot add speed or take speed away. It can only turn the velocity. A charge crossing a uniform field, with nothing else acting on it, keeps the same speed and turns without slowing down or speeding up.
+The force $F = Bqv$ points where the palm faces. The palm can never face along the thumb, so the force is always at right angles to the velocity of the charge. A force at right angles to a velocity cannot make the charge faster or slower. It can only change the direction of the velocity. A charge that crosses a uniform field, with no other force on it, keeps the same speed and turns.
 
-Mechanics calls a net force that stays the same size and always points at one centre a centripetal force, and the path it produces is a circle. The magnetic force is the only force on an isolated charge in a field, so it alone supplies that centripetal force. One force, described by two relationships at once.
+A force that stays the same size and always points toward one centre is a centripetal force. In mechanics, a centripetal force makes an object move in a circle at constant speed. The magnetic force on the charge has a constant size, because the speed and the field strength do not change. It always points at right angles to the velocity, toward one centre. The magnetic force is the only force on the charge, so it is the centripetal force, and the charge moves in a circle.
 
 ```figure
 caption: One instant of a charge's circular path
@@ -210,7 +210,7 @@ steps:
     note: The magnetic force points toward the centre of the circle at every instant, always perpendicular to the velocity it is turning.
 ```
 
-Two relationships describe the same force: $F = Bqv$ from the field, and $F_c = \dfrac{mv^2}{r}$ from circular motion in mechanics, where $m$ is the mass of the charge. Setting them equal connects this module to mechanics.
+Two relationships give the size of the same force. $F = Bqv$ gives it from the field. $F_c = \dfrac{mv^2}{r}$ gives it from circular motion in mechanics, where $m$ is the mass of the charge and $r$ is the radius of the circle. The two are the same force, so they are equal, and the radius follows.
 
 ```figure
 caption: From force to radius
@@ -227,7 +227,7 @@ steps:
     note: Rearranged for the radius. A faster or heavier charge traces a wider circle. A stronger field or a bigger charge pulls it into a tighter one.
 ```
 
-$r = \dfrac{mv}{Bq}$ is on no resource sheet. It exists only where C2's force meets the centripetal force from mechanics.
+The resource sheet does not print $r = \dfrac{mv}{Bq}$. It comes from setting the magnetic force $F = Bqv$ equal to the centripetal force $F_c = \dfrac{mv^2}{r}$. Remember it, or derive it again from the two forces.
 
 ```figure
 caption: The radius of an electron's path
@@ -239,7 +239,7 @@ steps:
   - math: r = 8.5\times10^{-3}\ \text{m}
 ```
 
-The circle forms only where the charge crosses the field at right angles, the condition that gives $F = Bqv$ its full size. Every worked example and question in this module assumes it.
+The circle forms only when the charge crosses the field at right angles. That is the condition that gives $F = Bqv$ its full size. Every worked example and question in this module assumes it.
 
 ```practice
 caption: the radius of the path
@@ -337,7 +337,7 @@ questions:
     grade: excellence
     working:
       - math: V = \dfrac{\Delta E}{q} \quad\Rightarrow\quad \Delta E_p = qV
-        note: The accelerating voltage gives the electron its speed, as in A2's electron gun. Find that speed first. The radius needs it.
+        note: The accelerating voltage gives the electron its kinetic energy, and so its speed. Find the speed first. The radius needs it.
       - math: E_k = \Delta E_p \quad\Rightarrow\quad \dfrac{1}{2}mv^2 = qV
       - math: v = \sqrt{\dfrac{2qV}{m}} = \sqrt{\dfrac{2 \times 1.60\times10^{-19} \times 250}{9.11\times10^{-31}}}
       - math: v = 9.4\times10^{6}\ \text{m s}^{-1}
@@ -350,8 +350,8 @@ questions:
 
 ## Summary
 
-A single moving charge feels the same force a whole current does, $F = Bqv$ in place of $F = BIL$, from the same right-hand rule. Fingers along the field, thumb along the direction a positive charge moves, palm giving the force. A negative charge feels the reverse of that answer. The rule always gives a positive charge's force first.
+A single moving charge feels the same kind of force as a whole current. The relationship is $F = Bqv$ in place of $F = BIL$. The same right-hand rule gives the direction: fingers along the field, thumb along the direction a positive charge moves, and the force out of the palm. The rule always gives the force on a positive charge. A negative charge feels the reverse.
 
-The force is greatest when the charge crosses the field at right angles, and zero when it moves along the field lines, as C1 found for a current. A charge crossing at right angles, free of any other force, cannot be sped up or slowed by a force that is always perpendicular to its velocity. It can only be turned, into the circular path mechanics described. Setting $F = Bqv$ equal to $F_c = \dfrac{mv^2}{r}$ gives the radius of that circle, $r = \dfrac{mv}{Bq}$. This is the one relationship in this module built from two others.
+The force is greatest when the charge crosses the field at right angles, and zero when it moves along the field lines, as for a current. The force is always at right angles to the velocity, so it cannot make the charge faster or slower. It can only turn the charge, and with no other force acting, the path is a circle. Setting $F = Bqv$ equal to $F_c = \dfrac{mv^2}{r}$ gives the radius of that circle, $r = \dfrac{mv}{Bq}$. This relationship is not on the resource sheet.
 
-The next lesson reverses the arrangement. It puts the charge inside a conductor that is carried across the field, and reads a new quantity from the same force.
+The next lesson reverses the arrangement. A conductor is moved across the field, and the same force on the charges inside it produces a voltage.

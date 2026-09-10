@@ -2,13 +2,13 @@
 
 ---
 
-A1 described a wave moving freely: amplitude, wavelength, frequency and period, related by $v = f\lambda$ and $f = \dfrac{1}{T}$, and drawn as wavefronts or as rays perpendicular to them. Nothing in that description says what happens when the wave meets a wall, crosses into a different medium, or meets another wave. Those three encounters are this lesson. Reflection sends a wave back the way it came. Refraction lets it continue with a new speed. Superposition is what a wave's displacement does, briefly, wherever it shares a place with another wave.
+A1 described a wave that moves freely: its amplitude, wavelength, frequency and period, related by $v = f\lambda$ and $f = \dfrac{1}{T}$, and drawn as wavefronts or as rays. That description does not say what happens when the wave meets a wall, crosses into a different medium, or meets another wave. This lesson covers those three meetings. Reflection sends a wave back the way it came. Refraction lets the wave continue into the new medium at a new speed. Superposition is the adding of two waves' displacements where the waves overlap.
 
 ---
 
 ## Reflection at a boundary
 
-Reflection happens when a wave meets a boundary that sends it back into the medium it came from: a wall, a cliff face, a mirror. The wave leaves at the same angle it arrived. Both angles are measured from the **normal**, the line perpendicular to the boundary at the point where the wave strikes it. They are never measured from the surface. The rule holds for any wave, water, sound or light, because it comes from the geometry of the bounce and not from a property of one kind of wave.
+Reflection is a wave bouncing back from a boundary into the medium it came from. A boundary is a surface where the medium ends or changes: a wall, a cliff face, a mirror, the barrier in a ripple tank. The wave leaves the boundary at the same angle it arrived. Both angles are measured from the **normal**. The normal is a line drawn perpendicular to the boundary at the point where the wave strikes it. The angles are never measured from the surface itself. The rule holds for every kind of wave, water, sound or light. It comes from the geometry of the bounce, not from a property of one kind of wave.
 
 ```figure
 caption: A wave reflecting off a straight boundary
@@ -34,7 +34,7 @@ steps:
     note: Drawn symmetric because the two angles are always equal, whatever angle the wave arrives at. The $45^\circ$ here is not special.
 ```
 
-The incoming ray's angle from the normal is the **angle of incidence**. The outgoing ray's angle from the normal is the **angle of reflection**. The law of reflection says the two are always equal.
+The incoming ray's angle from the normal is the **angle of incidence**. The outgoing ray's angle from the normal is the **angle of reflection**. The law of reflection says the two angles are always equal. A question that gives one angle from the normal gives the other. If a question gives an angle measured from the surface, subtract it from $90^\circ$ to find the angle from the normal.
 
 ```practice
 caption: the law of reflection
@@ -52,13 +52,13 @@ questions:
       - note: "The angle of incidence equals the angle of reflection: $62^\\circ$."
 ```
 
-Reflection changes a wave's direction and, for a pulse, sometimes its phase. It never changes the speed. The wave stays in the medium it arrived in, so it leaves at the speed it arrived.
+Reflection changes the direction of a wave. It never changes the speed. The wave stays in the medium it arrived in, and the medium sets the speed, so the wave leaves at the speed it arrived. For a pulse, reflection can also turn the pulse upside down.
 
 ---
 
 ## Phase change on reflection
 
-A pulse is a single disturbance sent along a rope or a spring: one crest, with no repeat behind it. It is drawn as a triangle, a short rise and an equal fall. A pulse shows something about reflection that a continuous wave hides: whether the reflected pulse returns the same side up as it left, or inverted.
+A pulse is a single disturbance sent along a rope or a spring: one crest, with no repeat behind it. It is drawn as a triangle, a short rise and an equal fall. The phase of a reflected pulse is the side of the rope it returns on. An upright pulse returns on the same side it arrived on. An inverted pulse returns on the opposite side. A pulse shows this change clearly. A continuous wave hides it, because one crest looks like the next. The side the pulse returns on depends on the end it reflects off.
 
 ```figure
 caption: A pulse reflecting off a fixed end
@@ -144,15 +144,15 @@ questions:
       - note: At the free end, nothing holds the rope at zero displacement, so the reflected pulse returns on the side it arrived on. It is upright.
 ```
 
-Whether a pulse returns inverted or upright depends only on what it reflects off, not on its own height or shape. The same rule holds at a boundary that is not an end, but a change from one rope to another.
+Whether a pulse returns inverted or upright depends only on the end it reflects off. Its own height and shape make no difference. A fixed end inverts the pulse. A free end leaves it upright. The same rule holds at a join between two ropes, where the rope does not end but changes.
 
 ---
 
 ## Refraction
 
-A rope does not need to end to change what it does to a pulse. It can continue as a different rope, denser or lighter. A water wave crosses in the same way from deep water into shallow. Refraction is a wave's change of speed at such a boundary. The wave continues into the new medium instead of turning back.
+Refraction is the change of speed of a wave when it crosses from one medium into another. The wave continues into the new medium instead of turning back. A rope can continue as a different rope, denser or lighter. The join is a boundary between two media. A water wave crosses a boundary of the same kind when it moves from deep water into shallow water. The depth of the water sets the speed of a water wave, so deep water and shallow water act as two different media.
 
-For a continuous wave the frequency cannot change at the boundary. The source fixes it: how often a dripper taps the surface, how often a source oscillates. That rate carries into the new medium unchanged. Since $v = f\lambda$ and $f$ is fixed, a wave that slows down must shorten its wavelength. A wave that speeds up lengthens it.
+The frequency of a continuous wave does not change at the boundary. The source sets the frequency. A dripper taps the surface a fixed number of times each second, and each tap makes one crest. Every crest that reaches the boundary continues into the new medium. So the same number of crests arrive each second on both sides of the boundary, and the frequency is the same on both sides. The speed does change, and $v = f\lambda$ connects the speed, the frequency and the wavelength. With the frequency $f$ fixed, a wave that slows down must have a shorter wavelength. A wave that speeds up has a longer wavelength. So a question about a wave crossing a boundary has three steps. Find the frequency from the values in the first medium. Keep that frequency in the second medium. Then use $v = f\lambda$ with the new speed or the new wavelength.
 
 ```figure
 caption: A wave crossing from deep into shallow water
@@ -166,9 +166,9 @@ steps:
     note: The frequency is the dripper's own rate, unchanged by the depth of water it drives.
 ```
 
-The amplitude changes too. The wave is slower but carries the same energy, so the water piles higher. The amplitude increases as the wave enters the shallows.
+The amplitude changes too. The wave carries the same energy into the shallow water, but it now moves more slowly. The same energy is packed into a shorter length of water, so the water piles higher. The amplitude increases as the wave enters the shallows.
 
-A wave that meets a boundary square-on keeps its direction. Only its speed and wavelength change on the far side. A wave that meets the boundary at an angle changes direction as well. The edge of the wavefront that reaches the new medium first changes speed before the rest of the wavefront does, so the ray bends at the boundary. The angle of the bend follows from the same change in speed. Snell's law, in Module B, turns it into an exact number.
+A wave that meets a boundary square-on keeps its direction. Only its speed and wavelength change on the far side. A wave that meets the boundary at an angle changes direction as well. One end of each wavefront reaches the new medium first. That end slows down while the rest of the wavefront still moves at the old speed. The wavefront turns, so the ray bends at the boundary. The size of the bend depends on the size of the change in speed. A later lesson, on Snell's law, gives the exact angle.
 
 ```figure
 caption: A ray kinking at a boundary
@@ -216,7 +216,7 @@ questions:
       - note: With $f$ fixed, $v = f\lambda$ forces the wavelength to change to match the new speed. The wavelength changes, and the frequency cannot.
 ```
 
-A single pulse has no wavelength or frequency to compare, so refraction shows only as a change of speed. When a pulse crosses from a less dense rope into a denser one, the transmitted part continues more slowly. The reflected part returns inverted, because the denser rope behaves like a fixed end. When a pulse crosses into a less dense rope, the transmitted part speeds up and the reflected part returns upright, as from a free end.
+A single pulse has no wavelength and no frequency, so for a pulse refraction shows only as a change of speed. At a join between two ropes, part of the pulse continues into the new rope. This is the transmitted pulse. Part of the pulse returns along the old rope. This is the reflected pulse. When a pulse crosses from a less dense rope into a denser rope, the transmitted pulse continues more slowly. The reflected pulse returns inverted, because the heavy rope holds the join almost still, like a fixed end. When a pulse crosses into a less dense rope, the transmitted pulse speeds up. The reflected pulse returns upright, because the light rope lets the join move freely, like a free end.
 
 ```figure
 caption: A pulse crossing a boundary into a denser rope
@@ -263,13 +263,13 @@ steps:
     note: The reflected pulse returns inverted, at the original, faster speed. The transmitted pulse continues upright, more slowly, in the denser rope. It has covered less distance in the same time.
 ```
 
-A boundary between two ropes therefore does both things a boundary can do to a wave. Part of the pulse reflects, with a phase set by which side is denser. Part refracts, and continues at a new speed.
+A join between two ropes therefore does both things a boundary can do to a wave. Part of the pulse reflects. It returns inverted if the new rope is denser, and upright if the new rope is lighter. Part of the pulse refracts. It continues into the new rope at the speed that rope carries it.
 
 ---
 
 ## Superposition
 
-Reflection and refraction are both about a wave meeting a boundary. Superposition is what happens where a wave meets another wave in the same rope, the same water, or the same air at the same time. Where the two overlap, the displacement $y$ at each point is $y = y_1 + y_2$, the sum of the displacements $y_1$ and $y_2$ that each wave alone would put there. The sum is algebraic, so a crest and a trough partly cancel.
+Reflection and refraction both happen where a wave meets a boundary. Superposition happens where a wave meets another wave. Two waves can travel through the same rope, the same water, or the same air at the same time. Where the two waves overlap, the medium has one displacement $y$ at each point. That displacement is the sum of the displacements $y_1$ and $y_2$ that each wave would give on its own, $y = y_1 + y_2$. The sum is algebraic. A displacement above the rest position is positive, and a displacement below it is negative. So a crest and a trough partly cancel each other.
 
 ```figure
 caption: Constructive superposition of two pulses
@@ -322,7 +322,7 @@ steps:
     note: Each pulse continues afterward as it was before the meeting, as though the other pulse had not been there.
 ```
 
-Two pulses on the same side of the rope add to a taller pulse while they overlap. This is **constructive** superposition. Two pulses on opposite sides add to something shorter than the taller pulse alone. If they are equal and opposite, they cancel completely for an instant. This is **destructive** superposition.
+Two pulses on the same side of the rope add to a taller pulse while they overlap. This is **constructive** superposition. Two pulses on opposite sides of the rope add to a pulse shorter than the taller pulse alone. If the two pulses are equal in height and on opposite sides, they cancel completely for an instant. This is **destructive** superposition.
 
 ```figure
 caption: Destructive superposition of two pulses
@@ -395,7 +395,7 @@ questions:
       - note: Once the pulses no longer overlap, each has its own height and shape again, as before they met.
 ```
 
-Superposition is the one encounter in this lesson where neither wave is changed by what it meets. The meeting is temporary, and each wave leaves it unchanged, whether it built a bigger crest or briefly flattened the rope.
+Superposition does not change either wave. The two waves add only while they overlap. Once they separate, each wave has its own height and shape again, whether the meeting made a taller crest or flattened the rope for an instant. So a question on superposition has two steps. Add the two displacements at the instant the question asks about, with their signs. Then describe each pulse afterward as it was before the meeting.
 
 ---
 
@@ -473,8 +473,8 @@ questions:
 
 ## Summary
 
-A wave that meets a boundary reflects, refracts, or does both. Reflection keeps the angle from the normal equal on the way in and the way out. It inverts a pulse that reflects off a fixed end or a denser medium, and leaves a pulse upright off a free end or a less dense medium. Refraction changes a wave's speed at the boundary. The source fixes the frequency, so the wavelength must change to match, by $v = f\lambda$. Snell's law, in Module B, turns that change of speed into an exact angle.
+A wave that meets a boundary reflects, refracts, or does both. In reflection, the angle of reflection equals the angle of incidence, both measured from the normal. A pulse that reflects off a fixed end or a denser medium returns inverted. A pulse that reflects off a free end or a less dense medium returns upright. Refraction is a change of speed at the boundary. The source sets the frequency, so the frequency stays the same, and the wavelength changes to match by $v = f\lambda$. Snell's law, in Module B, turns that change of speed into an exact angle.
 
-Superposition governs what happens where two waves share the same medium at once. Their displacements add algebraically, $y = y_1 + y_2$. Once they separate, each is as it was before, whether the meeting built a bigger crest or cancelled the rope flat.
+Superposition happens where two waves share the same medium at the same time. Their displacements add algebraically, $y = y_1 + y_2$. Once the waves separate, each is as it was before, whether the meeting made a taller crest or flattened the rope.
 
-A slit or an obstacle is a boundary of another shape. Two sources in the same water apply superposition across the whole surface, not at a single meeting point. The next lesson begins there.
+A slit or an obstacle is a boundary of another shape. Two sources in the same water make waves that overlap across the whole surface, so superposition happens at every point, not at one meeting place. The next lesson begins there.

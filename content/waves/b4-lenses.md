@@ -2,35 +2,35 @@
 
 ---
 
-A lens bends light by refraction at a curved surface instead of reflecting it. The image it forms follows the same two ideas B3 used for a mirror: a focal length that says how strongly the device bends light, and an equation that turns an object distance into an image distance. The equation, its magnification, and its sign convention are not new here. Only the device is new, and the pair of rays that locate an image through it.
+A lens bends light by refraction at a curved surface. A mirror bends light by reflection. The image a lens forms follows the same two ideas as the mirror in B3: a focal length, which measures how strongly the lens bends light, and an equation that gives the image distance from the object distance. The lens equation, the magnification and the sign convention are the same as for a mirror. Only the lens is new, and the two rays that locate an image through it.
 
-This is the standard's last lesson. Three cases cover everything a lens can do: a converging lens with the object beyond its focal length, the same lens with the object inside it, and a diverging lens, which behaves the same way whatever the object distance.
+This is the standard's last lesson. Three cases cover everything a lens can do: a converging lens with the object beyond its focal length, the same lens with the object inside its focal length, and a diverging lens, which behaves the same way whatever the object distance.
 
 ---
 
 ## Two kinds of lens
 
-A convex lens is thicker through the middle than at its edges. It bends parallel rays together, to a real focal point on the far side from the object. This is a **converging lens**. A concave lens is thinner through the middle. It spreads parallel rays apart, so they only appear to come from a focal point on the near side. This is a **diverging lens**. A more sharply curved lens bends light more strongly and has a shorter focal length. A flatter lens of the same shape bends light more gently and has a longer one.
+A convex lens is thicker through the middle than at its edges. Parallel rays that pass through it bend together and meet at one point on the far side. That point is the focal point, and the distance from the lens to it is the focal length. Light really passes through this focal point. This is a **converging lens**. A concave lens is thinner through the middle than at its edges. Parallel rays that pass through it spread apart. They leave the lens as if they had come from one point on the near side, the side the light came from. That point is the focal point of a diverging lens, and no light passes through it. This is a **diverging lens**. A more sharply curved lens bends light more strongly, so its focal length is shorter. A flatter lens of the same shape bends light more gently, so its focal length is longer.
 
-The names run the opposite way from a mirror's. A concave mirror, which curves inward, is the converging one. A convex lens, which bulges outward in the middle, is the converging one here. The sign convention follows the behaviour, not the name, so it carries over from B3 unchanged. The object distance $d_o$ is always positive. The image distance $d_i$ is positive for a real image and negative for a virtual one. The focal length $f$ is positive for a converging lens and negative for a diverging one. The equations are B3's own,
+The names for lenses are the opposite of the names for mirrors. A concave mirror curves inward and is the converging mirror. A convex lens bulges outward in the middle and is the converging lens. The sign convention depends on what the lens does to light, not on its name, so it is the same as for a mirror. A real image forms where light really meets, so a screen placed there shows the image. A virtual image forms where light only appears to come from, so no screen can show it. The object distance $d_o$ is always positive. The image distance $d_i$ is positive for a real image and negative for a virtual image. The focal length $f$ is positive for a converging lens and negative for a diverging lens. The equations are the same as for a mirror,
 $$\dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i} \qquad m = \dfrac{d_i}{d_o} = \dfrac{h_i}{h_o}.$$
-The sign of $m$ always matches the sign of $d_i$. Orientation follows from real or virtual, as with a mirror. A real image is always inverted. A virtual image is always upright. The sign of $d_i$ says which, before any height is calculated.
+The sign of the magnification $m$ always matches the sign of $d_i$, because $d_o$ is always positive. A real image is always inverted. A virtual image is always upright. So the sign of $d_i$ says whether the image is upright or inverted, before any height is calculated.
 
-An image forms where two rays leaving the same point on the object meet again. Three rays are simple enough to trace by eye.
+An image forms where rays that leave one point on the object meet again. Any two rays from that point are enough to find the image. Three rays are simple enough to draw with a ruler and no calculation.
 
 - A ray parallel to the axis. A converging lens bends it through the focal point on the far side. A diverging lens bends it as if it had come from the focal point on the near side.
-- A ray aimed at the centre of the lens, which passes through undeviated.
+- A ray aimed at the centre of the lens. It passes straight through, undeviated, with no change of direction.
 - A ray through the near focal point of a converging lens, or aimed at the far focal point of a diverging lens. The lens bends it parallel to the axis.
 
-Any two of the three fix the image. Every diagram below uses the same two: the parallel ray and the central ray.
+Any two of the three fix the image. Every diagram in this lesson uses the same two: the parallel ray and the central ray.
 
-Every ray here continues through the lens and onward. Nothing returns the way it came. That is where a lens diagram differs from B3's mirror diagrams. The 2024 report puts candidates who *could draw ray diagrams for lenses and mirrors correctly and not mix up the two* on its Merit list. The mixing it describes is drawing a lens's rays bouncing back, or a mirror's passing through.
+Every ray passes through the lens and continues on the far side. No ray returns the way it came. A mirror diagram is the opposite: every ray reflects back to the side it came from. The 2024 report puts candidates who *could draw ray diagrams for lenses and mirrors correctly and not mix up the two* on its Merit list. The mistake it describes is a lens diagram with rays that bounce back, or a mirror diagram with rays that pass through.
 
 ---
 
 ## The object outside the focal length
 
-A convex lens in a slide projector, focal length $4.0\ \text{cm}$, projects a slide $6.0\ \text{cm}$ from it, beyond the focal length. The lens equation locates the image the same way B3's mirror equation did.
+A convex lens in a slide projector has focal length $4.0\ \text{cm}$. The slide is $6.0\ \text{cm}$ from the lens, beyond the focal length. The lens equation gives the image distance, in the same way as the mirror equation does for a mirror.
 
 ```figure
 caption: Finding a real image
@@ -47,7 +47,7 @@ steps:
     note: The image is twice the height of the object. It is real, so it is inverted.
 ```
 
-The parallel ray and the central ray, drawn from the tip of the object, cross where that arithmetic says.
+The parallel ray and the central ray, drawn from the tip of the object, cross at the point the equation found.
 
 ```figure
 caption: The ray diagram, drawn from the same numbers
@@ -124,7 +124,7 @@ steps:
     note: The two rays cross $12\ \text{cm}$ from the lens, on the far side, the same point the equation found.
 ```
 
-Beyond the focal length, a converging lens always forms a real image, inverted, on the far side of the lens from the object. Light really arrives there, so a screen at that distance shows the image. That is what a projector does.
+Beyond the focal length, a converging lens always forms a real image, inverted, on the far side of the lens from the object. Light really arrives there, so a screen at that distance shows the image. A projector works this way.
 
 ```practice
 caption: object beyond the focal length
@@ -152,13 +152,13 @@ questions:
 
 ## The object inside the focal length
 
-Move the object inside the focal length, and the image changes kind. A jeweller examines a pounamu carving with a loupe of focal length $4.0\ \text{cm}$, held $3.0\ \text{cm}$ from the stone.
+If the object is moved inside the focal length, the image changes from real to virtual. A jeweller examines a pounamu carving with a loupe, a small magnifying lens, of focal length $4.0\ \text{cm}$. The loupe is held $3.0\ \text{cm}$ from the stone.
 
 ```figure
 caption: Finding a virtual image
 steps:
   - math: f = 4.0\ \text{cm} \qquad d_o = 3.0\ \text{cm}
-    note: A lens of the same focal length, with the object now inside it.
+    note: A lens of the same focal length, with the object now inside the focal length.
   - math: \dfrac{1}{4.0} = \dfrac{1}{3.0} + \dfrac{1}{d_i}
   - math: \dfrac{1}{d_i} = \dfrac{1}{4.0} - \dfrac{1}{3.0} = -\dfrac{1}{12}
   - math: d_i = -12\ \text{cm}
@@ -167,7 +167,7 @@ steps:
     note: Magnitude $4.0$, four times the height of the carving. It is virtual, so it is upright.
 ```
 
-Inside the focal length, the parallel ray leaves the lens still diverging, and never crosses the central ray on the far side. Trace both rays backward, as if the light had travelled in a straight line the whole way, to find where they meet.
+With the object inside the focal length, the two rays leave the lens spreading apart, so they never meet on the far side. No light meets there, so no real image forms. To find the virtual image, trace both rays backward in straight lines to the object's side of the lens. The image is where the traced lines meet. Light appears to come from that point, but no light passes through it.
 
 ```figure
 caption: The ray diagram, traced backward to the virtual image
@@ -260,7 +260,7 @@ steps:
     note: The two dashed lines cross $12\ \text{cm}$ from the lens, on the object's side, the same point the equation found.
 ```
 
-Inside the focal length, a converging lens always forms a virtual image, upright and enlarged, on the same side as the object. This is the magnifying glass.
+Inside the focal length, a converging lens always forms a virtual image, upright and enlarged, on the same side of the lens as the object. A magnifying glass works this way.
 
 ```practice
 caption: object inside the focal length
@@ -283,7 +283,7 @@ questions:
 
 ## Diverging lenses
 
-A concave lens spreads parallel rays apart instead of bringing them together, so its focal length is negative in the same equation. A data projector's concave lens, focal length $6.0\ \text{cm}$, is $3.0\ \text{cm}$ from an object $3.0\ \text{cm}$ tall.
+A concave lens spreads parallel rays apart. Its focal point is on the side the light comes from, so its focal length is negative in the lens equation. A data projector uses a concave lens of focal length $6.0\ \text{cm}$. An object $3.0\ \text{cm}$ tall is $3.0\ \text{cm}$ from the lens.
 
 ```figure
 caption: Finding the image through a diverging lens
@@ -298,13 +298,13 @@ steps:
     note: Magnitude $0.67$. The image is two-thirds the height of the object. It is virtual, so it is upright.
 ```
 
-The negative image distance is not particular to this object. With a negative focal length, the algebra allows no other kind:
+The negative image distance does not depend on the object distance. With a negative focal length, the lens equation gives a negative image distance every time.
 
 ```figure
 caption: Why a diverging lens never forms a real image
 steps:
   - math: \dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}
-    note: A diverging lens carries $f = -|f|$, by the convention above.
+    note: A diverging lens has a negative focal length, so write $f = -|f|$.
   - math: \dfrac{1}{d_i} = -\dfrac{1}{|f|} - \dfrac{1}{d_o}
     note: Both terms on the right are negative, whatever the object distance $d_o$ is.
   - math: d_i < 0
@@ -394,7 +394,7 @@ steps:
     note: The central ray and the dashed backward trace cross $2.0\ \text{cm}$ from the lens, closer than the object, the same point the equation found.
 ```
 
-A diverging lens always forms a virtual image, upright and diminished, whatever the object distance. The peephole in a front door and the wide-angle lens on a dashcam both rely on this.
+A diverging lens always forms a virtual image, upright and diminished, whatever the object distance. The peephole in a front door and the wide-angle lens on a dashcam both use a diverging lens for this reason.
 
 ```practice
 caption: diverging lenses
@@ -434,9 +434,9 @@ questions:
 
 ## The Newtonian form
 
-The resource sheet carries a second form of the same relationship, built on distances measured from the focal point instead of from the lens. $s_o$ is how far the object is beyond the focal point. $s_i$ is how far the image is beyond the focal point on the other side. Then
+The resource sheet prints a second form of the lens equation. It measures distances from the focal points instead of from the lens. The distance $s_o$ is measured from the object to the focal point on the object's side of the lens. The distance $s_i$ is measured from the image to the focal point on the image's side. Each is the distance from the lens with one focal length taken off, so $d_o = f + s_o$ and $d_i = f + s_i$. Then
 $$s_i s_o = f^2 \qquad m = \dfrac{f}{s_o} = \dfrac{s_i}{f}.$$
-It is not a different fact about the lens. It gives the same image and the same magnification, from a different zero point. Worked on the projector from the first case above, the two forms agree.
+This is not a different fact about the lens. It gives the same image and the same magnification, measured from a different starting point. For the projector from the first case, the two forms agree.
 
 ```figure
 caption: The two forms compared
@@ -448,10 +448,10 @@ steps:
       d_i = 12\ \text{cm} & s_i = \dfrac{f^2}{s_o} = \dfrac{16}{2.0} = 8.0\ \text{cm} \\[10pt]
       m = \dfrac{d_i}{d_o} = 2.0 & d_i = f + s_i = 4.0 + 8.0 = 12\ \text{cm}
       \end{array}
-    note: $s_o$ and $s_i$ measure from the focal point, so $d_i$ is recovered by shifting $s_i$ out by $f$. The magnification agrees too, $\dfrac{f}{s_o} = \dfrac{4.0}{2.0} = 2.0$.
+    note: $s_i$ is measured from the focal point, so add $f$ to it to get the distance $d_i$ from the lens. The magnification agrees too, $\dfrac{f}{s_o} = \dfrac{4.0}{2.0} = 2.0$.
 ```
 
-A question built on distances from the focal point is answered fastest in this form. Convert back to $d_i = f + s_i$ only at the end.
+A question that gives distances from the focal point is answered fastest in this form. Add the focal length, $d_i = f + s_i$, only at the end, and only if the question asks for the distance from the lens.
 
 ```practice
 caption: the Newtonian form
@@ -550,8 +550,8 @@ questions:
 
 ## Summary
 
-A lens uses B3's equation, magnification, and sign convention: a positive focal length for a converging lens, a negative one for a diverging lens, and a negative image distance wherever the image is virtual. Only the ray construction changes from a mirror. A parallel ray bends through a focal point, or as if from one. A central ray passes straight through undeviated. Two of the three principal rays fix any image.
+A lens uses the same equation, magnification and sign convention as the mirror in B3: a positive focal length for a converging lens, a negative focal length for a diverging lens, and a negative image distance wherever the image is virtual. Only the ray diagram changes from a mirror. A parallel ray bends through a focal point, or as if it had come from one. A central ray passes straight through, undeviated. Two of the three principal rays fix any image.
 
 Three cases cover every lens in the examination. Beyond the focal length, a converging lens forms a real, inverted image on the far side. Inside the focal length, the same lens forms a virtual, upright, enlarged image on the near side. This is the magnifying glass. A diverging lens forms a virtual, upright, diminished image every time, whatever the object distance, because both terms in $\dfrac{1}{d_i}$ stay negative. The Newtonian form, $s_i s_o = f^2$, is the same relationship measured from the focal point instead of the lens.
 
-This closes the standard. The equations, the sign convention, and the ray diagrams are now complete for both mirrors and lenses. Everything from Module A supports how they are explained: what a wave is, how it behaves at a boundary, how it interferes. From here the preparation is past papers, sat under timed conditions and marked against the schedule for the same year.
+This closes the standard. The equations, the sign convention and the ray diagrams are now complete for both mirrors and lenses. Module A gives the explanations behind them: what a wave is, what it does at a boundary, and how two waves add. From here the preparation is past papers, sat under timed conditions and marked against the schedule for the same year.

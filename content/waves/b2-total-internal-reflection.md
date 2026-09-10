@@ -2,21 +2,23 @@
 
 ---
 
-B1 established Snell's law and the direction light bends at a boundary: toward the normal entering a denser medium, away from it leaving one. This lesson pushes the leaving case to its limit. The standard names both the total internal reflection that results and the critical angle at a plane boundary that decides it. Both are new here.
+B1 gave Snell's law and the direction light bends at a boundary. Light bends toward the normal when it enters a denser medium, and away from the normal when it leaves one. This lesson takes the leaving case to its limit. Past one angle of incidence, no light leaves at all. The standard names both the critical angle at a plane boundary and the total internal reflection that follows from it. Both are new here.
 
-Total internal reflection is not a separate rule beside Snell's law. It is what a boundary does once Snell's law has no angle of refraction left to give. Optical fibres and prism reflectors are the contexts the exam sets. Both choose their geometry so that this happens every time.
+Total internal reflection is not a new rule. It follows from Snell's law. Optical fibres and prism reflectors are the contexts the exam sets. Both are built so that total internal reflection happens every time.
 
 ---
 
 ## The critical angle
 
-Leaving a denser medium, the refracted ray bends away from the normal, so the angle of refraction is always greater than the angle of incidence. Call the medium the light is leaving $n_1$ and the one it is entering $n_2$, as in Snell's law. Rearranged, Snell's law gives $\sin\theta_2 = \dfrac{n_1}{n_2}\sin\theta_1$. Leaving the denser medium, $n_1$ is greater than $n_2$, so $\sin\theta_2$ is a fixed multiple of $\sin\theta_1$, bigger by the same ratio at every angle. That multiple carries $\sin\theta_2$ up to $1$, and $\theta_2$ up to $90°$, while $\theta_1$ is still short of $90°$. The angle of incidence where this happens is the critical angle, $\theta_c$.
+The critical angle is the angle of incidence at which the refracted ray leaves along the boundary itself. It applies to light leaving a denser medium for a less dense one. At the critical angle, the angle of refraction is $90°$.
+
+Light leaving a denser medium bends away from the normal. So the angle of refraction is always greater than the angle of incidence. Call the medium the light leaves $n_1$ and the medium it enters $n_2$, as in Snell's law. Rearranged, Snell's law gives $\sin\theta_2 = \dfrac{n_1}{n_2}\sin\theta_1$. Leaving the denser medium, $n_1$ is greater than $n_2$, so $\sin\theta_2$ is always larger than $\sin\theta_1$ by the same ratio. A sine cannot be greater than $1$. So $\sin\theta_2$ reaches $1$, and $\theta_2$ reaches $90°$, while $\theta_1$ is still less than $90°$. The angle of incidence where this happens is the critical angle, $\theta_c$.
 
 ```figure
 caption: Deriving the critical angle
 steps:
   - math: n_1 \sin\theta_1 = n_2 \sin\theta_2
-    note: Snell's law, from B1. $n_1$ is the medium the light is leaving, $n_2$ the one it is entering.
+    note: Snell's law. $n_1$ is the medium the light is leaving, $n_2$ the one it is entering.
   - math: n_1 \sin\theta_c = n_2 \sin 90°
     note: At the critical angle the refracted ray grazes along the boundary itself, so $\theta_2 = 90°$.
   - math: n_1 \sin\theta_c = n_2
@@ -25,7 +27,7 @@ steps:
     note: Divide through by $n_1$.
 ```
 
-The relationship is not on the resource sheet. Snell's law is, and $\theta_2 = 90°$ turns it into this one. The method is to substitute a condition into a general law, not to recall a second formula. It works for any pair of media. The critical angle is a property of the pair, not of air in particular. The angle of incidence has left the relationship. A given pair of media has one critical angle, whatever angle the light arrives at.
+The resource sheet does not print this relationship. It prints Snell's law. To find the critical angle, put $\theta_2 = 90°$ into Snell's law and rearrange. The critical angle depends only on the two refractive indices. So each pair of media has one critical angle, whatever angle the light arrives at. The pair need not include air. In a question, write Snell's law, set the angle of refraction to $90°$, and solve for the unknown. The unknown may be the angle or one of the indices.
 
 ```practice
 caption: the critical angle
@@ -60,9 +62,11 @@ questions:
 
 ## Total internal reflection
 
-Below the critical angle, the boundary refracts most of the light through and reflects a small part. The faint reflection in a shop window, beside whatever is seen through the glass, is this partial reflection. Beyond the critical angle, Snell's law has no angle of refraction left to give. None of the light crosses the boundary, and the boundary reflects all of it. This is total internal reflection. It needs two conditions together. The light must be leaving the denser of the two media. Its angle of incidence must be greater than the critical angle for that pair of media.
+Total internal reflection is the reflection of all the light at a boundary, with none refracted through. It happens when light in a denser medium meets the boundary at an angle of incidence greater than the critical angle.
 
-Reverse the direction and neither condition can be met. Entering the denser medium, the refracted ray bends toward the normal, so the angle of refraction is always smaller than the angle of incidence. The angle of refraction can never reach $90°$, so no critical angle exists for that direction. Light entering a denser medium always has a refracted ray to follow, however steep the angle of incidence.
+Below the critical angle, the boundary refracts most of the light through and reflects a small part. The faint reflection in a shop window, beside the view through the glass, is this partial reflection. Above the critical angle, Snell's law would need $\sin\theta_2$ greater than $1$, and no angle has that sine. So no refracted ray exists. None of the light crosses the boundary, and the boundary reflects all of it. Total internal reflection needs two conditions together. The light must be leaving the denser of the two media. Its angle of incidence must be greater than the critical angle for that pair of media.
+
+If the light travels the other way, into the denser medium, the first condition fails. The refracted ray bends toward the normal, so the angle of refraction is always smaller than the angle of incidence. The angle of refraction can never reach $90°$, so no critical angle exists for that direction. Light entering a denser medium always has a refracted ray, however large the angle of incidence.
 
 ```figure
 caption: Three angles of incidence at one boundary
@@ -107,7 +111,7 @@ steps:
     note: The denser medium is below the boundary. Below the critical angle the ray refracts into the less dense medium above. At the critical angle the refracted ray runs along the boundary, at 90° to the normal. Beyond it nothing refracts. The ray reflects back into the denser medium, at the same angle to the normal it arrived at.
 ```
 
-Total internal reflection is not partial reflection grown larger. Once the angle of incidence passes the critical angle, refraction stops, and the reflection is complete.
+Partial reflection and total internal reflection are different. Below the critical angle, a little light reflects and most refracts. Above the critical angle, refraction stops and all the light reflects. In a question, check both conditions: the light leaves the denser medium, and the angle of incidence is greater than the critical angle.
 
 ```practice
 caption: conditions for total internal reflection
@@ -116,7 +120,7 @@ questions:
     grade: merit
     from: "2025"
     working:
-      - note: Total internal reflection. Snell's law has no angle of refraction left to give.
+      - note: Total internal reflection. No refracted ray exists, so all the light reflects.
       - note: The ray must be leaving the denser of the two media.
       - note: The angle of incidence must be greater than the critical angle for the glass-air boundary.
   - ask: Explain why total internal reflection can happen for light travelling from glass into air, but never for light travelling from air into glass.
@@ -131,7 +135,7 @@ questions:
 
 ## Optical fibres and prism reflectors
 
-An optical fibre carries light along a thin core of glass or plastic, surrounded by a cladding with a lower refractive index than the core. Light launched into the core at a steep enough angle strikes the core-cladding boundary beyond the critical angle every time it reaches the edge. So it reflects instead of refracting out. However many times it bounces along the fibre, none of it is lost to refraction. The cladding's refractive index must be lower than the core's. Otherwise light travelling from core to cladding would enter a denser medium, and total internal reflection cannot happen in that direction.
+An optical fibre carries light along a thin core of glass or plastic. A cladding with a lower refractive index than the core surrounds it. Light enters the core at a small angle to the axis of the fibre. So it meets the core-cladding boundary at a large angle of incidence, greater than the critical angle, every time it reaches the edge. The boundary reflects all of the light, and none refracts out. However many times the light reflects along the fibre, none of it is lost to refraction. The cladding's refractive index must be lower than the core's. Otherwise light travelling from core to cladding would enter a denser medium, and total internal reflection cannot happen in that direction.
 
 A gently bent fibre still guides light the same way. The bend changes the angle of incidence at the boundary from one reflection to the next. As long as every angle stays beyond the critical angle, every reflection stays total. Bend the fibre too sharply and some angles drop below the critical angle. Light then escapes into the cladding at that point instead of reflecting. That is why a fibre optic cable has a minimum bend radius.
 
@@ -139,7 +143,7 @@ A right-angled prism, cut with two $45°$ angles, reflects light the way a mirro
 
 A cut gemstone applies the same idea many times. Diamond's refractive index, $2.42$, gives a critical angle near $24°$. That is low enough that a ray inside the stone meets a facet beyond the critical angle at almost every internal reflection. The ray bounces from facet to facet and loses none of its intensity to refraction, until it meets a facet below the critical angle and escapes. The repeated total internal reflection gives a well-cut diamond its sparkle.
 
-All three devices arrange their geometry so that the critical-angle condition holds every time.
+In all three devices, the shape or the choice of materials keeps the angle of incidence greater than the critical angle at every reflection. In an explanation question, name the denser medium, compare the angle of incidence with the critical angle, and state that all the light reflects.
 
 ```practice
 caption: optical fibres
@@ -203,7 +207,7 @@ questions:
     grade: excellence
     working:
       - math: \dfrac{n}{n_{air}} = \dfrac{\lambda_{air}}{\lambda_{liquid}}
-        note: B1's relationship between refractive index and wavelength ratio, because neither speed nor angle is given.
+        note: The refractive index from the ratio of the wavelengths, because neither speed nor angle is given.
       - math: n = \dfrac{6.00\times 10^{-7}}{4.50\times 10^{-7}} = 1.333
         note: Keep an extra digit, because this result feeds the next calculation.
       - math: \sin\theta_c = \dfrac{n_2}{n_1} = \dfrac{1.00}{1.333}
@@ -215,8 +219,8 @@ questions:
 
 ## Summary
 
-The critical angle is a property of a pair of media, $\sin\theta_c = \dfrac{n_2}{n_1}$. It comes from Snell's law with the angle of refraction set to $90°$. It is not a formula to recall, but one line of substitution to repeat when needed. Total internal reflection needs both conditions together: the angle of incidence beyond the critical angle, and the light leaving the denser medium. Without either, the boundary refracts.
+The critical angle is the angle of incidence at which the refracted ray runs along the boundary, for light leaving the denser medium. Each pair of media has one critical angle, $\sin\theta_c = \dfrac{n_2}{n_1}$. It comes from Snell's law with the angle of refraction set to $90°$, so it does not need to be memorised. Total internal reflection is the reflection of all the light at a boundary, with none refracted. It needs both conditions together: the light leaves the denser medium, and the angle of incidence is greater than the critical angle. Without either, some light refracts through.
 
-Optical fibres and prism reflectors do not leave total internal reflection to chance. They are built so it must happen, by the choice of the cladding's refractive index or the prism's angle.
+Optical fibres and prism reflectors are built so that total internal reflection happens at every reflection, by the choice of the cladding's refractive index or the prism's angle.
 
 B3 turns from boundaries to curved surfaces: mirrors that form images by reflection alone, with their own ray diagrams and their own equation for where the image forms.

@@ -2,13 +2,13 @@
 
 ---
 
-Module A described how something moves without asking why: distance, velocity and acceleration, related by four equations that never mention force. A force is the push or pull that changes an object's motion, and $F = ma$ from the resource sheet connects force to motion. A2 split a launch velocity into horizontal and vertical components with $v\cos\theta$ and $v\sin\theta$. A force is a vector in the same sense, and splits the same way. Several forces on one object add as vectors to a single net force. That net force is the one $F = ma$ uses.
+Module A described how an object moves without asking why: distance, velocity and acceleration, related by four equations that never mention force. This lesson adds the cause. A force is a push or a pull that changes how an object moves. The resource sheet connects force to motion with $F = ma$. A force is a vector, like the launch velocity that A2 split into components $v\cos\theta$ and $v\sin\theta$. Forces add as vectors, and a force splits into components in the same way. This lesson finds the single net force from several forces, and then the acceleration that net force causes.
 
 ---
 
 ## Adding forces
 
-A force has a size and a direction, so two forces on the same object add the way any two vectors do: tip to tail. Draw the first force. Draw the second from the tip of the first. The order does not matter. The resultant runs from the tail of the first to the tip of the last. This resultant is the net force: the single force with the same effect on the object as all the forces together.
+A force has a size and a direction, so a force is a vector. The unit of force is the newton, $\text{N}$. When two or more forces act on one object, they have the same effect as one single force. That single force is the net force, also called the resultant. Two forces add the way any two vectors do, tip to tail. Draw the first force. Draw the second force from the tip of the first. The order does not matter. The resultant runs from the tail of the first force to the tip of the last.
 
 ```figure
 caption: Adding two forces tip to tail
@@ -83,13 +83,13 @@ questions:
         note: Measured from the paddling direction.
 ```
 
-Two forces at any angle reduce to a single net force this way. Where they are perpendicular, Pythagoras and the tangent ratio give it directly. Either way, the net force is the one $F = ma$ needs once acceleration enters.
+Two forces at any angle add to a single net force this way. Where the two forces are perpendicular, the tip-to-tail triangle is a right triangle. In a question, draw the two forces tip to tail. Find the size of the net force from Pythagoras' theorem. Then find its direction from the tangent ratio. This net force is the force that $F = ma$ uses.
 
 ---
 
 ## Components of a force
 
-A force can also be split, the reverse of adding. A single force at an angle becomes two forces along two perpendicular directions. Together the two have the same effect as the original force. The split uses the same ratios A2 used for a launch velocity. The component along the reference direction is $F\cos\theta$. The component perpendicular to it is $F\sin\theta$. Here $\theta$ is the angle between the force and the reference direction.
+A single force at an angle can be split into two forces along two perpendicular directions. This is the reverse of adding. The two forces are the components of the original force. Together they have the same effect on the object as the original force. The split uses the same ratios as the components of a launch velocity, $v\cos\theta$ and $v\sin\theta$. The component along the reference direction is $F\cos\theta$. The component perpendicular to the reference direction is $F\sin\theta$. Here $\theta$ is the angle between the force and the reference direction. For a rope that pulls at an angle to the ground, the reference direction is the ground. The horizontal component is then $F\cos\theta$, and the vertical component is $F\sin\theta$.
 
 ```figure
 caption: Splitting a force into components
@@ -123,7 +123,7 @@ steps:
           label: vertical component
     note: The horizontal and vertical components are the legs of a right triangle. The force is the hypotenuse.
   - math: F\cos 30^\circ = 200 \times \cos 30^\circ = 173\ \text{N}
-    note: The horizontal component uses cosine, because the angle is measured from the horizontal. This is the rule A2 used for a launch velocity.
+    note: The horizontal component uses cosine, because the angle is measured from the horizontal. This is the same rule as for the components of a launch velocity.
   - math: F\sin 30^\circ = 200 \times \sin 30^\circ = 100\ \text{N}
     note: The vertical component uses sine, the remaining leg of the triangle.
 ```
@@ -145,15 +145,17 @@ questions:
         note: The vertical component.
 ```
 
-Components let a force at an angle combine with forces that already lie along an axis. A rope pulling at an angle can then add to a friction force that acts only along the ground.
+Components are the way a force at an angle joins forces that act along one line. A rope pulls a crate at an angle to the ground, and friction acts along the ground. Only the horizontal component of the rope's pull acts along the ground with the friction. In a question, split the angled force into its components first. Then add each component to the forces that already act in that direction.
 
 ---
 
 ## Net force and $F = ma$
 
-Forces along the same line combine by addition alone. Forces pushing the same way add. A force pushing the opposite way subtracts. The result is the net force, the same vector sum as tip-to-tail addition, made simple because every force lies on one line. When the net force is zero, the forces are balanced and the object's motion does not change. B2 studies that case. When the net force is not zero, the object accelerates. The resource sheet writes this as $F = ma$. Several forces are usually involved, so this lesson writes the net force as $F_{net}$, and $F_{net} = ma$.
+Forces along the same line combine by addition alone. Forces that push the same way add. A force that pushes the opposite way subtracts. The result is the net force. It is the same vector sum as tip-to-tail addition, made simple because every force lies on one line.
 
-A force diagram usually draws every force from the object itself, not tip to tail. The construction that finds the resultant is a separate step from the diagram of what acts.
+The net force decides what happens to the object's motion. When the net force is zero, the forces are balanced. The object's velocity does not change. It stays at rest, or it keeps moving at the same velocity. When the net force is not zero, the object accelerates in the direction of the net force. A larger net force gives a larger acceleration. A larger mass gives a smaller acceleration for the same net force. The resource sheet writes this as $F = ma$, where $m$ is the mass of the object and $a$ is its acceleration. The force $F$ in that relationship is always the net force, not any one push or pull. Several forces usually act, so this lesson writes the net force as $F_{net}$, and the relationship as $F_{net} = ma$.
+
+A force diagram shows every force that acts on the object. Each force is drawn from the object itself, not tip to tail. Finding the net force is a separate step. The diagram shows what acts. The tip-to-tail construction, or the addition along one line, finds the net force.
 
 ```figure
 caption: Combining forces along one line
@@ -219,13 +221,13 @@ questions:
 
 ## Weight
 
-Gravity pulls every object near Earth's surface downward with a force called weight: $F_w = mg$, where $g = 9.8\ \text{m s}^{-2}$ is given on every paper. Weight is a force, in newtons. Mass is the amount of matter in the object, in kilograms. The two are proportional, not the same quantity. A question that gives one does not give the other.
+Weight is the force of gravity on an object. Near Earth's surface, gravity pulls every object straight down. The size of the weight force is $F_w = mg$, where $m$ is the mass of the object and $g = 9.8\ \text{m s}^{-2}$ is the acceleration due to gravity. Every paper gives the value of $g$. Weight is a force, measured in newtons. Mass is the amount of matter in the object, measured in kilograms. The two are proportional: a larger mass has a larger weight. They are not the same quantity. A question that gives the mass does not give the weight, and a question that gives the weight does not give the mass.
 
 ```figure
 caption: Weight and mass
 steps:
   - math: F_w = mg = 12 \times 9.8 = 120\ \text{N}
-    note: Weight is the pull of gravity on a $12\ \text{kg}$ crate. Mass is a property of the crate. Weight is the force gravity exerts on that mass. A beam balance measures one, a spring scale the other.
+    note: Weight is the pull of gravity on a $12\ \text{kg}$ crate. Mass is a property of the crate. Weight is the force gravity exerts on that mass. A beam balance measures the mass. A spring scale measures the weight.
   - graph:
       domain: [-100, 100]
       range: [-150, 150]
@@ -238,7 +240,7 @@ steps:
           to: [0, 120]
           arrow: true
           label: support force
-    note: While the crate sits on the table, the table pushes up with a support force. The two vertical forces are equal and opposite. B2 studies that balance in general.
+    note: While the crate sits on the table, the table pushes up with a support force. The crate does not move, so the two vertical forces are equal in size and opposite in direction.
 ```
 
 ```practice
@@ -257,13 +259,13 @@ questions:
         note: Rearranged, because weight is given and mass is wanted.
 ```
 
-Include weight whenever you sum the forces on an object. It is often the only vertical force, and a support force of the same size balances it while the object rests on its support.
+Include the weight whenever you sum the forces on an object. Weight is often the only force that pulls down. While the object rests on a surface, the surface pushes up with a support force of the same size, and the two vertical forces cancel. In a question that gives a mass, find the weight first with $F_w = mg$. Then put it in the force diagram with the other forces.
 
 ---
 
 ## Friction
 
-Friction is the force between two surfaces in contact that resists sliding. It acts along the surface and opposes the direction of sliding, or the direction the object would slide if it is not yet moving. Nothing on the resource sheet gives its size directly. Find friction the way you find any unknown force: rearrange $F_{net} = ma$ once every other force and the acceleration are known.
+Friction is the force between two surfaces in contact. It resists sliding. Friction acts along the surface, in the direction opposite to the sliding. If the object is not yet moving, friction acts opposite to the direction the object would slide. The resource sheet has no relationship for the size of friction. Find friction the way you find any unknown force. First find the net force from $F_{net} = ma$, using the mass and the acceleration. Then write the net force as the sum of the forces along the surface, with friction as the one unknown, and solve for it.
 
 ```figure
 caption: Friction from the net force
@@ -374,7 +376,7 @@ questions:
     working:
       - math: F_{net} = F_{drive} - F_{water} = 900 - 300 = 600\ \text{N}
       - math: a = \frac{F_{net}}{m} = \frac{600}{300} = 2.0\ \text{m s}^{-2}
-        note: A1's equations of motion need this acceleration next.
+        note: The equations of motion need this acceleration next.
       - math: d = v_it + \frac{1}{2}at^2 = 0 + \frac{1}{2} \times 2.0 \times 6.0^2
         note: The jet ski starts from rest and the time is given, so use the equation that omits final velocity.
       - math: d = 36\ \text{m}
@@ -384,6 +386,6 @@ questions:
 
 ## Summary
 
-Any group of forces on one object reduces to a single net force $F_{net}$. Add them tip to tail in general, by Pythagoras and the tangent ratio when two are perpendicular, and by addition and subtraction alone when they share a line. A force splits into components $F\cos\theta$ and $F\sin\theta$ the same way a velocity does. That is how a force at an angle joins forces that already lie along an axis. $F_{net} = ma$ turns the net force into an acceleration. It is the resource sheet's $F = ma$ with the sum made explicit. Weight, $F_w = mg$, and friction, which opposes sliding, appear in nearly every diagram, alongside whatever pushes or pulls the object on purpose.
+A force is a push or a pull, with a size and a direction. All the forces on one object add to a single net force $F_{net}$. Add forces tip to tail in general. When two forces are perpendicular, Pythagoras' theorem gives the size of the net force and the tangent ratio gives its direction. When the forces share a line, add the forces that point one way and subtract the forces that point the other way. A force at an angle splits into components $F\cos\theta$ and $F\sin\theta$, the same way a velocity does. The components let the force join forces that already act along one line. The net force causes the acceleration, $F_{net} = ma$. This is the resource sheet's $F = ma$ with the sum written out. Weight, $F_w = mg$, pulls every object down. Friction acts along a surface and opposes sliding. Both appear in nearly every force diagram, together with the forces that push or pull the object on purpose.
 
-Where the net force is zero, nothing here changes. B2 studies that balance directly, for forces and for the torques they exert about a pivot. Where the net force is not zero, the acceleration from $F_{net} = ma$ is the acceleration A1's four equations use. It is the same quantity, found from force instead of given.
+Where the net force is zero, the object's velocity does not change. B2 studies that balance directly, for forces and for the torques they exert about a pivot. Where the net force is not zero, $F_{net} = ma$ gives the acceleration. This is the same acceleration that the four equations of motion in A1 use. Here it is found from the forces instead of given.

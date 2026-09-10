@@ -2,17 +2,17 @@
 
 ---
 
-Every force so far in this module has a fixed size for the situation. A weight is $mg$ wherever the object sits. A centripetal force is whatever the situation supplies, with size $F_c = \dfrac{mv^2}{r}$. A spring's force is different. It grows as the spring is stretched or compressed, and it always acts to undo that change. This lesson finds the relationship between the force and the extension, reads a spring's stiffness from a graph, and names the area under that graph. The lesson on work and energy uses that area later.
+Every force so far in this module has a fixed size for the situation. A weight is $mg$ wherever the object sits. A centripetal force is whatever the situation supplies, with size $F_c = \dfrac{mv^2}{r}$. A spring's force is different. The more the spring is stretched or compressed, the larger its force. The force always acts to return the spring to its natural length. This lesson finds the relationship between the force and the extension, finds the stiffness of a spring from a graph, and names the area under that graph. The lesson on work and energy uses that area later.
 
 ---
 
 ## The force–extension relationship
 
-The **extension** $x$ of a spring is how far it is stretched beyond its natural length. For a compressed spring, it is how far the spring is pushed short of that length. A spring's force is directly proportional to its extension,
+The natural length of a spring is its length when no force acts on it. The **extension** $x$ of a spring is how far it is stretched beyond its natural length. For a compressed spring, the extension is how far the spring is pushed short of its natural length. A stretched or compressed spring exerts a force. The force is directly proportional to the extension. Double the extension, and the force doubles.
 
 $$F = -kx$$
 
-where $k$ is the **spring constant**: the force for each metre of extension. A stiffer spring has a larger $k$. The minus sign says only which way the force acts: always to undo the extension that produced it. A stretched spring pulls back. A compressed spring pushes back.
+The constant $k$ is the **spring constant**. It is the force the spring exerts for each metre of extension, in $\text{N m}^{-1}$. A stiffer spring needs more force for the same extension, so it has a larger $k$. The minus sign says which way the force acts. The force always acts to undo the extension that produced it. A stretched spring pulls back toward its natural length. A compressed spring pushes back toward its natural length.
 
 ```figure
 caption: The force in a stretched spring
@@ -25,7 +25,7 @@ steps:
     note: Directed to pull the gate shut again.
 ```
 
-The size of the force comes from $F = kx$. Its direction comes from the minus sign, and is stated in words rather than carried through the arithmetic.
+In a calculation, $F = kx$ gives the size of the force. The minus sign gives the direction. State the direction in words, and keep the sign out of the arithmetic.
 
 ```practice
 caption: the force–extension relationship
@@ -56,7 +56,7 @@ questions:
 
 ## Reading the graph
 
-The force is directly proportional to the extension, so a graph of force against extension is a straight line through the origin. Its gradient is the spring constant $k$.
+A graph of force against extension shows the spring constant. The force is directly proportional to the extension, so the graph is a straight line through the origin. The gradient of the line is the force divided by the extension, which is the spring constant $k$. A steeper line means a stiffer spring.
 
 ```figure
 caption: Reading the spring constant from the graph
@@ -89,7 +89,7 @@ steps:
     note: The elastic potential energy stored in the spring at extension $x$.
 ```
 
-$E_p$ is the spring's **elastic potential energy** at that extension. It is a property of the spring, found without asking what the spring does next. The graph and the formula give the same number.
+The **elastic potential energy** $E_p$ is the energy stored in a stretched or compressed spring. Work is done to stretch or compress a spring. That work is stored in the spring as elastic potential energy, and the spring gives it back when it returns to its natural length. The energy depends only on the spring constant and the extension, not on what the spring does next. The area under the graph and the formula $E_p = \tfrac{1}{2}kx^2$ give the same number.
 
 ```practice
 caption: reading the graph
@@ -144,7 +144,7 @@ questions:
 
 ## Springs in equilibrium
 
-A spring holding a mass at rest is an equilibrium problem. The spring's force and the object's weight are equal and opposite, as for any pair of forces holding something still.
+A spring that holds a mass at rest is an equilibrium problem. An object at rest has zero net force on it. Only two forces act on the mass: the spring's force and the weight. Two forces add to zero only when they are equal in size and opposite in direction. So the spring's force $kx$ equals the weight $mg$.
 
 ```figure
 caption: A spring holding a mass at rest
@@ -158,7 +158,7 @@ steps:
   - math: x = 0.050\ \text{m}
 ```
 
-Several identical springs can share a load equally, as in the legs of a stand or the coils inside a set of scales. Each spring has the same extension, and each carries an equal share of the total force.
+Several identical springs can share a load equally, as in the legs of a stand or the coils inside a set of scales. All the springs are compressed by the same amount, because they support the same rigid object. Identical springs with the same extension exert the same force. So the total force is shared equally, and each spring supplies its share of the weight.
 
 ```figure
 caption: Several springs sharing a load
@@ -172,7 +172,7 @@ steps:
     note: The spring constant of one spring.
 ```
 
-A shared load adds one step to the same balance of forces: divide the force among the springs.
+A shared load adds one step to the same balance of forces. Write the total spring force as the number of springs multiplied by $kx$, or divide the weight among the springs first.
 
 ```practice
 caption: springs in equilibrium
@@ -301,6 +301,6 @@ questions:
 
 A spring's force is proportional to its extension, $F = -kx$. Here $k$ is the spring constant, and the minus sign says only that the force opposes the extension that produced it. A stretched spring pulls back. A compressed spring pushes back. On a graph of force against extension, $k$ is the gradient of the straight line through the origin. The area under the line, up to a chosen extension, is the elastic potential energy stored there: $E_p = \tfrac{1}{2}kx^2$.
 
-A spring holding a mass at rest is an equilibrium problem. The spring's force and the weight are equal and opposite. Where several identical springs share a load equally, each carries an equal fraction of it.
+A spring that holds a mass at rest is an equilibrium problem. The spring's force and the weight are equal and opposite. When several identical springs share a load equally, each spring supplies an equal fraction of the total force.
 
-The spring constant and the stored energy are both properties of the spring, found here without asking where that energy goes next. Work, energy and power puts $E_p$ together with kinetic and gravitational energy, and follows it as a spring launches, catches or brakes a moving object.
+The spring constant and the stored energy are both properties of the spring. This lesson finds them without asking where the energy goes next. The next lesson, on work, energy and power, puts $E_p$ together with kinetic and gravitational potential energy. It follows the energy as a spring launches, catches or brakes a moving object.

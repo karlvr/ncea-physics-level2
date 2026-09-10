@@ -2,26 +2,26 @@
 
 ---
 
-B2 solved a combined circuit by collapsing its parallel section to one resistance, finding the total current, and then finding the voltage across every component. B3 asks what those currents and voltages deliver: the rate each component converts electrical energy, which is power. Brightness is power. Power decides which lamp gets brighter and which dimmer when a lamp blows or a switch opens.
+B2 solved a combined circuit by collapsing its parallel section to one resistance, finding the total current, and then finding the voltage across every component. This lesson uses those currents and voltages to find the rate at which each component converts electrical energy. That rate is power. The lesson ends with what happens to the power of each lamp, and so to its brightness, when a lamp blows or a switch opens.
 
 ---
 
 ## Power as a rate of energy transfer
 
-B1 defined current as charge per time and voltage as energy per charge. Multiply the two together and the result is energy per time. That is the rate a component converts electrical energy, which is power, in watts.
+Power is the rate at which a component converts electrical energy into another form. A lamp converts electrical energy into light and heat. Its power is the energy it converts each second. The unit of power is the watt, $\text{W}$, which is one joule per second. Current is charge per time, $I = \dfrac{q}{t}$. Voltage is energy per charge, $V = \dfrac{\Delta E}{q}$. Multiply the two together and the charge cancels. The result is energy per time, which is power.
 
 ```figure
 caption: Power from current and voltage
 steps:
   - math: I = \dfrac{q}{t} \qquad V = \dfrac{\Delta E}{q}
-    note: Current and voltage, as B1 defined them.
+    note: Current is charge per time. Voltage is energy per charge.
   - math: IV = \dfrac{q}{t} \times \dfrac{\Delta E}{q}
     note: Multiply the two together.
   - math: IV = \dfrac{\Delta E}{t} = P
     note: The charge cancels, and energy per time is left. That is power.
 ```
 
-$P = \dfrac{\Delta E}{t}$ and $P = IV$ are the same rate, read two ways. Start from whichever form uses the quantities the question gives.
+$P = \dfrac{\Delta E}{t}$ and $P = IV$ are the same rate, written two ways. Start from the form that uses the quantities the question gives.
 
 ```figure
 caption: Power from a heating element's current
@@ -53,13 +53,13 @@ questions:
 
 ## Power from resistance
 
-The resource sheet gives only $P = IV$ and $P = \dfrac{\Delta E}{t}$. A question that supplies resistance instead of both current and voltage needs one more substitution. B1's $V = IR$ turns $P = IV$ into two more forms, each for a different pair of known quantities.
+The resource sheet gives only $P = IV$ and $P = \dfrac{\Delta E}{t}$. A question that gives a resistance, and only one of current and voltage, needs one more substitution. Substitute $V = IR$ into $P = IV$ to get two more forms, one for each pair of known quantities.
 
 ```figure
 caption: Power from current and resistance
 steps:
   - math: P = IV \qquad V = IR
-    note: The resistor's own relationship, from B1.
+    note: The relationship between voltage, current and resistance for one component.
   - math: P = I(IR)
     note: Substitute for the voltage.
   - math: P = I^2R
@@ -77,7 +77,7 @@ steps:
     note: Power from voltage and resistance alone. No current is needed.
 ```
 
-All four forms describe the same power. With current and resistance given, use $P = I^2R$. With voltage and resistance given, use $P = \dfrac{V^2}{R}$. With current and voltage given, use $P = IV$. The choice is which substitution to skip.
+All four forms describe the same power. With current and resistance given, use $P = I^2R$. With voltage and resistance given, use $P = \dfrac{V^2}{R}$. With current and voltage given, use $P = IV$. Choose the form whose two quantities the question gives.
 
 ```practice
 caption: power from resistance
@@ -94,7 +94,7 @@ questions:
     grade: merit
     working:
       - math: R_T = R_1 + R_2 = 4.0 + 6.0 = 10\ \Omega
-        note: The series total, from B2.
+        note: The total resistance of a series circuit is the sum of the two.
       - math: I = \dfrac{V}{R_T} = \dfrac{20}{10} = 2.0\ \text{A}
         note: The one current every series component shares.
       - math: P = I^2R = 2.0^2 \times 6.0 = 24\ \text{W}
@@ -104,9 +104,9 @@ questions:
 
 ## Brightness as power
 
-Brightness is the everyday word for a lamp's power. The faster it converts electrical energy to light, the brighter it looks. To compare two lamps' brightness, compare their power. The lamp with the larger current is not necessarily the brighter one, unless the voltage across it is known too.
+Brightness is the everyday word for a lamp's power. The faster a lamp converts electrical energy to light, the brighter it is. So to compare the brightness of two lamps, compare their power. A lamp with the larger current is not always the brighter lamp. Its power also depends on the voltage across it.
 
-A lamp's rating names the power it converts at its rated voltage. The same relationships give the current it draws and its resistance at that voltage.
+A lamp's rating is two numbers, a voltage and a power. The power is the rate the lamp converts energy when the voltage across it is the rated voltage. From these two numbers, $P = IV$ gives the current the lamp draws, and $V = IR$ gives its resistance.
 
 ```figure
 caption: A lamp's rated current and resistance
@@ -132,15 +132,15 @@ questions:
       - math: R = \dfrac{V^2}{P} = \dfrac{12^2}{24} = 6.0\ \Omega
 ```
 
-A lamp's rating is the power it converts at one voltage. Run it at a different voltage, and its power changes. A fault elsewhere in the circuit does this to every remaining component.
+The rating gives the power at one voltage only. If the voltage across the lamp changes, its power changes. A fault elsewhere in the circuit can change the voltage across a remaining component, and so change its power.
 
 ---
 
 ## When a lamp blows or a switch opens
 
-Answer an explanation question about a lamp blowing or a switch opening in a fixed order. State that the supply voltage is fixed. Find what the change does to the total resistance, then to the current, then to each remaining component's own power. The 2024 report names a mistake the 2025 report repeats word for word: candidates "thought that if a component in a circuit changed that all other quantities remained unchanged." The order above rules that out. Each quantity is found from the one before it, never assumed. Both reports' Merit lists name the candidates who "started by correctly stating what happened to the total resistance of a circuit when a component in a circuit was changed". That is the second step in the order.
+When a lamp blows, its filament breaks. No current can pass through the lamp, so its branch of the circuit is open. A switch that opens does the same to its branch. Answer an explanation question about a lamp blowing or a switch opening in a fixed order. State that the supply voltage is fixed. Find what the change does to the total resistance, then to the current, then to the power of each remaining component. The 2024 report names a mistake the 2025 report repeats word for word: candidates "thought that if a component in a circuit changed that all other quantities remained unchanged." The order above rules that out. Each quantity is found from the one before it, never assumed. Both reports' Merit lists name the candidates who "started by correctly stating what happened to the total resistance of a circuit when a component in a circuit was changed". That is the second step in the order.
 
-In a series circuit every component shares one current. A change to one resistance changes the total, and the current everywhere with it.
+In a series circuit there is one loop, so every component carries the same current. A change to one resistance changes the total resistance, and so changes the current everywhere in the loop.
 
 ```figure
 caption: A lamp's resistance drops, in series
@@ -153,7 +153,7 @@ steps:
     note: The other lamp's own resistance has not changed, so the larger current alone raises its power. It is brighter.
 ```
 
-In a parallel section fed through a resistor in series with the source, B2's named shape, losing a branch changes the parallel section's own resistance. Everything after that follows.
+In the combined circuit, a parallel section is in series with a resistor and the source. If one branch of the parallel section opens, the parallel section's own resistance rises. The total resistance, the current, and the voltage across each part all change after that.
 
 ```figure
 caption: A lamp fails open, in a parallel section
@@ -184,7 +184,7 @@ steps:
     note: Neither quantity in the surviving branch's own power changed, so its brightness does not change. Only the total current drawn from the supply fell.
 ```
 
-The three cases share their first two steps and differ at the third. In series, every component shares the one current, so a change anywhere changes the current everywhere. In a parallel section behind a shared series resistor, the components share a voltage that depends on the total current, so it changes when a branch fails. Only a branch wired directly across the supply, with nothing in series, keeps its own voltage and its own power when something else in the circuit changes.
+The three cases share their first two steps and differ at the third. In series, every component carries the one current, so a change anywhere changes the current everywhere. In a parallel section in series with a resistor, the branches share a voltage that depends on the total current, so that voltage changes when a branch fails. Only a branch wired directly across the supply, with nothing in series, keeps its own voltage and its own power when something else in the circuit changes.
 
 ```practice
 caption: what changes and what does not
@@ -249,7 +249,7 @@ questions:
     grade: merit
     working:
       - math: \dfrac{1}{R_T} = \dfrac{1}{30} + \dfrac{1}{60} \implies R_T = 20\ \Omega
-        note: Collapse the parallel pair to one resistance, as in B2.
+        note: Collapse the parallel pair to one resistance.
       - math: P = \dfrac{V^2}{R_T} = \dfrac{12^2}{20} = 7.2\ \text{W}
         note: Both components share the full supply voltage, so their combined resistance carries it directly.
   - ask: A bach's veranda lighting has two lamps connected in parallel with each other, and this parallel pair connected in series with a single switch to the battery. Explain what happens to the lamps when the switch is opened.
@@ -275,7 +275,7 @@ questions:
       - math: '\begin{gathered} R_1 = 12\ \Omega \qquad R_2 = 6.0\ \Omega \qquad R_3 = 5.0\ \Omega \\[4pt] V = 18\ \text{V} \qquad t = 3.0\ \text{min} = 180\ \text{s} \end{gathered}'
         note: The time is given in minutes. Energy is power multiplied by a time in seconds.
       - math: \dfrac{1}{R_P} = \dfrac{1}{12} + \dfrac{1}{6.0} \implies R_P = 4.0\ \Omega
-        note: Collapse the parallel pair to one resistance first, as B2's combined circuits do.
+        note: Collapse the parallel pair to one resistance first.
       - math: R_T = R_P + R_3 = 4.0 + 5.0 = 9.0\ \Omega
       - math: I = \dfrac{V}{R_T} = \dfrac{18}{9.0} = 2.0\ \text{A}
         note: The total current is also the current through the $5.0\ \Omega$ resistor, because it carries the whole circuit's current in series.
@@ -297,8 +297,8 @@ questions:
 
 ## Summary
 
-Power is the rate energy is converted, $P = \dfrac{\Delta E}{t}$. $P = IV$ is the same rate built from B1's current and voltage. Substituting $V = IR$ gives two more forms, $P = I^2R$ and $P = \dfrac{V^2}{R}$, for a question that supplies resistance instead of both current and voltage. Brightness is power, so to compare two lamps, compare the power each converts, not only the current each carries.
+Power is the rate at which energy is converted, $P = \dfrac{\Delta E}{t}$. $P = IV$ is the same rate, built from current as charge per time and voltage as energy per charge. Substituting $V = IR$ gives two more forms, $P = I^2R$ and $P = \dfrac{V^2}{R}$, for a question that gives a resistance. Brightness is power, so to compare two lamps, compare the power each converts, not only the current each carries.
 
-The explanation questions in this module follow one order. The supply voltage is fixed. A change to one component changes the total resistance. That changes the current. Only then does each remaining component's own power change. A full combined-circuit question is built the same way: a total resistance collapsed as in B2, a current found from it, and a power found from what is left at the component in question.
+The explanation questions in this module follow one order. The supply voltage is fixed. A change to one component changes the total resistance. That changes the current. Only then does each remaining component's own power change. A full combined-circuit question is built the same way. Collapse the parallel section to one resistance, find the total current, then find the voltage and the power at the component the question asks about.
 
 Module B is complete: current, voltage and resistance defined, combined into series and parallel circuits, and converted into power. Module C turns to the magnetic force on a current, starting with the motor effect.

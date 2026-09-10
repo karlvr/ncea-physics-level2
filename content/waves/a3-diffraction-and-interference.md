@@ -2,17 +2,17 @@
 
 ---
 
-A2 showed two pulses meeting on a rope. While they overlap, their displacements add. Afterward each pulse continues as though the other had never been there. Two sources of the same continuous wave overlap in the same way, but continuously, at a fixed pattern of points. Each source's wave spreads out across a whole region instead of travelling along one line. Diffraction is that same spreading, forced on a wave where it passes through a gap or past an edge. It is how a gap in a barrier becomes a spreading source of its own. Where two spread-out waves overlap, some points receive two crests together and some receive a crest and a trough together. Which happens at a point depends only on how far that point is from each source.
+A2 showed two pulses meeting on a rope. While they overlap, their displacements add. Afterward each pulse continues as though the other had never been there. This lesson applies that rule to waves that spread out over a region. Diffraction is the spreading of a wave where it passes through a gap or past an edge. Interference is what happens where two spread-out waves overlap.
 
-The standard limits both ideas to their simplest case: diffraction through a single slit, and interference from exactly two sources of the same frequency. Both are treated qualitatively. The double-slit fringe-spacing equation belongs to a later level. Both ideas still use $v = f\lambda$ from A1. A gap's width means something only next to a wavelength, and so does a path difference. The expanding circles A1 drew as wavefronts are the geometry of both ideas. A diffracted wavefront is one forced to curve where it left a gap. A path difference is measured along the straight lines from two sources to the point where the wavefronts are compared.
+The standard limits both ideas to their simplest case: diffraction through a single slit, and interference from exactly two sources of the same frequency. Both are treated qualitatively. The double-slit fringe-spacing equation belongs to a later level. Both ideas still use $v = f\lambda$ from A1, because the width of a gap and a path difference each mean something only when compared with the wavelength.
 
 ---
 
 ## Diffraction through a gap
 
-A wave passing through a gap, or past the edge of an obstacle, does not continue as a straight-edged beam. It spreads into the region beyond the gap that a straight line would leave in shadow. This spreading is **diffraction**. How much of it happens depends on the width of the gap compared with the wavelength $\lambda$ of the wave.
+**Diffraction** is the spreading of a wave as it passes through a gap or past the edge of an obstacle. The wave does not continue as a straight-edged beam. It spreads into the region beyond the gap that a straight line from the source would leave in shadow. The gap acts as a new source, and sends out wavefronts of its own. How much the wave spreads depends on the width of the gap compared with the wavelength $\lambda$ of the wave.
 
-Diffraction is strongest when the gap is about the same width as $\lambda$, or narrower. The wave spreads through nearly the full half-circle beyond the gap. Where the gap is much wider than $\lambda$, the wave passes through with almost no change of direction. It spreads only a little at the two edges. The comparison is always against $\lambda$, never against a fixed width. A gap that is wide for one wave can be narrow for another, depending only on the wavelength.
+Diffraction is strongest when the gap is about the same width as $\lambda$, or narrower. The wave spreads through nearly the full half-circle beyond the gap. Where the gap is much wider than $\lambda$, the wave passes through with almost no change of direction. It spreads only a little at the two edges. The gap is always compared with $\lambda$, never with a fixed width. A gap that is wide for one wave can be narrow for another wave with a longer wavelength.
 
 A swell that enters a harbour through an entrance about as wide as its wavelength spreads into the harbour as an almost semicircular wavefront, and reaches the whole shoreline. A shorter, choppier wave that enters the same gap is barely bent, and continues mostly in the direction it entered. The same gap diffracts the two waves differently because it is compared with two different wavelengths.
 
@@ -20,7 +20,7 @@ A ripple tank with a barrier and a narrow gap shows the same effect. Straight wa
 
 ### Diffraction around an obstacle
 
-A gap is not the only shape that diffracts a wave. Where a wave meets a barrier of finite size, such as a building, a rock, or a person, some of the wave bends around the edges into the region a straight line from the source would leave in shadow. The 2026 specification treats this case as a slit of infinite width. The open water or air on either side of the barrier is a gap so wide that its two edges act separately. Each edge of the barrier diffracts the wave as the edge of a gap does. A wave with a wavelength about the size of the obstacle, or larger, spreads well around it and is detected in the shadow region. A wave much shorter than the obstacle continues past it in a mostly straight line, and leaves a sharper shadow.
+A gap is not the only shape that diffracts a wave. A wave also diffracts around an obstacle of finite size, such as a building, a rock, or a person. Part of the wave bends around each edge into the region a straight line from the source would leave in shadow. The 2026 specification treats this case as a slit of infinite width. The open water or air on each side of the obstacle is a gap so wide that its two edges act separately. Each edge of the obstacle diffracts the wave as the edge of a gap does. A wave with a wavelength about the size of the obstacle, or larger, spreads well around it and is detected in the shadow region. A wave much shorter than the obstacle continues past it in a mostly straight line, and leaves a sharper shadow.
 
 A long-wavelength radio signal bends round a hill by diffraction, and reaches a valley the hill hides from the transmitter. A much shorter-wavelength signal aimed at the same hill is blocked, and leaves a sharper radio shadow. The same obstacle diffracts each signal by a different amount, as the same harbour entrance diffracts a long swell more strongly than a short chop.
 
@@ -41,7 +41,7 @@ questions:
     grade: merit
     working:
       - math: v = f\lambda \quad\Rightarrow\quad \lambda = \dfrac{v}{f}
-        note: The relationship A1 established, rearranged for the wavelength.
+        note: The wave equation, rearranged for the wavelength.
       - math: \lambda_1 = \dfrac{340}{100} = 3.4\ \text{m} \qquad \lambda_2 = \dfrac{340}{1700} = 0.20\ \text{m}
         note: The bass line's wavelength and the vocals' wavelength, from the same relationship.
       - note: The bass wavelength is about the width of the doorway. The vocals' wavelength is far smaller.
@@ -54,13 +54,13 @@ questions:
       - note: The voice diffracts around the wall to reach the listener. The light that would let the listener see the speaker does not.
 ```
 
-Diffraction is a property of a single wave passing an edge, whatever the edge belongs to: a gap in a barrier, an obstacle, or the mouth of a loudspeaker. Two edges or two separate sources, close enough for their diffracted waves to overlap, bring a second question. Not how far one wave has spread, but what happens where two spread-out waves arrive at the same point together.
+Diffraction happens to a single wave at an edge, whatever the edge belongs to: a gap in a barrier, an obstacle, or the mouth of a loudspeaker. Two gaps or two sources close together send out two spread-out waves that overlap. At any point in the overlap the two waves add, and the result depends on where the point is.
 
 ---
 
 ## Two-source interference
 
-Two sources that produce waves of the same frequency, vibrating together in phase, send out two overlapping sets of circular wavefronts. At most points in the overlap the two waves arrive neither perfectly in step nor perfectly opposed. Along certain lines radiating out from between the two sources, they do. Superposition, from A2, decides what happens where they meet.
+Two sources that produce waves of the same frequency, and vibrate together in phase, send out two overlapping sets of circular wavefronts. Where the two waves meet, their displacements add. This is superposition, the same rule as for two pulses on a rope. At most points in the overlap the two waves arrive partly in step. Along certain lines that spread out from between the two sources, the waves arrive exactly in step or exactly opposed.
 
 Where a crest from one source arrives with a crest from the other, the two displacements add. This is **constructive interference**, with a large combined amplitude, heard as loud sound or seen as a large water wave. Where a crest from one source arrives with a trough from the other, the two displacements cancel. This is **destructive interference**, with little or no combined amplitude, heard as quiet or seen as still water. A line of points with constructive interference is an **antinodal line**. A line with destructive interference is a **nodal line**.
 
@@ -95,7 +95,7 @@ steps:
     note: For a wavelength of $1.0\ \text{m}$, the path difference is one whole wavelength, so P lies on an antinodal line. A different wavelength through the same geometry could put P on a nodal line.
 ```
 
-A point's **path difference** decides which kind of line it sits on. The path difference is how much further one wave travels to reach that point than the other. Two waves that leave their sources in phase arrive in phase again only if the extra distance is a whole number of wavelengths. The extra distance is then whole cycles, so the two crests are still together. A point lies on an antinodal line where its path difference $d_2 - d_1$ is $n\lambda$, for $n = 0, 1, 2, \dots$. A point lies on a nodal line where the path difference is an odd number of half wavelengths, $\left(n - \dfrac{1}{2}\right)\lambda$ for $n = 1, 2, 3, \dots$. The extra distance then leaves the waves half a cycle apart, crest meeting trough.
+The **path difference** at a point is the extra distance one wave travels to reach that point, compared with the other wave. It is the difference between the two distances from the sources, $d_2 - d_1$. The path difference decides which kind of line the point sits on. Two waves that leave their sources in phase arrive in phase again only if the extra distance is a whole number of wavelengths. The extra distance then holds whole cycles, so the two crests still arrive together. A point lies on an antinodal line where its path difference $d_2 - d_1$ is $n\lambda$, for $n = 0, 1, 2, \dots$. A point lies on a nodal line where the path difference is an odd number of half wavelengths, $\left(n - \dfrac{1}{2}\right)\lambda$ for $n = 1, 2, 3, \dots$. The extra distance then puts the waves half a cycle apart, so a crest meets a trough.
 
 The line directly between the two sources, equidistant from each, has a path difference of zero. This is the $n = 0$ case, always an antinodal line whatever the wavelength or the source separation. Every other antinodal line, and every nodal line, is counted outward from that central one.
 
@@ -135,15 +135,17 @@ questions:
 
 A stable pattern of antinodal and nodal lines needs two conditions at once: the same frequency, so the wavelengths match, and a constant phase relationship, so the pattern does not drift while it is observed.
 
+To decide which line a point is on, find the wavelength, then find the path difference, then divide the path difference by the wavelength. A whole number means an antinodal line. A whole number plus a half means a nodal line.
+
 ---
 
 ## What changes the pattern spacing
 
 The antinodal and nodal lines fan out from between the two sources. Their spacing depends on two things: the wavelength, and the distance between the sources.
 
-A longer wavelength needs a wider angle from the centre line before the path difference reaches a full $\lambda$. So the antinodal lines fan out further apart, and the pattern spreads wider. A shorter wavelength reaches the same path difference over a narrower angle, and packs the lines closer together.
+The path difference at a point grows as the point moves away from the centre line. With a longer wavelength, a point must move further from the centre line before the path difference reaches one whole wavelength. So the antinodal lines fan out further apart, and the pattern spreads wider. With a shorter wavelength, the path difference reaches one wavelength closer to the centre line, and the lines pack closer together.
 
-Sources further apart produce a bigger path difference in a given direction from the centre line. The same number of wavelengths of path difference is reached at a smaller angle. The lines pack closer together, and more of them fit between the sources. Sources closer together spread the lines wider apart, and fewer fit in the same region.
+Sources further apart give a bigger path difference at the same angle from the centre line. So the path difference reaches one wavelength at a smaller angle. The lines pack closer together, and more of them fit between the sources. Sources closer together spread the lines wider apart, and fewer fit in the same region.
 
 Neither change moves the central antinodal line. Its path difference is zero whatever $\lambda$ or the source separation. Both changes move only the lines counted outward from it.
 
@@ -269,4 +271,4 @@ Diffraction is a single wave spreading through a gap or round an edge. Interfere
 
 Where two in-phase sources overlap, a point's path difference decides the interference there. A whole number of wavelengths gives an antinodal line, constructive interference and a large amplitude. An odd number of half wavelengths gives a nodal line, destructive interference and no amplitude. A longer wavelength or a smaller source separation spreads these lines further apart. A shorter wavelength or a wider separation packs them closer together.
 
-The next lesson turns from these qualitative pictures to a quantitative one. It finds what happens to a single wave's speed, wavelength and direction at a boundary into a different medium, and uses Snell's law to calculate the angles.
+The next lesson puts numbers on a single wave at a boundary. It finds what happens to the wave's speed, wavelength and direction as it enters a different medium, and uses Snell's law to calculate the angles.

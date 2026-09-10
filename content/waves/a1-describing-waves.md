@@ -2,7 +2,7 @@
 
 ---
 
-A wave is a travelling disturbance that carries energy from one place to another without carrying the matter it travels through. A stone dropped into a pond sends ripples outward. A leaf floating nearby only bobs up and down as they pass. It does not drift toward the point where the stone landed. The water stays where it is. Only the disturbance, and the energy it carries, moves outward.
+A wave is a travelling disturbance that carries energy from one place to another without carrying the matter it travels through. A stone dropped into a pond sends ripples outward. A leaf floating nearby only bobs up and down as the ripples pass. It does not drift toward the point where the stone landed. The water stays where it is. Only the disturbance, and the energy it carries, moves outward.
 
 Three relationships describe every wave in the standard, and all three are on the resource sheet: $f = \dfrac{1}{T}$, $v = f\lambda$, and $v = \dfrac{d}{t}$. None is difficult to substitute into. The work is to name the quantities the situation gives, and to choose the relationship that connects them.
 
@@ -10,9 +10,13 @@ Three relationships describe every wave in the standard, and all three are on th
 
 ## What a wave is
 
-Shake one end of a rope and a hump runs along its length. Watch one point on the rope as the hump passes. It rises, then falls back to where it started. The rope does not travel along its own length. The disturbance does. Once the disturbance has passed, every point on the rope is where it began.
+A wave is a disturbance that travels through a medium. The medium is the material the wave travels through: a rope, water, or air. The wave carries energy from one place to another. It does not carry the medium with it.
 
-The same separation holds for sound. A speaker cone pushes the air in front of it, which pushes the air in front of that, and so on across the room. Each parcel of air moves a short distance and returns. It passes the disturbance to its neighbour instead of carrying it across the room. What arrives at a listener's ear is the disturbance and the energy it carries, not the air that left the speaker.
+Shake one end of a rope and a hump runs along the rope. Watch one point on the rope as the hump passes. The point rises, then falls back to where it started. The rope does not travel along its own length. Only the disturbance travels. Once the disturbance has passed, every point on the rope is where it began.
+
+Sound works in the same way. A speaker cone pushes the air in front of it. That air pushes the air in front of it, and so on across the room. Each small parcel of air moves a short distance and returns. It passes the disturbance to its neighbour instead of travelling across the room. The disturbance and the energy it carries reach the listener's ear. The air that left the speaker does not.
+
+So a wave transfers energy from one place to another, and the medium stays where it is.
 
 ```practice
 caption: what a wave carries
@@ -34,11 +38,13 @@ questions:
 
 ## Transverse and longitudinal waves
 
-A wave is classified by the direction the medium moves, compared with the direction the wave travels.
+Waves are sorted into two types by the direction the medium moves, compared with the direction the wave travels.
 
-In a **transverse wave**, the medium moves perpendicular to the direction of travel. A point on a shaken rope moves up and down while the disturbance runs along the rope. A point on a water surface moves mostly up and down while the ripple spreads sideways across the surface.
+In a **transverse wave**, the medium moves perpendicular to the direction of travel. Perpendicular means at right angles. A point on a shaken rope moves up and down while the disturbance runs along the rope. A point on a water surface moves mostly up and down while the ripple spreads sideways across the surface.
 
-In a **longitudinal wave**, the medium moves parallel to the direction of travel, back and forth along the line the wave moves along. Sound is the standard example. Air pressure alternates between **compressions**, where the air is pushed closer together, and **rarefactions**, where it is spread further apart. This pattern travels outward in the direction the sound moves.
+In a **longitudinal wave**, the medium moves parallel to the direction of travel. It moves back and forth along the same line the wave moves along. Sound is the usual example. Along the path of a sound wave, the air forms **compressions**, where the air particles are pushed closer together, and **rarefactions**, where the air particles are spread further apart. The compressions and rarefactions travel outward in the direction the sound moves.
+
+A question that asks which type a wave is has one test. Compare the direction the medium moves with the direction the wave travels. Across the direction of travel is transverse. Along the direction of travel is longitudinal.
 
 ```practice
 caption: transverse or longitudinal
@@ -63,9 +69,9 @@ questions:
 
 ## Amplitude, wavelength, frequency and period
 
-Four quantities describe a wave's size and rate, whatever it is made of. The **amplitude** is the greatest displacement of the medium from its rest position. The **wavelength** $\lambda$ is the distance between two points doing the same thing at the same time: crest to crest, or one full repeat of the wave's shape. The **period** $T$ is the time for one full repeat to pass a fixed point. The **frequency** $f$ is the number of full repeats that pass that point each second, in hertz.
+Four quantities describe the size and the rate of any wave. The **amplitude** is the greatest displacement of the medium from its rest position. The rest position is where the medium sits when no wave passes. The amplitude is measured from the rest position to a crest, not from a trough to a crest. One cycle of a wave is one full repeat of its shape: one crest and one trough. The **wavelength** $\lambda$ is the distance between two neighbouring points at the same stage of the cycle, for example crest to crest. One wavelength is the length of one cycle. The **period** $T$ is the time for one cycle to pass a fixed point. The **frequency** $f$ is the number of cycles that pass that point each second. Its unit is the hertz, $\text{Hz}$. One hertz is one cycle each second.
 
-Frequency and period describe the same repetition, counted two ways. One is the reciprocal of the other:
+Frequency and period measure the same repetition in two ways. The period is the time one cycle takes. The frequency is the number of cycles in one second. Each is the reciprocal of the other:
 
 ```figure
 caption: Frequency from period
@@ -74,7 +80,7 @@ steps:
     note: The two describe the same repetition. The more cycles each second, the less time each cycle takes.
 ```
 
-A snapshot of a wave, plotted against position, shows the wavelength. A plot of one point in the medium over time shows the same shape, but now one repeat is the period. The two graphs look alike, but the horizontal axis measures a different thing.
+A snapshot of the whole wave at one instant, plotted against position, shows the wavelength. A plot of one point in the medium against time shows the same shape. On this graph one repeat is the period. The two graphs look alike, but the horizontal axis measures a different quantity. On the first graph it is distance. On the second graph it is time. A repeat on a position axis is the wavelength. A repeat on a time axis is the period.
 
 ```figure
 caption: The same wave, read against position and against time
@@ -144,18 +150,18 @@ questions:
 
 ## Wave speed
 
-One wavelength passes a point in one period, and frequency counts how many periods happen each second. So the wave's speed is
+Wave speed $v$ is the distance the wave travels each second. In one period the wave moves forward one wavelength. So its speed is the wavelength divided by the period, $\dfrac{\lambda}{T}$. Since $\dfrac{1}{T} = f$, the speed is the frequency multiplied by the wavelength:
 
 ```figure
 caption: Wave speed from frequency and wavelength
 steps:
   - math: v = f\lambda
-    note: Distance per wave, times waves per second.
+    note: The wavelength is the distance each wave covers. The frequency is the number of waves each second. Their product is the distance covered each second.
 ```
 
-Where a wave's frequency is not given, it can be counted. The number of complete waves $N$ that pass a point in a measured time $t$ gives the frequency, $f = \dfrac{N}{t}$, without the period.
+A question may not give the frequency. It may give a count instead. If $N$ complete waves pass a point in a time $t$, the frequency is $f = \dfrac{N}{t}$. This is the definition of frequency, the number of waves each second. The period is not needed.
 
-A wave's speed can also be found the way any speed is found, from a distance covered and the time it took:
+A wave's speed can also be found as any speed is found, from the distance travelled and the time taken:
 
 ```figure
 caption: Wave speed from distance and time
@@ -163,6 +169,8 @@ steps:
   - math: v = \dfrac{d}{t}
     note: Use this where a wave's distance and time are known but its frequency and wavelength are not, as for a pulse timed between two points.
 ```
+
+A question that gives a frequency and a wavelength uses $v = f\lambda$. A question that gives a distance and a time uses $v = \dfrac{d}{t}$. A question that gives a count and a time gives the frequency first, $f = \dfrac{N}{t}$, and then the speed.
 
 ```practice
 caption: wave speed
@@ -192,9 +200,9 @@ questions:
 
 ## Wavefronts and rays
 
-A wave is drawn in one of two ways. A **wavefront** is a line joining points of a wave that are doing the same thing at the same time, for example every point at a crest. Successive wavefronts are one wavelength apart. A **ray** is a line that shows the direction a wave travels, drawn perpendicular to the wavefronts it crosses.
+A wave is drawn in one of two ways. A **wavefront** is a line that joins the points of a wave that are at the same stage of the cycle, for example every point along one crest. Neighbouring wavefronts are one wavelength apart. A **ray** is a line that shows the direction the wave travels. It is drawn perpendicular to the wavefronts it crosses.
 
-Close to a point source, wavefronts curve into circles or spheres. Far from the source, the curve flattens, and the wavefronts are drawn as straight lines.
+Close to a point source, the wavefronts are circles, or spheres in three dimensions. Far from the source, each wavefront is so large that a small part of it is almost straight. There the wavefronts are drawn as straight, parallel lines.
 
 ```figure
 caption: Wavefronts and rays
@@ -217,6 +225,8 @@ steps:
     note: Three wavefronts of a wave travelling to the right, one wavelength apart. The ray is perpendicular to every wavefront it crosses, and points the way the wave travels.
 ```
 
+Both drawings show the same wave. A wavefront diagram shows the wavelength, as the spacing between wavefronts. A ray diagram shows the direction of travel.
+
 ```practice
 caption: wavefronts and rays
 questions:
@@ -236,9 +246,9 @@ questions:
 
 ## Electromagnetic and mechanical waves
 
-Every wave so far has needed something to disturb: a rope, water, air. These are **mechanical waves**, oscillations of the particles of a physical medium, transverse or longitudinal depending on how the medium is disturbed. Without a medium there is nothing to oscillate, so a mechanical wave cannot cross a vacuum.
+Every wave so far has needed a medium: a rope, water, or air. These are **mechanical waves**. A mechanical wave is an oscillation of the particles of a physical medium. The particles move back and forth, or up and down, about their rest positions. A mechanical wave can be transverse or longitudinal, depending on the direction the particles move. A vacuum is empty space, with no particles in it. Without a medium there are no particles to oscillate, so a mechanical wave cannot cross a vacuum.
 
-**Electromagnetic waves** are light, radio waves, microwaves, X-rays, and the rest of that family. They are oscillations of electric and magnetic fields, not of matter, so they need no medium. They cross empty space as readily as air or glass, always as transverse waves. Every one of them travels through a vacuum at the same speed, $3.00 \times 10^8\ \text{m s}^{-1}$, the constant on the resource sheet. A mechanical wave's speed depends on the medium, and changes from one medium to another.
+**Electromagnetic waves** are light, radio waves, microwaves, X-rays, and the rest of that family. An electromagnetic wave is an oscillation of electric and magnetic fields, not of matter. The fields oscillate perpendicular to the direction of travel, so every electromagnetic wave is transverse. The fields need no medium. So an electromagnetic wave crosses empty space as easily as it crosses air or glass. Every electromagnetic wave travels through a vacuum at the same speed, $3.00 \times 10^8\ \text{m s}^{-1}$. This constant is on the resource sheet. A mechanical wave has no fixed speed. Its speed depends on the medium, and changes from one medium to another.
 
 ```figure
 caption: Two families of wave
@@ -251,8 +261,10 @@ steps:
       \textsf{what oscillates} & \textsf{particles of the medium} & \textsf{electric and magnetic fields} \\[2pt]
       \textsf{speed} & \textsf{set by the medium} & 3.00\!\times\!10^{8}\ \text{m s}^{-1}\ \textsf{in a vacuum}
       \end{array}
-    note: The distinction settles two questions, whether the wave needs a medium and what its speed depends on.
+    note: 'The distinction answers two questions: whether the wave needs a medium, and what its speed depends on.'
 ```
+
+A question that names a wave as electromagnetic gives its speed in a vacuum without saying so. The speed is $3.00 \times 10^8\ \text{m s}^{-1}$, from the resource sheet.
 
 ```practice
 caption: electromagnetic and mechanical waves
@@ -294,7 +306,7 @@ questions:
     grade: achieved
     working:
       - note: The amplitude is the greatest displacement of the medium from its rest position.
-      - note: The wavelength is the distance between two points doing the same thing at the same time, such as crest to crest. It is one full repeat of the wave's shape.
+      - note: The wavelength is the distance between two neighbouring points at the same stage of the cycle, such as crest to crest. It is the length of one full repeat of the wave's shape.
   - ask: A Wi-Fi signal is an electromagnetic wave. State whether it is transverse or longitudinal, and state what oscillates as it travels.
     grade: achieved
     from: "2025"
@@ -350,6 +362,6 @@ questions:
 
 ## Summary
 
-A wave is a travelling disturbance that carries energy without carrying matter. It is transverse where the medium moves perpendicular to the direction of travel, and longitudinal where the medium moves along the same line. Amplitude, wavelength, frequency and period describe its size and its rate, with $f = \dfrac{1}{T}$. Its speed follows from $v = f\lambda$, or from $v = \dfrac{d}{t}$ where distance and time are known instead. Wavefronts and rays are the two ways to draw a wave, and the module ahead uses both.
+A wave is a travelling disturbance that carries energy without carrying matter. It is transverse where the medium moves perpendicular to the direction of travel, and longitudinal where the medium moves along the same line. Amplitude, wavelength, frequency and period describe its size and its rate, with $f = \dfrac{1}{T}$. Its speed is $v = f\lambda$, or $v = \dfrac{d}{t}$ where a distance and a time are known instead. Wavefronts and rays are the two ways to draw a wave, and the module ahead uses both.
 
-Electromagnetic waves need no medium and travel through a vacuum at one fixed speed. Mechanical waves need a medium, and their speed depends on it. That distinction matters at a boundary. A mechanical wave that crosses from one medium to another meets a change in the thing that set its speed. The next lesson asks what happens there, and what happens to a wave that reflects or overlaps another wave.
+Electromagnetic waves need no medium and travel through a vacuum at one fixed speed. Mechanical waves need a medium, and their speed depends on it. This distinction matters at a boundary between two media. The medium sets the speed of a mechanical wave, so a wave that crosses into a new medium changes speed. The next lesson finds what happens there, and what happens to a wave that reflects, or that meets another wave.

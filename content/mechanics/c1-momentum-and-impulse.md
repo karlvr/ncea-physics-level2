@@ -2,17 +2,17 @@
 
 ---
 
-B1's $F = ma$ describes what a force does to an object at an instant: it produces an acceleration. Momentum reads the same relationship over an interval. It asks how much a force changes an object's motion in the time it acts. $p = mv$ is a vector, like every quantity Module B built from force. This lesson works with one object: what its momentum is, how that momentum changes, and what a force gains by acting for longer or for less time.
+In Module B, $F = ma$ describes what a force does to an object at one instant: it gives the object an acceleration. This lesson looks at what a force does over a time interval. A force that acts for a time changes the motion of an object. Momentum measures that motion, and the change in momentum measures what the force did. This lesson works with one object: what its momentum is, how its momentum changes, and why the time a force acts for matters.
 
-C2 adds a second object, with the two pushing on each other at once. This lesson stays with one.
+The next lesson, C2, adds a second object, and the two objects push on each other. This lesson stays with one object.
 
 ---
 
 ## Momentum
 
-An object's momentum is the product of its mass and its velocity, $p = mv$, in kilogram metres per second. Velocity is a vector, so momentum is too. It points the way the object moves, and carries that direction into every calculation.
+The momentum of an object is a measure of how much motion it has. It is the mass of the object multiplied by its velocity, $p = mv$. The unit is the kilogram metre per second, $\text{kg m s}^{-1}$. A heavier object or a faster object has more momentum. Velocity is a vector, so momentum is a vector too. Momentum points in the direction the object moves. Every calculation with momentum must keep that direction.
 
-This lesson works along a single line of motion, so a direction is a sign. Take movement to the right as positive, and movement to the left as negative. A speed on its own says nothing about which way an object goes. A momentum with the correct sign always does.
+In this lesson every object moves along one straight line. On one line, a direction is a sign. Choose one direction as positive, for example to the right. Then a velocity to the right is positive, and a velocity to the left is negative. The momentum has the same sign as the velocity. A speed on its own says nothing about which way an object goes. A momentum with the correct sign always does.
 
 ```figure
 caption: Momentum of a thrown ball
@@ -23,7 +23,7 @@ steps:
     note: A $0.40\ \text{kg}$ netball thrown down the court at $9.0\ \text{m s}^{-1}$, taken as the positive direction.
 ```
 
-Momentum describes an object at an instant: a mass and a velocity multiplied, with the sign of the velocity carried through.
+Momentum describes an object at one instant. To find it, multiply the mass by the velocity, and keep the sign of the velocity.
 
 ```practice
 caption: momentum
@@ -51,7 +51,7 @@ questions:
 
 ## Change in momentum
 
-An object's momentum can change before any force is named. A ball is thrown, a ball is stopped, a ball rebounds off a wall. The change is $\Delta p = m v_f - m v_i$, with the final and initial velocities carrying their signs. The mass does not change in this lesson, so the sign of $\Delta p$ follows the signs of $v_f$ and $v_i$. A reversal of direction subtracts a negative number, which adds to the size of the change instead of cancelling it.
+The momentum of an object changes when its velocity changes. A ball is thrown, a ball is stopped, or a ball rebounds off a wall. In each case the velocity changes, so the momentum changes. The change in momentum $\Delta p$ is the final momentum minus the initial momentum, $\Delta p = m v_f - m v_i$. The final velocity $v_f$ and the initial velocity $v_i$ keep their signs. The mass does not change in this lesson, so the sign of $\Delta p$ comes from the signs of $v_f$ and $v_i$. When an object reverses direction, one of the two velocities is negative. The subtraction then adds the two sizes together. So the change is larger for an object that rebounds than for an object that only stops.
 
 ```figure
 caption: Stopping compared with rebounding
@@ -66,7 +66,7 @@ steps:
     note: The ball's speed is the same either way, but reversing its direction doubles the change in momentum. The sign is not optional.
 ```
 
-The change in momentum depends only on where an object starts and where it ends, not on anything in between.
+The change in momentum depends only on the initial velocity and the final velocity. What happens between them does not change it.
 
 ```practice
 caption: change in momentum
@@ -95,22 +95,22 @@ questions:
 
 ## Impulse and force
 
-Momentum describes an object at an instant. Substitute its mass and velocity into $p = mv$ and the number is done. No event is required. Impulse is different. It is the change a force produces in that momentum over a stated time. The two are easy to confuse, and the distinction matters. Momentum is a snapshot. Impulse is what a force does between two snapshots.
+A force changes the momentum of an object. Impulse measures that change. The impulse of a force is the force multiplied by the time it acts for, $F\Delta t$. It equals the change in momentum the force produces. Momentum and impulse are easy to confuse. Momentum describes one object at one instant, and needs no event. Impulse describes what a force does to that object between two instants.
 
 ```figure
 caption: Where impulse comes from
 steps:
   - math: F = ma
-    note: Force and acceleration, from B1.
+    note: The force on an object gives it an acceleration.
   - math: F = m\dfrac{\Delta v}{\Delta t}
-    note: Acceleration is the rate the velocity changes.
+    note: Acceleration is the rate at which the velocity changes.
   - math: F = \dfrac{m\Delta v}{\Delta t} = \dfrac{\Delta p}{\Delta t}
     note: $m\Delta v$ is the change in momentum, $\Delta p$.
   - math: \Delta p = F\Delta t
     note: Rearranged, a force acting for a stated time produces a stated change in momentum.
 ```
 
-$F\Delta t$ is the impulse: the change in momentum a force produces by acting for a given time. Its unit is the newton second, $\text{N s}$, which is the same unit as momentum, $\text{kg m s}^{-1}$. The relationship works both ways. A known force and time give the change in momentum. A known change in momentum over a known time gives the force.
+The impulse $F\Delta t$ is the change in momentum a force produces when it acts for a time $\Delta t$. Its unit is the newton second, $\text{N s}$. This is the same unit as momentum, $\text{kg m s}^{-1}$. The relationship works both ways. A known force and a known time give the change in momentum. A known change in momentum and a known time give the force.
 
 ```figure
 caption: Force from momentum change and time
@@ -121,7 +121,7 @@ steps:
   - math: F = 7.0\times 10^3\ \text{N}
 ```
 
-Impulse connects a force, the time it acts, and the change in momentum that results. Given any two, the third follows.
+The impulse relationship connects three quantities: the force, the time it acts for, and the change in momentum. A question gives two of them. Substitute the two known values into $\Delta p = F\Delta t$ and solve for the third.
 
 ```practice
 caption: impulse and force
@@ -150,13 +150,13 @@ questions:
 
 ## The force–time trade-off
 
-$\Delta p = F\Delta t$ fixes a relationship, not a single force. The same change in momentum can come from a large force acting briefly or a small force acting for longer. Which one happens depends on how long the change takes. That duration is often the one thing a design can control.
+The same change in momentum can come from a large force that acts for a short time, or from a small force that acts for a long time. In $\Delta p = F\Delta t$, the product of the force and the time is fixed by the change in momentum. If the time is longer, the force is smaller. A safety feature usually cannot make the change in momentum smaller. It can make that change take longer.
 
 ```figure
 caption: Same change in momentum, different force
 steps:
   - math: \Delta p = 0 - 0.50 \times 8.0 = -4.0\ \text{kg m s}^{-1}
-    note: A $0.50\ \text{kg}$ ball thrown at $8.0\ \text{m s}^{-1}$ is caught two ways. Either way it ends at rest, so the change in momentum is the same. The start and the end set it, not the catch.
+    note: A $0.50\ \text{kg}$ ball thrown at $8.0\ \text{m s}^{-1}$ is caught two ways. Either way it ends at rest, so the change in momentum is the same. The initial velocity and the final velocity set it, not the catch.
   - math: |
       \begin{array}{ll}
       \textsf{rigid catch, } \Delta t = 0.050\ \text{s}: & F = \dfrac{-4.0}{0.050} = -80\ \text{N} \\[6pt]
@@ -199,7 +199,9 @@ steps:
     note: Impulse is the area under a force–time graph, and both catches enclose the same area. The tall, narrow pulse and the low, wide one deliver the same $4.0\ \text{kg m s}^{-1}$.
 ```
 
-A car crash and a cushioned catch obey the same relationship. The crash brings the car and its passenger to rest, so the mass and the speed lost fix $\Delta p$. Nothing else does. A crumple zone does not change that number. It changes how long the change takes, by folding instead of stopping the car dead. A longer $\Delta t$ for the same $\Delta p$ means a smaller $F$, and the passenger survives the smaller force. An airbag does the same job over the last few centimetres. It cushions the stop and extends $\Delta t$ again for the same $\Delta p$.
+A car crash follows the same relationship as a cushioned catch. The crash brings the car and its passenger to rest. The mass and the speed lost fix the change in momentum $\Delta p$. Nothing else changes it. A crumple zone does not change $\Delta p$. It folds as the car stops, so the car takes longer to stop. This makes $\Delta t$ longer. A longer $\Delta t$ for the same $\Delta p$ gives a smaller force $F$ on the passenger. An airbag does the same job for the passenger. It cushions the passenger over the last few centimetres, which makes $\Delta t$ longer again for the same $\Delta p$.
+
+To explain a safety feature, follow three steps. State that the change in momentum is fixed by the mass and the speed lost. State that the feature makes the stopping time longer. Conclude from $\Delta p = F\Delta t$ that the force is smaller.
 
 ```practice
 caption: force and time
@@ -256,7 +258,7 @@ questions:
     working:
       - note: Momentum is a property of the ball at one instant, $p = mv$. It needs no event. A mass and a velocity give it directly.
       - note: Impulse is what a force does to the ball over an interval, $F\Delta t$. It is the change in the ball's momentum between two instants, not the momentum itself.
-      - note: The two share a unit, and both are vectors, but one is a snapshot and the other is a change between two snapshots.
+      - note: The two share a unit, and both are vectors. Momentum describes one instant. Impulse is the change between two instants.
   - ask: A $0.024\ \text{kg}$ squash ball travelling at $28\ \text{m s}^{-1}$ rebounds off the front wall at $24\ \text{m s}^{-1}$ in the opposite direction. Calculate the change in momentum of the ball.
     grade: merit
     working:
@@ -284,7 +286,7 @@ questions:
     grade: excellence
     working:
       - math: v_f = v_i + at = 0 + 9.8 \times 0.50 = 4.9\ \text{m s}^{-1}
-        note: The speed the kiwifruit reaches before it lands, with downward positive. This is A1's free fall, and the impulse needs it first.
+        note: The speed the kiwifruit reaches before it lands, with downward positive. Free fall gives this speed, and the change in momentum needs it first.
       - math: \Delta p = m v_f - m v_i = 0.15 \times 0 - 0.15 \times 4.9 = -0.74\ \text{kg m s}^{-1}
         note: The bin brings the kiwifruit to rest, so this is the full change in momentum.
       - math: F = \dfrac{\Delta p}{\Delta t} = \dfrac{-0.74}{0.20} = -3.7\ \text{N}
@@ -303,8 +305,8 @@ questions:
 
 ## Summary
 
-Momentum is the product of mass and velocity, $p = mv$. It is a vector, and carries the sign of the direction taken as positive. Its change, $\Delta p = m v_f - m v_i$, depends only on where an object starts and ends. A reversal of direction, not only a loss of speed, makes that change large.
+Momentum is mass multiplied by velocity, $p = mv$. It is a vector, so it has the sign of its direction. The change in momentum, $\Delta p = m v_f - m v_i$, depends only on the initial velocity and the final velocity. An object that reverses direction has a larger change in momentum than an object that only stops.
 
-A force produces a change in momentum by acting for a time: $\Delta p = F\Delta t$. This is B1's $F = ma$ read over an interval instead of an instant. The event often fixes $\Delta p$, as when a car stops or a ball is caught, but it does not fix $\Delta t$. A crumple zone, an airbag, or hands drawn back with a catch all extend $\Delta t$. Each gains the same thing: a smaller force for the same change in momentum.
+A force that acts for a time produces a change in momentum: $\Delta p = F\Delta t$. The product $F\Delta t$ is the impulse. This is $F = ma$ applied over a time interval instead of at one instant. The event often fixes $\Delta p$, as when a car stops or a ball is caught, but it does not fix $\Delta t$. A crumple zone, an airbag, or hands drawn back with a catch all make $\Delta t$ longer. Each gives a smaller force for the same change in momentum.
 
-C2 puts a second object in contact with the first, with each pushing on the other, and asks what the pair does together.
+The next lesson, C2, puts a second object in contact with the first. Each object pushes on the other, and the lesson asks what the pair does together.

@@ -2,15 +2,15 @@
 
 ---
 
-Module A followed one charge across a single gap between two plates. The field pushed it, and voltage measured the energy it gained crossing the gap, $V = \dfrac{\Delta E}{q}$. A circuit closes that gap into a loop, so a charge does not cross once and stop. A source such as a cell or a battery drives it around the loop continuously, and gives it energy each time it passes through, as the field gave it energy crossing the gap.
+Module A followed one charge across the gap between two plates. The field pushed the charge, and the voltage gave the energy it gained, $V = \dfrac{\Delta E}{q}$. A circuit is a closed loop, so a charge does not cross once and stop. A source such as a cell drives the charge around the loop again and again, and gives it energy each time it passes through.
 
-This lesson names three quantities for the loop. Current is how much charge moves and how fast. Voltage extends from the field to a component. Resistance is new here, and relates the two by $V = IR$.
+This lesson defines three quantities for a circuit. Current measures how much charge flows each second. Voltage keeps the definition from module A, now across a component. Resistance is new, and connects the two by $V = IR$.
 
 ---
 
 ## Current
 
-**Current** is the rate at which charge flows past a point: $I = \dfrac{q}{t}$, where $q$ is the charge in coulombs and $t$ is the time in seconds. Its unit is the ampere, $\text{A}$, and $1\ \text{A}$ is a flow of $1\ \text{C}$ each second.
+**Current** is the rate at which charge flows past a point in a circuit. It is the charge that passes the point each second. The current $I$ is $I = \dfrac{q}{t}$, where $q$ is the charge in coulombs that passes in the time $t$ in seconds. Its unit is the ampere, $\text{A}$. A current of $1\ \text{A}$ is a flow of $1\ \text{C}$ past the point each second.
 
 ```figure
 caption: Charge flowing as current
@@ -22,7 +22,7 @@ steps:
   - math: I = 1.5\ \text{A}
 ```
 
-Current has a direction as well as a size. **Conventional current** is the direction positive charge would move: out of a source's positive terminal, around the loop, and back into its negative terminal. The convention was fixed before the electron was discovered, and physics has kept it. In a metal wire, electrons carry the charge that moves. Electrons are negative, so they travel the opposite way to conventional current, from the negative terminal to the positive one. Every diagram and every rule for current direction in this course uses the conventional direction, not the electrons' direction.
+Current has a direction as well as a size. **Conventional current** is the direction positive charge would move. It flows out of the positive terminal of the source, around the loop, and back into the negative terminal. The convention was fixed before the electron was discovered, and physics has kept it. In a metal wire, electrons carry the charge that moves. Electrons are negative, so they travel the opposite way to conventional current, from the negative terminal to the positive terminal. Every diagram and every rule for current direction in this course uses the conventional direction, not the direction of the electrons.
 
 ```practice
 caption: charge and current
@@ -53,19 +53,19 @@ questions:
       - note: A negative charge moves the opposite way to that convention, so electrons travel from the negative terminal to the positive terminal.
 ```
 
-Current settles two facts about a circuit: how much charge passes a point each second, and which way it is agreed to move.
+A question about current asks for one of two things. One is the charge that passes a point each second, from $I = \dfrac{q}{t}$. The other is the direction of the current, which is always the conventional direction.
 
 ---
 
 ## Voltage across a component
 
-Module A defined voltage as energy per charge, $V = \dfrac{\Delta E}{q}$, for a charge crossing the field between two plates. The same relationship reads the same way across a component in a circuit. The voltage across a component is the energy each coulomb of charge gains or loses crossing it. A source such as a cell gives energy to the charge passing through it, and converts another form of energy, chemical in a cell, into electrical energy. A component such as a lamp or a resistor takes that energy back, and converts it into heat and light.
+The voltage across a component is the energy each coulomb of charge gains or loses as it crosses the component. This is the same definition as for a charge crossing the field between two plates, $V = \dfrac{\Delta E}{q}$, where $\Delta E$ is the energy transferred and $q$ is the charge. A source such as a cell gives energy to the charge that passes through it. A cell converts chemical energy into electrical energy. A component such as a lamp or a resistor takes that energy from the charge, and converts it into heat and light.
 
 ```figure
 caption: Energy transferred across a component
 steps:
   - math: V = \dfrac{\Delta E}{q}
-    note: The same relationship module A used across the field, now read across a component.
+    note: The definition of voltage, energy transferred per coulomb, now across a component instead of across a field.
   - math: V = \dfrac{480\ \text{J}}{40\ \text{C}}
     note: A ute's headlight bulb transfers this much energy to light and heat as this much charge flows through it.
   - math: V = 12\ \text{V}
@@ -98,13 +98,13 @@ questions:
       - math: \Delta E = 230 \times 10 = 2300\ \text{J}
 ```
 
-A source's voltage says how much energy each coulomb gains there. A component's voltage says how much energy each coulomb gives up crossing it.
+The voltage across a source is the energy each coulomb gains as it passes through the source. The voltage across a component is the energy each coulomb gives up as it crosses the component.
 
 ---
 
 ## Resistance
 
-**Resistance** is a component's opposition to current. For a fixed voltage across it, a component with more resistance carries less current. Its unit is the ohm, $\text{Ω}$. The relationship connecting all three quantities is $V = IR$. The voltage across a component equals the current through it multiplied by its resistance.
+**Resistance** is how much a component opposes the flow of charge through it. A component with a large resistance lets only a small current through for a given voltage across it. A component with a small resistance lets a large current through for the same voltage. Its unit is the ohm, $\text{Ω}$. A resistance of $1\ \text{Ω}$ lets a current of $1\ \text{A}$ through when the voltage across it is $1\ \text{V}$. The relationship between the three quantities is $V = IR$. The voltage $V$ across a component equals the current $I$ through it multiplied by its resistance $R$.
 
 ```figure
 caption: Voltage, current and resistance
@@ -115,7 +115,7 @@ steps:
   - math: I = 0.60\ \text{A}
 ```
 
-$V = IR$ holds for one component at a time. Given any two of voltage, current and resistance, the third follows.
+$V = IR$ applies to one component at a time. The voltage, the current and the resistance all belong to that one component. Given any two of them, the third follows.
 
 ```practice
 caption: voltage, current and resistance
@@ -152,7 +152,7 @@ questions:
       - math: q = 10 \times 150 = 1500\ \text{C}
 ```
 
-$V = IR$ settles any one of the three quantities once the other two are known for a single component.
+In a question, first identify the one component that the voltage, the current and the resistance belong to. Then write $V = IR$, substitute the two known quantities, and solve for the third.
 
 ---
 
@@ -160,9 +160,9 @@ $V = IR$ settles any one of the three quantities once the other two are known fo
 
 A circuit diagram draws each component as a symbol, joined by straight lines for wires. There are no gaps for charge to cross except at an open switch. A cell is a long line and a short line side by side, and the long line is the positive terminal. A battery is two or more cells in a row. A resistor is a small rectangle. A zigzag line means the same component in older diagrams. A lamp is a circle with a cross through it. A switch is a break in the wire, closed by a lever that touches both sides. An ammeter is a circle marked $\text{A}$. A voltmeter is a circle marked $\text{V}$.
 
-The simplest circuit worth drawing is a battery, a resistor and a lamp in one loop. It is a single closed path with no branches. The current that leaves the battery is the same current that reaches the resistor, the same current that reaches the lamp, and the same current that returns to the battery. None of it is used up along the way. A resistor and a lamp change the energy the charge carries, not the amount of charge.
+The simplest circuit is a battery, a resistor and a lamp in one loop. The loop is a single closed path with no branches. Charge cannot leave the path, and nothing uses charge up. So the current that leaves the battery is the same current that passes through the resistor, through the lamp, and back into the battery. A resistor and a lamp take energy from the charge. They do not take away any of the charge.
 
-An ammeter reads the current passing through it, so it must carry the same current as the component it measures. It is wired into the loop, in series with that component, so all of the charge passes through the meter too. A voltmeter reads the difference in energy per charge between two points, so it connects across a component, one lead at each end. It is not part of the loop's path, and the loop stays complete with or without it. An ideal ammeter has no resistance, so it does not change the current it measures. An ideal voltmeter has such a large resistance that almost no current passes through it.
+An ammeter measures the current that passes through it. So it must carry the same current as the component it measures. It is wired into the loop, in series with that component, so all of the charge that passes through the component passes through the meter too. A voltmeter measures the difference in energy per charge between two points. So it connects across a component, one lead at each end. It is not part of the loop, and the loop stays complete with or without it. An ideal ammeter has no resistance, so it does not change the current it measures. An ideal voltmeter has a very large resistance, so almost no current passes through it.
 
 ```practice
 caption: reading a circuit
@@ -181,7 +181,7 @@ questions:
       - note: Wiring it in parallel does this without becoming part of the loop, so the loop stays complete with or without the meter.
 ```
 
-A circuit diagram fixes what a current or a voltage measurement means. Current is read from a meter built into the path. Voltage is read from a meter that bridges two points on it.
+To measure a current, put an ammeter in series, in the path of the current. To measure a voltage, connect a voltmeter in parallel, across the two ends of the component.
 
 ---
 
@@ -217,7 +217,7 @@ questions:
     grade: achieved
     working:
       - math: I = \dfrac{q}{t}
-        note: Current is the rate charge flows past a point.
+        note: Current is the rate at which charge flows past a point.
       - note: A charge of $2.0\ \text{C}$ passes each point in the wire every second.
   - ask: State what the resistance of a component measures, and give its unit.
     grade: achieved
@@ -246,14 +246,14 @@ questions:
     grade: merit
     working:
       - math: V = IR
-        note: The battery's voltage stays fixed, so current and resistance move in opposite directions.
+        note: The voltage stays fixed, so a greater resistance gives a smaller current.
       - note: The new resistor has a greater resistance than the old one, and the voltage across it is still set by the battery.
       - note: The current in the circuit decreases.
   - ask: A single lamp is connected to a battery of fixed voltage. Explain what happens to the current in the circuit if the lamp is replaced with one of lower resistance.
     grade: merit
     working:
       - math: V = IR
-        note: The battery's voltage stays fixed, so current and resistance move in opposite directions.
+        note: The voltage stays fixed, so a lower resistance gives a larger current.
       - note: The new lamp has a lower resistance than the old one, and the voltage across it is still set by the battery.
       - note: The current in the circuit increases.
   - ask: A student measures the current on each side of a lamp in a single series loop and expects the second reading to be smaller, because the lamp has used some of the current. Explain why the two readings are the same.
@@ -291,8 +291,8 @@ questions:
 
 ## Summary
 
-Current is the rate charge flows, $I = \dfrac{q}{t}$, in the conventional direction from a source's positive terminal, around the loop, to its negative terminal. Voltage is energy per charge, $V = \dfrac{\Delta E}{q}$, read across a component as it was read across the field. A source gives energy to the charge passing through it. A component takes energy away. Resistance connects the two, $V = IR$, for one component at a time.
+Current is the rate at which charge flows past a point, $I = \dfrac{q}{t}$. Its conventional direction is from the positive terminal of the source, around the loop, to the negative terminal. Voltage is the energy transferred to each coulomb of charge, $V = \dfrac{\Delta E}{q}$, across a component as across the field. A source gives energy to the charge that passes through it. A component takes energy from the charge. Resistance is how much a component opposes current, and $V = IR$ connects the three quantities for one component at a time.
 
-A circuit diagram places a source and components in a closed loop. An ammeter is wired into the loop to carry the current it measures. A voltmeter is wired across a component to compare two points without joining the loop.
+A circuit diagram places a source and components in a closed loop. An ammeter is wired into the loop, so it carries the current it measures. A voltmeter is wired across a component, and is not part of the loop.
 
 Every circuit in this lesson has one battery and one component in a single loop. The circuits ahead put more than one component in the same circuit. How the current and the voltage divide between them depends on whether the components share the same current or the same voltage.

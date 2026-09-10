@@ -96,16 +96,64 @@ across lines, so a paragraph carrying six fragments sets badly.
 so `$\dfrac{v^2}{r}$` in a sentence. Both raise the height of the line they sit
 on, which is the cost of setting a fraction in running prose at all.
 
+### Teaching a concept
+
+A student who does not understand a practice question comes back to the
+section that covers it. That section must teach the concept on its own, in
+simple and clear language, to a reader who has not read the earlier lessons
+today. The prose says what a thing **is**, and what causes it or what it
+does, before it says how to use it in a question.
+
+A rewritten section has this shape:
+
+1. **What it is.** The first sentence or two define the concept in its own
+   terms. Every bold term is defined this way. "Field strength $E$ measures
+   how hard the field pushes on a charge. It is the force on each coulomb of
+   charge." Not "Field strength is a single number."
+2. **What causes it, or what it does.** The physical picture, in plain words.
+3. **The relationship,** with each symbol named as a quantity.
+4. **How it is used.** The steps a student follows in a question. "First find
+   the field strength from the voltage and the separation. Then find the
+   force from the field strength."
+
+Habits that break this, all cut from the lessons once and not to return:
+
+- **Describing a concept by its role in the argument** rather than by what it
+  is. "The force on any charge comes from it" is a role. Say the thing.
+- **Vague words in a definition.** "Two points doing the same thing at the
+  same time" is not a definition of wavelength. "Two neighbouring points at
+  the same stage of the cycle, crest to crest" is.
+- **A condition written as an instruction.** "Measure velocity in the
+  direction of travel. Then a positive acceleration speeds it up." Write the
+  condition: "If velocity is measured in the direction of travel, a positive
+  acceleration speeds the object up."
+- **Lesson codes as characters.** "The moving charge C2 describes", "B2's
+  equilibrium". Name the relationship or the idea itself: "the force on a
+  moving charge, $F = Bqv$". A code may appear only in a placing sentence at
+  the top of a lesson or in the summary's hand-off, where it points the
+  reader to another page.
+- **A derivation compressed into one sentence.** Three short sentences, one
+  step each, or a figure.
+- **An opener that explains before it places.** The opening paragraphs place
+  the topic and say what the lesson finds. They do not explain the physics in
+  the abstract before the sections define it.
+- **A closer in the author's shorthand.** "Gradient and area turn a sketch
+  into numbers." A closer states what the section decides in words a student
+  could repeat, and often the best closer is the steps the student will
+  follow.
+
 ### Placing content
 
 Explain how a thing fits in before explaining the thing. Each lesson should
 place itself against what came before and hand off to what comes after.
+Placing is not explaining: the opener says where the topic sits, and the
+sections teach it.
 
 The same applies within a lesson: **close a section on what it decides, not on
 its last mechanical detail.** A section that defines something has to say
-somewhere what the definition buys — which question it answers, which move it
-makes available, what it rules out — and that belongs last, in the section's
-own terms.
+somewhere what the definition is for — which question it answers, which step
+it makes possible, what it rules out — and that belongs last, in plain words
+a student could repeat.
 
 Subject-level framing belongs in that subject's introduction, not in its first
 topic.

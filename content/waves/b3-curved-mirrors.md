@@ -2,7 +2,7 @@
 
 ---
 
-B1 and B2 both worked at a boundary between two media, where a ray splits into a reflected part and a refracted part. A mirror's surface refracts nothing. It reflects every ray it meets, by the law A2 gave for a flat surface: the angle of incidence equals the angle of reflection, both measured from the normal. A flat mirror applies that law the same way at every point, so it forms one kind of image only, upright and the same size, directly behind itself. A curved mirror applies the same law, but the normal points in a different direction at every point along the curve. Rays that leave one point of an object are bent back to meet again, or appear to meet, at one point in space. This lesson finds that point, and says what kind of image stands there.
+B1 and B2 both worked at a boundary between two media, where a ray splits into a reflected part and a refracted part. A mirror refracts nothing. It reflects every ray by the law of reflection from A2: the angle of incidence equals the angle of reflection, both measured from the normal. A flat mirror forms one kind of image only, upright, the same size, and behind the mirror. A curved mirror uses the same law, but its normal points in a different direction at each point on the curve. So it can form several kinds of image, in front of the mirror or behind it, larger or smaller than the object. This lesson finds where the image forms and what kind of image it is.
 
 Two shapes of mirror do this: concave, which curves toward the object, and convex, which curves away from it. Both use the same three ideas: a focal point, the principal rays, and one equation relating object and image. B4 reuses all three for lenses.
 
@@ -10,9 +10,9 @@ Two shapes of mirror do this: concave, which curves toward the object, and conve
 
 ## Concave and convex mirrors
 
-A mirror's **principal axis** is the line through its centre, perpendicular to the mirror at that point. Every distance in this lesson is measured along it. A **concave** mirror's reflecting surface curves toward whatever stands in front of it, like the inside of a bowl. It brings parallel rays travelling in along the axis together at a single point in front of the mirror, its **focal point** $F$. The rays actually meet there, so a concave mirror is **converging**. A **convex** mirror curves the other way, like the outside of a bowl, and spreads parallel rays apart. They leave as though they had come from a point *behind* the mirror, where no ray reaches. A convex mirror is **diverging**, and its focal point is this apparent point behind it.
+A mirror's **principal axis** is the line through the centre of the mirror, perpendicular to the mirror at that point. Every distance in this lesson is measured along it. A **concave** mirror curves toward the object, like the inside of a bowl. Rays that arrive parallel to the axis reflect and meet at one point in front of the mirror. That point is the **focal point** $F$. The rays really meet there, so a concave mirror is **converging**. A **convex** mirror curves away from the object, like the outside of a bowl. Rays that arrive parallel to the axis reflect and spread apart. They leave as if they had come from one point *behind* the mirror. No ray reaches that point. A convex mirror is **diverging**, and its focal point $F$ is this point behind it.
 
-Each mirror is part of a larger sphere. The centre of that sphere is the mirror's **centre of curvature** $C$, on the same side of the mirror as $F$. The **focal length** $f$ is the distance from the mirror to $F$. It is always half the radius of curvature: $f = \dfrac{R}{2}$.
+Each mirror is part of a larger sphere. The centre of that sphere is the mirror's **centre of curvature** $C$, on the same side of the mirror as $F$. The radius of curvature $R$ is the distance from the mirror to $C$. The **focal length** $f$ is the distance from the mirror to $F$. It is always half the radius of curvature: $f = \dfrac{R}{2}$. The resource sheet does not print this relationship.
 
 ```figure
 caption: Focal point and centre of curvature
@@ -58,13 +58,13 @@ questions:
       - note: Its surface curves away from the object, and spreads reflected rays apart instead of bringing them together. They leave as though from a point behind the mirror, which no ray reaches.
 ```
 
-The rest of the lesson builds on which side of the mirror $F$ and $C$ are. That decides where an image can form, and it is the reason the mirror equation needs a sign convention.
+Which side of the mirror $F$ and $C$ are on decides where an image can form. For a concave mirror, both are in front of the mirror. For a convex mirror, both are behind it.
 
 ---
 
 ## The principal rays
 
-An image forms where the rays leaving one point of the object meet again after reflection. There is no need to trace every ray. Three rays leaving the tip of the object reflect by rules simple enough to draw without measuring an angle. Any two of them locate the image. The third is a check.
+An image forms where the rays leaving one point of the object meet again after reflection. There is no need to trace every ray. Three rays from the tip of the object follow simple rules, so they can be drawn without measuring an angle. These are the principal rays. Any two of them locate the image. The third is a check.
 
 - A ray travelling parallel to the axis reflects through $F$.
 - A ray travelling through $F$ reflects parallel to the axis.
@@ -156,7 +156,7 @@ steps:
     note: The ray through $F$ reflects parallel to the axis, and crosses the first ray at the same point. Both rays actually cross there, in front of the mirror. The image is real, inverted, and smaller than the object.
 ```
 
-A **real image** forms where reflected rays actually converge. Light really is there, so a screen held at that point catches it. A real image always forms in front of the mirror. Where the object stands decides the image's size. Beyond $C$, the image forms between $F$ and $C$, smaller than the object. At $C$ exactly, the image forms at $C$ too, the same size as the object. Between $C$ and $F$, the image forms beyond $C$, larger than the object. All three are real and inverted.
+A **real image** forms where the reflected rays really cross. Light arrives at that point, so a screen held there catches the image. A real image always forms in front of the mirror. The position of the object decides the size of the image. Beyond $C$, the image forms between $F$ and $C$, smaller than the object. At $C$ exactly, the image forms at $C$ too, the same size as the object. Between $C$ and $F$, the image forms beyond $C$, larger than the object. All three are real and inverted.
 
 ```practice
 caption: reading a ray diagram
@@ -172,13 +172,13 @@ questions:
       - note: A radius meets a spherical surface at a right angle, so the ray strikes the mirror square-on and reflects straight back the way it came.
 ```
 
-Two rays, correctly reflected, place an image exactly. The mirror equation, later in this lesson, does the same job with numbers instead of a ruler.
+To locate an image, draw two principal rays from the tip of the object and reflect each one by its rule. The tip of the image is where the two reflected rays cross.
 
 ---
 
 ## Real and virtual images
 
-An object nearer to a concave mirror than $F$ has no real image. The rays leaving it diverge too steeply for the mirror to bring back together in front of it. After reflection they still diverge, only less steeply. Extended backward, behind the mirror, those diverging rays meet at a point no light has reached. This is a **virtual image**: upright, larger than the object, and impossible to catch on a screen, because nothing is really there.
+A **virtual image** is an image at a point the reflected rays appear to come from, but do not pass through. No light arrives at that point, so a screen held there catches nothing. An object nearer to a concave mirror than $F$ forms a virtual image. The rays leaving the object spread apart too steeply for the mirror to bring them together in front of it. After reflection they still spread apart, but less steeply. Traced backward, behind the mirror, the reflected rays meet at one point. That point is the virtual image. For a concave mirror it is upright and larger than the object.
 
 ```figure
 caption: Locating the image of an object inside F
@@ -246,7 +246,7 @@ steps:
     note: The ray parallel to the axis reflects through $F$ and keeps diverging. The ray aimed at $C$ reflects straight back along itself. The solid rays never cross. Extended backward behind the mirror (dashed), both meet at the same point, upright and enlarged.
 ```
 
-Every image a convex mirror forms is this kind, whatever the object's distance. Its surface diverges the rays, so reflected rays from any object never converge in front of the mirror. Only their backward extensions meet, behind it.
+Every image a convex mirror forms is virtual, whatever the distance of the object. Its surface spreads the rays apart, so the reflected rays never meet in front of the mirror. Only their backward extensions meet, behind it.
 
 ```figure
 caption: A convex mirror's image
@@ -314,7 +314,7 @@ steps:
     note: The ray parallel to the axis reflects as though it had come from $F$, and diverges away from the mirror. The ray aimed at $C$ reflects straight back. Both diverge in front of the mirror and meet only backward, behind it, upright and smaller than the object.
 ```
 
-A convex mirror's image is always virtual, upright, and diminished, whatever the object's distance. A concave mirror reaches a virtual image only for an object inside its focal length. Whether an image is real or virtual is the first thing a ray diagram settles, and the rest follows. Real images always form in front of the mirror and are always inverted. Virtual images always form behind it and are always upright.
+A convex mirror's image is always virtual, upright, and diminished, whatever the distance of the object. A concave mirror forms a virtual image only when the object is inside its focal length. In a question, decide first whether the image is real or virtual. A real image is in front of the mirror and inverted. A virtual image is behind the mirror and upright.
 
 ```practice
 caption: real and virtual images
@@ -335,7 +335,7 @@ questions:
 
 ## The mirror equation and magnification
 
-A ray diagram places an image only as accurately as it is drawn. One equation gives the same answer as a number: $\dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}$. It relates the focal length $f$, the object distance $d_o$ and the image distance $d_i$. The same equation must serve both mirrors and both kinds of image, so fix its signs before you use it. The object distance $d_o$ is always positive. The image distance $d_i$ is positive for a real image, in front of the mirror, and negative for a virtual image, behind it. The focal length $f$ is positive for a concave mirror, whose focal point is in front of it, and negative for a convex mirror, whose focal point is behind.
+A ray diagram places an image only as accurately as it is drawn. The mirror equation gives the same answer as a number. It relates three distances, each measured along the axis from the mirror: the focal length $f$, the object distance $d_o$ from the mirror to the object, and the image distance $d_i$ from the mirror to the image. The equation is $\dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}$. One equation serves both mirrors and both kinds of image, so each distance carries a sign. The object distance $d_o$ is always positive. The image distance $d_i$ is positive for a real image, in front of the mirror, and negative for a virtual image, behind it. The focal length $f$ is positive for a concave mirror, whose focal point is in front of it, and negative for a convex mirror, whose focal point is behind it.
 
 ```figure
 caption: The mirror equation
@@ -356,7 +356,7 @@ steps:
     note: Positive, so the image is real, forming in front of the mirror.
 ```
 
-Magnification compares the image's height with the object's, and follows the same distances: $m = \dfrac{d_i}{d_o} = \dfrac{h_i}{h_o}$. Its sign always matches the sign of $d_i$, positive for a real image and negative for a virtual one. That sign says nothing about orientation on its own. Orientation follows from real or virtual, as the previous section established. A real image is always inverted. A virtual image is always upright. The sign of $m$ says only which of the two the image is. The magnitude gives the size: larger than $1$ for an enlarged image, smaller than $1$ for a diminished one.
+The magnification $m$ is the height of the image divided by the height of the object. A magnification of $2$ means the image is twice as tall as the object. The same ratio comes from the two distances: $m = \dfrac{d_i}{d_o} = \dfrac{h_i}{h_o}$. So the image height $h_i$ follows from the object height $h_o$ once the distances are known. The sign of $m$ matches the sign of $d_i$: positive for a real image and negative for a virtual one. The sign says only whether the image is real or virtual. Orientation follows from that. A real image is always inverted, and a virtual image is always upright. The magnitude of $m$ gives the size. A magnitude larger than $1$ means an enlarged image, and a magnitude smaller than $1$ means a diminished image.
 
 ```figure
 caption: A virtual image
@@ -471,8 +471,8 @@ questions:
 
 ## Summary
 
-A curved mirror's image is found by construction or by calculation. Both start from the same two points: the focal point $F$, half the radius of curvature from the mirror, and the centre of curvature $C$. Any two of the three principal rays locate the image exactly. A ray parallel to the axis reflects through $F$. A ray through $F$ reflects parallel. A ray through $C$ reflects straight back. Where those rays actually cross, the image is real: in front of the mirror, and always inverted. Where only their backward extensions meet, it is virtual: behind the mirror, and always upright. A concave mirror gives either, depending on whether the object is inside its focal length. A convex mirror gives only the virtual case, at any distance.
+A curved mirror's image is found by a ray diagram or by the mirror equation. Both start from the same two points: the focal point $F$, half the radius of curvature from the mirror, and the centre of curvature $C$. Any two of the three principal rays locate the image. A ray parallel to the axis reflects through $F$. A ray through $F$ reflects parallel to the axis. A ray through $C$ reflects straight back. Where the reflected rays really cross, the image is real: in front of the mirror, and inverted. Where only their backward extensions meet, the image is virtual: behind the mirror, and upright. A concave mirror gives a real image for an object outside its focal length, and a virtual image for an object inside it. A convex mirror gives only a virtual image, at any distance.
 
-The mirror equation, $\dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}$, and the magnification, $m = \dfrac{d_i}{d_o} = \dfrac{h_i}{h_o}$, replace the ray diagram with a substitution. Apply the sign convention first: $d_o$ always positive, $d_i$ positive for a real image and negative for a virtual one, $f$ positive for a concave mirror and negative for a convex one.
+The mirror equation, $\dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}$, and the magnification, $m = \dfrac{d_i}{d_o} = \dfrac{h_i}{h_o}$, give the same result as numbers. Apply the sign convention first: $d_o$ always positive, $d_i$ positive for a real image and negative for a virtual one, $f$ positive for a concave mirror and negative for a convex one.
 
 B4 turns from mirrors to lenses. It reuses the same equation, the same magnification, the same sign convention, and the same three principal rays. Only the device changes: a lens that refracts instead of a surface that reflects.

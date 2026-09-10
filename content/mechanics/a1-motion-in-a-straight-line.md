@@ -2,15 +2,15 @@
 
 ---
 
-A moving object is described by five quantities: the distance $d$ it covers, the time $t$ it takes, the velocity $v_i$ it starts with, the velocity $v_f$ it ends with, and the acceleration $a$ connecting the two. A question gives three of the five and asks for a fourth. The fifth is never mentioned. Find the fifth before you pick a relationship. It names the equation to use.
+This lesson describes an object that moves along one straight line. Three quantities describe the motion: the distance $d$ the object covers, the velocity $v$ it moves at, and the acceleration $a$ that changes its velocity. Four equations connect these quantities to the time $t$. The lesson finds those equations, reads the same quantities off a graph, and applies the equations to an object in free fall.
 
-This lesson keeps every motion on one line, so a single number describes distance and velocity. There is no direction to resolve and no components to split. Projectile motion adds that, and uses these same equations in two directions at once.
+Because every motion is on one line, one number gives the distance and one number gives the velocity. There is no direction to resolve and no components to split. Projectile motion, next, uses these same equations in two directions at once.
 
 ---
 
 ## Distance, velocity and acceleration
 
-Velocity is the rate distance changes: $v = \dfrac{\Delta d}{\Delta t}$, the distance covered divided by the time it takes.
+Velocity is the rate at which distance changes. It says how far an object moves in each second. The velocity $v$ is the distance $\Delta d$ covered divided by the time $\Delta t$ it takes: $v = \dfrac{\Delta d}{\Delta t}$.
 
 ```figure
 caption: Average velocity from distance and time
@@ -22,9 +22,9 @@ steps:
   - math: v = 17\ \text{m s}^{-1}
 ```
 
-Where the velocity changes, the same division gives an average over the interval, not the velocity at one instant.
+If the velocity changes during the interval, this division gives the average velocity over the interval. It does not give the velocity at one instant.
 
-Acceleration is the rate velocity changes: $a = \dfrac{\Delta v}{\Delta t}$, the change in velocity divided by the time it takes. The change in velocity is $v_f - v_i$. Here $v_i$ is the velocity at the start of the interval and $v_f$ is the velocity at its end. These are the resource sheet's symbols, and the only ones this course uses for velocity.
+Acceleration is the rate at which velocity changes. It says how much the velocity changes in each second. The acceleration $a$ is the change in velocity $\Delta v$ divided by the time $\Delta t$ it takes: $a = \dfrac{\Delta v}{\Delta t}$. The change in velocity is $v_f - v_i$. Here $v_i$ is the velocity at the start of the interval and $v_f$ is the velocity at its end. These are the resource sheet's symbols, and the only ones this course uses for velocity.
 
 ```figure
 caption: Average acceleration from a change in velocity
@@ -36,9 +36,9 @@ steps:
   - math: a = 2.0\ \text{m s}^{-2}
 ```
 
-Acceleration can be negative. Measure distance and velocity in the direction the object travels. Then a positive acceleration speeds it up and a negative one slows it down. The sign says whether the acceleration acts with the motion or against it.
+Acceleration can be negative. If distance and velocity are measured in the direction of travel, a positive acceleration speeds the object up and a negative acceleration slows it down. The sign says whether the acceleration acts with the motion or against it.
 
-The $d$ in these relationships is the straight-line separation between where the motion started and where it finished. It is not the length of the path. A jet boat that travels $120\ \text{m}$ upriver and then $40\ \text{m}$ back down has covered $160\ \text{m}$. Its displacement from the start is only $80\ \text{m}$ upriver. The two agree only when the motion never reverses.
+The distance $d$ in these relationships is the displacement. The displacement is the straight-line separation between the point where the motion started and the point where it finished. It is not the length of the path. A jet boat that travels $120\ \text{m}$ upriver and then $40\ \text{m}$ back down has covered a path of $160\ \text{m}$. Its displacement from the start is only $80\ \text{m}$ upriver. The path length and the displacement agree only when the motion never reverses.
 
 ```practice
 caption: distance, velocity and acceleration
@@ -64,13 +64,13 @@ questions:
         note: The straight-line separation from the start, in the direction of the overall motion.
 ```
 
-Every equation of motion in this standard is built from these three quantities, with a sign that shows whether the acceleration speeds the object up or slows it down.
+Velocity is distance divided by time. Acceleration is change in velocity divided by time. The sign of the acceleration says whether the object speeds up or slows down. Every equation of motion in this standard is built from these three quantities.
 
 ---
 
 ## Choosing the equation
 
-Constant acceleration connects the five quantities four different ways. The four equations hold only while the acceleration is constant. A question that uses them assumes it.
+An object with constant acceleration is described by five quantities: the initial velocity $v_i$, the final velocity $v_f$, the acceleration $a$, the distance $d$ and the time $t$. Four equations connect these five quantities. The equations hold only while the acceleration is constant. A question that uses them assumes the acceleration is constant.
 
 ```figure
 caption: The four equations of motion
@@ -132,13 +132,13 @@ questions:
       - math: d = 96\ \text{m}
 ```
 
-Every equation-of-motion question in this standard asks for the same method. Read the question for its three given quantities and its one omitted quantity. Then substitute before you calculate.
+Every equation-of-motion question in this standard uses the same method. Read the question for the three quantities it gives and the one it asks for. Find the fifth quantity, the one the question does not mention. Choose the equation without that quantity. Substitute the numbers, then calculate.
 
 ---
 
 ## Motion graphs
 
-A distance–time graph plots $d$ against $t$. Its gradient is the velocity. A flat section means the object is at rest. A straight sloped section means a constant velocity, and a steeper slope means a faster one. A curved section means the gradient is changing, so the object is accelerating.
+A distance–time graph plots the distance $d$ on the vertical axis against the time $t$ on the horizontal axis. The gradient of the graph is the change in distance divided by the change in time. That is the velocity, $v = \dfrac{\Delta d}{\Delta t}$. A flat section means the object is at rest. A straight sloped section means a constant velocity. A steeper slope means a faster velocity. A curved section means the gradient is changing, so the velocity is changing and the object is accelerating.
 
 ```figure
 caption: Two motions on the same distance–time graph
@@ -161,7 +161,7 @@ steps:
     note: The gradient of the straight section is that object's constant velocity.
 ```
 
-A velocity–time graph plots $v$ against $t$. Its gradient is the acceleration. The area between the line and the time axis is the distance covered. The area is a rectangle for constant velocity, and a triangle where the velocity rises steadily from zero.
+A velocity–time graph plots the velocity $v$ on the vertical axis against the time $t$ on the horizontal axis. The gradient of the graph is the change in velocity divided by the change in time. That is the acceleration, $a = \dfrac{\Delta v}{\Delta t}$. The area between the line and the time axis is the distance covered. For a constant velocity the area is a rectangle, velocity multiplied by time, which is $d = vt$. Where the velocity rises steadily from zero, the area is a triangle.
 
 ```figure
 caption: Reading acceleration and distance from a velocity–time graph
@@ -229,13 +229,13 @@ questions:
       - math: d = 25\ \text{m} + 40\ \text{m} = 65\ \text{m}
 ```
 
-Gradient and area turn a sketch into numbers without an equation of motion. A distance–time graph's gradient is velocity. A velocity–time graph's gradient is acceleration, and its area is distance.
+A motion graph gives the same quantities as the equations of motion. On a distance–time graph, the gradient is the velocity. On a velocity–time graph, the gradient is the acceleration and the area under the line is the distance covered. Read the values off the axes, then divide for a gradient or multiply for an area.
 
 ---
 
 ## Free fall
 
-Every object in free fall accelerates at the same constant rate, $g = 9.8\ \text{m s}^{-2}$ downward, whatever its mass. The four equations of motion apply as before, with $a = g$. For a motion that only falls, take downward as positive. Then every quantity is positive and there are no signs to manage.
+An object is in free fall when gravity is the only force on it. Every object in free fall accelerates at the same constant rate, $g = 9.8\ \text{m s}^{-2}$ downward, whatever its mass. The four equations of motion apply as before, with $a = g$. For a motion that only falls, take downward as positive. Then every quantity is positive and there are no signs to manage.
 
 ```figure
 caption: Free fall from rest
@@ -249,7 +249,7 @@ steps:
   - math: d = 11\ \text{m}
 ```
 
-An object thrown upward is in free fall the whole time it is in the air. Gravity acts on it going up as much as coming down. Only the direction of its velocity changes. Take upward as positive. Then the acceleration is a constant $-9.8\ \text{m s}^{-2}$ throughout the flight, and at the top the velocity is momentarily zero.
+An object thrown upward is in free fall the whole time it is in the air. Gravity acts on it while it rises and while it falls, so its acceleration is $9.8\ \text{m s}^{-2}$ downward the whole time. Only the direction of its velocity changes. If upward is taken as positive, the acceleration is a constant $-9.8\ \text{m s}^{-2}$ throughout the flight. At the top of the flight the velocity is momentarily zero, because the object has stopped rising and has not yet started to fall.
 
 ```figure
 caption: Maximum height, upward positive
@@ -279,7 +279,7 @@ questions:
       - math: d = 44\ \text{m}
 ```
 
-Free fall is the same four equations with $a = g = 9.8\ \text{m s}^{-2}$. Where the motion reverses direction, state a sign convention first.
+Free fall uses the same four equations with $a = g = 9.8\ \text{m s}^{-2}$. If the object only falls, take downward as positive and substitute $a = 9.8\ \text{m s}^{-2}$. If the object rises and then falls, take upward as positive and substitute $a = -9.8\ \text{m s}^{-2}$. State the sign convention before the numbers go in.
 
 ---
 
@@ -378,8 +378,8 @@ questions:
 
 Four equations connect distance, velocity and acceleration. Each omits one of the five quantities $v_i$, $v_f$, $a$, $d$ and $t$. Read a question for the three it gives and the one it asks for. The fifth quantity names the equation to use.
 
-A distance–time graph's gradient is velocity. A velocity–time graph's gradient is acceleration, and its area is the distance covered. Both turn a sketch into a number without an equation.
+On a distance–time graph, the gradient is the velocity. On a velocity–time graph, the gradient is the acceleration and the area under the line is the distance covered. Both give a value without an equation of motion.
 
 Free fall is the special case $a = g = 9.8\ \text{m s}^{-2}$, downward whether the object rises or falls. Where a flight reverses direction, state a sign convention before the numbers go in.
 
-Projectile motion, next, splits a launch velocity into a horizontal part and a vertical part. It uses these same four equations on each part separately. Nothing here changes. There is twice as much of it, one direction at a time.
+Projectile motion, next, splits a launch velocity into a horizontal part and a vertical part. It uses these same four equations on each part separately. The equations do not change. Each direction is worked on its own.

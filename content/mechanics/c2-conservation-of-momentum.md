@@ -2,15 +2,15 @@
 
 ---
 
-C1 found how one object's momentum changes under a force: $\Delta p = F\Delta t$. A collision puts two objects in contact, each pushing on the other. Each of those two forces changes one object's momentum by C1's rule. This lesson asks what the pair does together. Once that is answered, every collision and explosion problem in the standard is one calculation.
+The previous lesson, C1, found how a force changes the momentum of one object: $\Delta p = F\Delta t$. In a collision, two objects touch and each pushes on the other. Each of those two forces changes the momentum of one object. This lesson asks what happens to the momentum of the pair. The answer covers every collision and explosion problem in the standard with one calculation.
 
-Two objects meet in one of three ways. They join and move off as one. They bounce apart and keep their own velocities. Or, the same idea in reverse, they start joined and fly apart. All three are examined along a single line, and all three reduce to one equation: total momentum before equals total momentum after, provided nothing outside the pair pushes on it.
+Two objects meet in one of three ways. They join and move off as one object. They bounce apart, and each keeps its own velocity. Or they start joined and fly apart. All three cases are examined along a single line. All three use one equation: the total momentum before equals the total momentum after, provided no outside force acts on the pair.
 
 ---
 
 ## Conservation of momentum
 
-When two objects collide, each pushes on the other. The two pushes are equal and opposite at every instant of the contact. The contact lasts the same time for both objects, so C1's $\Delta p = F\Delta t$ turns equal and opposite forces into equal and opposite impulses.
+When two objects collide, each pushes on the other. The two forces are equal in size and opposite in direction at every instant of the contact. The contact lasts the same time for both objects. So the two impulses, $F\Delta t$, are also equal in size and opposite in direction. Each impulse is the change in momentum of one object.
 
 ```figure
 caption: Why the total does not change
@@ -20,20 +20,20 @@ steps:
   - math: F_{on1}\Delta t = -F_{on2}\Delta t
     note: The contact lasts the same time $\Delta t$ for both objects.
   - math: \Delta p_1 = -\Delta p_2
-    note: Each side is C1's impulse, $F\Delta t$. The two changes in momentum are equal and opposite.
+    note: Each side is an impulse, $F\Delta t$, which equals a change in momentum. The two changes in momentum are equal and opposite.
   - math: \Delta p_1 + \Delta p_2 = 0
     note: The two changes cancel. The pair's total momentum after the collision is the same as before it.
 ```
 
-Total momentum is therefore conserved. The total for the pair immediately after an interaction equals the total immediately before it, provided no outside force acts on the pair. Number the two objects 1 and 2, and mark the moment before the interaction $i$ and the moment after $f$. The law reads
+The total momentum of the pair is the sum of the two momenta, with their signs. Conservation of momentum means that this total does not change. The total immediately after the collision equals the total immediately before it, provided no outside force acts on the pair. Number the two objects 1 and 2. Mark a velocity before the collision with $i$ and a velocity after it with $f$. In symbols, the law is
 
 $m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}$
 
-C1 fixed one direction as positive for a single object. With two objects, the same direction must serve for both. Take movement to the right as positive. An object moving right has a positive velocity and a positive momentum. An object moving left has a negative velocity and a negative momentum. A momentum is a size and a direction together, and the sum that makes the total must carry the sign.
+For a single object, one direction is chosen as positive. With two objects, the same direction must be positive for both. Take movement to the right as positive. An object moving right has a positive velocity and a positive momentum. An object moving left has a negative velocity and a negative momentum. A momentum is a size and a direction together. Each momentum in the total must keep its sign.
 
 The 2025 examiner's report names the error this produces: candidates "confused momentum with impulse, and sometimes did not recognise momentum as a vector quantity." Always write the sign with a momentum.
 
-That one equation, total momentum before equals total momentum after, covers every collision and explosion below. Only the number of unknowns on each side changes.
+One equation covers every collision and explosion in this lesson: the total momentum before equals the total momentum after. Only the number of unknown velocities changes from one case to the next. In a question, write the total momentum before, write the total momentum after, set the two equal, and solve for the unknown.
 
 ```practice
 caption: conservation
@@ -70,7 +70,7 @@ questions:
 
 ## Collisions that couple
 
-A collision couples when the two objects join and move on as one: a tackle, two carriages that lock together, a dart in a board. From that moment there is one object of mass $m_1+m_2$ moving at one velocity $v_f$. So $v_{1f}$ and $v_{2f}$ are the same value, and the general equation becomes
+In a coupling collision, the two objects join and move on as one: a tackle, two carriages that lock together, a dart in a board. After the collision there is one object. Its mass is $m_1+m_2$, and it moves at one velocity $v_f$. So the two final velocities $v_{1f}$ and $v_{2f}$ are the same value, and the general equation becomes
 
 $m_1v_{1i} + m_2v_{2i} = (m_1+m_2)v_f$
 
@@ -88,9 +88,9 @@ steps:
     note: Slower than the first trolley and faster than the second. The coupled pair moves at a speed between the two.
 ```
 
-The trolleys move on together slower than the first was going and faster than the second. Some of the motion the pair had separately is gone. A coupling collision generally loses kinetic energy this way. C3 accounts for where it goes.
+The coupled trolleys move slower than the first trolley was moving, and faster than the second. The total momentum has not changed. The total kinetic energy has decreased. A coupling collision generally converts some kinetic energy into heat, sound and deformation as the objects join. The next lesson calculates how much kinetic energy is lost.
 
-Coupling leaves the fewest unknowns: one final velocity, shared by both objects.
+A coupling collision has the fewest unknowns. There is one final velocity, shared by both objects. Write the total momentum before, set it equal to $(m_1+m_2)v_f$, and solve.
 
 ```practice
 caption: coupling
@@ -137,11 +137,11 @@ questions:
 
 ## Collisions that rebound
 
-A collision rebounds when the two objects stay separate afterwards: a ball off a wall, one trolley bouncing back from another. Both final velocities can differ from each other and from before, so the general equation keeps all four velocities:
+In a rebounding collision, the two objects stay separate after they collide: a ball off a wall, one trolley bouncing back from another. Each object keeps its own final velocity. The two final velocities can differ from each other and from the initial velocities. So the general equation keeps all four velocities:
 
 $m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}$
 
-Usually three of the four are known, and rearranging finds the fourth. A rebounding object often reverses direction, and its sign must reverse with it. A final velocity that comes out negative means the object now moves opposite to the positive direction. State the direction in the answer, in words.
+Usually three of the four velocities are known. Substitute the three known values and solve for the fourth. An object that rebounds reverses its direction. Its velocity changes sign, so a rebound velocity enters the equation as a negative number. A final velocity that comes out negative means the object now moves opposite to the positive direction. State the direction in the answer, in words.
 
 ```figure
 caption: A rebounding collision
@@ -156,7 +156,7 @@ steps:
     note: Positive, so the second trolley moves off in the direction the first one was originally travelling.
 ```
 
-Rebounding adds nothing to the equation. It is the same total, split across two final velocities instead of one. The sign of each is as much the answer as its size.
+A rebounding collision uses the same equation as a coupling collision. The same total momentum is shared between two final velocities instead of one. Each answer has a sign as well as a size, and the sign gives the direction.
 
 ```practice
 caption: rebounding
@@ -198,11 +198,11 @@ questions:
 
 ## Explosions and recoil
 
-An explosion runs the idea in reverse. Two objects start joined, or moving together, and separate. The equation does not change: total momentum before equals total momentum after. The situation is a coupling collision read from the other end. Where the pair starts at rest, the total momentum before is zero, so the two objects afterwards have equal and opposite momenta:
+In an explosion, two objects start joined, or moving together, and then separate. A person steps off a boat, a shell bursts, a spring pushes two trolleys apart. The equation does not change: the total momentum before equals the total momentum after. If the pair starts at rest, the total momentum before is zero. So the total momentum after is also zero, and the two objects have equal and opposite momenta:
 
 $0 = m_1v_{1f} + m_2v_{2f}$
 
-One object is the recoil, and moves opposite to the other.
+Recoil is the motion of one object backward as the other object moves forward. The two objects move in opposite directions.
 
 ```figure
 caption: Recoil from rest
@@ -216,7 +216,7 @@ steps:
     note: Negative, so the boat moves away from the jetty as the person steps onto the jetty.
 ```
 
-An explosion is a coupling collision in reverse. One starting velocity splits into two, instead of two ending velocities joining into one. The same equation and the same sign convention apply.
+An explosion is a coupling collision in reverse. Before the explosion, the pair has one velocity. After it, each object has its own velocity. The same equation and the same sign convention apply. Write the total momentum before, often zero, set it equal to $m_1v_{1f} + m_2v_{2f}$, and solve for the unknown velocity.
 
 ```practice
 caption: explosions and recoil
@@ -353,6 +353,6 @@ questions:
 
 ## Summary
 
-Total momentum is conserved for any pair with no outside force on it. One equation, with C1's sign convention, covers it: $m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}$. Coupling collisions solve it for one shared final velocity. Rebounding collisions solve it for two separate final velocities. Explosions and recoil run the same equation from a shared starting velocity, often zero, into two.
+The total momentum of a pair of objects is conserved when no outside force acts on the pair. One equation covers every case, with one direction taken as positive for both objects: $m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}$. In a coupling collision, the two objects share one final velocity. In a rebounding collision, each object has its own final velocity. In an explosion or recoil, the pair starts with one velocity, often zero, and ends with two.
 
-A collision generally leaves the pair with less kinetic energy than it started with. C3 accounts for that, and closes the mechanics standard by testing whether a collision like these conserves energy as well as momentum.
+A collision generally leaves the pair with less kinetic energy than it started with. The next lesson, C3, calculates that loss, and tests whether a collision conserves kinetic energy as well as momentum.

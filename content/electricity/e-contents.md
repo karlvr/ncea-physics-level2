@@ -19,7 +19,7 @@ The uniform field between parallel plates, and a charge inside it.
 - force on a charge $F = Eq$, with direction from the sign of the charge
 - balancing the electric force against weight, the suspended drop
 
-**A2—Energy in the field.** What crossing the field costs or pays.
+**A2—Energy in the field.** The energy a charge gains or loses when it crosses the field.
 
 - work on a moving charge, $\Delta E_p = Eqd$, along the field
 - voltage as energy per charge, $V = \dfrac{\Delta E}{q}$
@@ -72,6 +72,6 @@ Fields pushing on currents and charges, and motion generating voltage.
 **C3—Electromagnetic induction.** The motor effect in reverse.
 
 - why moving a rod through a field separates charge
-- the induced voltage $V = BvL$, and the balance that sets it
+- the induced voltage $V = BvL$, and the balance of forces that sets its size
 - the two zero cases: no motion, and motion along the field
 - generators as context, and the geometry shared with C1
