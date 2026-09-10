@@ -84,7 +84,7 @@ steps:
     note: Still positive, so the ball is still climbing at this instant.
 ```
 
-The horizontal component of the velocity stays fixed for the whole flight. The vertical component changes at the constant rate gravity sets, in the pattern A1 described for an object thrown straight up.
+The horizontal component of the velocity stays fixed for the whole flight. The vertical component changes at the constant rate gravity sets, in the pattern A1 described for an object thrown straight up. Constant horizontal velocity combined with constant vertical acceleration traces a curve called a parabola. The motion is projectile motion, and its path is parabolic.
 
 ```practice
 caption: horizontal and vertical motion
@@ -220,6 +220,11 @@ questions:
     working:
       - note: Gravity is the only force on the projectile once it is released. It acts the whole time the projectile is in the air, and does not pause or reverse at the highest point.
       - note: The acceleration is therefore a constant $9.8\ \text{m s}^{-2}$ downward, while the projectile rises and while it falls.
+  - ask: A netball is thrown across the court, ignoring air resistance. Identify the type of motion, and state the only force acting on the ball while it is in the air, with its direction.
+    grade: achieved
+    working:
+      - note: Projectile motion, along a parabolic path.
+      - note: The only force is gravity, the ball's weight, acting vertically downward. No force acts horizontally.
   - ask: A golfer drives the ball into the air at $24.0\ \text{m s}^{-1}$, at $32.0^\circ$ above the horizontal. Show that the vertical component of the initial velocity is $12.7\ \text{m s}^{-1}$.
     grade: achieved
     from: "2023"
@@ -272,6 +277,14 @@ questions:
       - math: v_i\sin\theta = 20.0\sin(30.0^\circ) = 10.0\ \text{m s}^{-1}
         note: The flight is symmetric about its highest point, so at landing the vertical component has the same size, now directed downward.
       - note: Both components match the launch values, with the vertical one reversed. The landing velocity is $20.0\ \text{m s}^{-1}$ at $30.0^\circ$ below the horizontal, the launch velocity mirrored in the ground.
+  - ask: A cricket ball is hit into the air and lands on the ground at the height it was struck from. Ignoring air resistance, describe the forces on the ball, its acceleration, and its horizontal and vertical velocity throughout the flight, linking each to the one before.
+    grade: excellence
+    from: "2023"
+    working:
+      - note: Gravity is the only force on the ball once it leaves the bat. It is the ball's weight, constant in size and vertically downward. There is no horizontal force.
+      - note: By $F = ma$, the acceleration follows the net force. It is a constant $9.8\ \text{m s}^{-2}$ downward for the whole flight, and there is no horizontal acceleration.
+      - note: With no horizontal acceleration, the horizontal velocity stays constant from the bat to the ground.
+      - note: The vertical velocity starts upward and decreases at $9.8\ \text{m s}^{-2}$, reaches zero at the highest point, then increases downward. At the ground it has the same size as at launch, now pointing down.
 ```
 
 ---

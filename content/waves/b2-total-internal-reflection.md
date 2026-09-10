@@ -174,6 +174,12 @@ questions:
     working:
       - math: \sin\theta_c = \dfrac{n_2}{n_1} = \dfrac{1.00}{1.60} = 0.625
       - math: \theta_c = 38.7°
+  - ask: State what is meant by the critical angle for a boundary between two media.
+    grade: achieved
+    from: "2023"
+    working:
+      - note: The critical angle is the angle of incidence, for light leaving the denser medium, at which the angle of refraction is $90°$. The refracted ray then grazes along the boundary.
+      - note: At any larger angle of incidence, no refracted ray exists and the boundary reflects all of the light.
   - ask: A pane of glass has a critical angle of $41.8°$ for light travelling from the glass into air. Explain why a ray inside the glass meeting the glass-air boundary at $20°$ to the normal partly reflects and partly refracts, while a ray meeting the boundary at $50°$ reflects completely.
     grade: merit
     working:

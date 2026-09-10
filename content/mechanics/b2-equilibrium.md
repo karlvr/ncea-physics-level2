@@ -250,6 +250,12 @@ questions:
     working:
       - math: \tau = Fd = 400 \times 0.15
       - math: \tau = 60\ \text{N m}
+  - ask: Explain why a door is easier to open by pushing at its handle than by pushing with the same force close to its hinges.
+    grade: achieved
+    working:
+      - math: \tau = Fd
+        note: The turning effect of a force depends on its size and on its perpendicular distance from the pivot.
+      - note: The hinges are the pivot. The handle is further from them than a point near the hinges, so the same force produces a larger torque at the handle, and the door turns more easily.
   - ask: State the two conditions necessary for an object to be in equilibrium.
     grade: achieved
     from: "2024"
@@ -279,6 +285,18 @@ questions:
       - math: F_B \times 3.0 = 3120 \quad\Rightarrow\quad F_B = 1040\ \text{N}
       - math: F_{up} = F_{down} \quad\Rightarrow\quad F_A + F_B = 600 + 640 + 760 = 2000\ \text{N}
       - math: F_A = 2000 - 1040 = 960\ \text{N}
+  - ask: A plank rests on two supports and carries a load. The two support forces together equal the total weight on the plank, yet the plank tips. State which condition of equilibrium has failed, and explain.
+    grade: merit
+    working:
+      - note: The forces balance, so the first condition holds. The plank does not accelerate up or down.
+      - note: The torques about a point do not balance. The weight is not shared between the supports in the proportion the load's position demands, so the clockwise torque exceeds the anticlockwise torque, or the reverse.
+      - note: Equilibrium needs both conditions at once. A net torque turns the plank even though the net force is zero.
+  - ask: A beam rests on two supports, A and B, and both support forces are unknown. Explain why taking torques about support A finds the force at support B directly.
+    grade: merit
+    working:
+      - note: A beam that is not turning is not turning about any point, so torques may be taken about support A even though it is not a physical pivot.
+      - note: The force at A acts at that point, so its perpendicular distance from A is zero and its torque is zero, whatever its size. It leaves the equation.
+      - note: The only unknown torque left is the one from support B, so the torque balance gives the force at B on its own.
   - ask: A tramper slings a food-storage pole, mass $1.0\ \text{kg}$ and $0.60\ \text{m}$ long, between two ropes tied to each end, to keep food out of reach of possums and kea overnight. A $0.50\ \text{kg}$ bag hangs $0.20\ \text{m}$ from the left rope, and a $2.0\ \text{kg}$ bag hangs $0.45\ \text{m}$ from the left rope. Each rope can safely provide a maximum tension of $15\ \text{N}$. Decide whether the left rope can hold the loaded pole.
     grade: excellence
     from: "2024"

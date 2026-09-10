@@ -289,6 +289,12 @@ questions:
       - math: W = Fd\cos\theta
       - math: W = 150 \times \cos 20^\circ \times 10
       - math: W = 1400\ \text{J}
+  - ask: A tramper carries a pack along a flat track at a constant speed. Explain why the upward force from the shoulder straps does no work on the pack.
+    grade: achieved
+    working:
+      - math: W = Fd\cos\theta
+        note: Only the component of a force along the displacement does work.
+      - note: The straps' force is vertical and the pack's displacement is horizontal, so the angle between them is $90^\circ$ and $\cos 90^\circ = 0$. The force does no work, however far the tramper walks.
   - ask: A packhouse conveyor motor raises a bin of kiwifruit weighing $450\ \text{N}$ through $2.2\ \text{m}$ in $6.0\ \text{s}$. Calculate the power output of the motor.
     grade: merit
     working:
@@ -307,6 +313,20 @@ questions:
       - math: E_{p,i} = E_{k,f} + E_{\text{lost}}
       - math: 75 \times 9.8 \times 18 = \tfrac12 \times 75 \times 15^2 + E_{\text{lost}}
       - math: E_{\text{lost}} = 4800\ \text{J}
+  - ask: A ball dropped onto a hard floor bounces back to less than the height it fell from. Explain, in terms of energy, why it does not return to its original height.
+    grade: merit
+    working:
+      - note: Falling, the ball converts gravitational potential energy to kinetic energy. Rising, it converts kinetic energy back to gravitational potential energy.
+      - note: In the bounce, the ball deforms against the floor, and some of its kinetic energy is converted to heat and sound. That energy does not return to the ball.
+      - note: The ball leaves the floor with less kinetic energy than it arrived with, so $mg\Delta h$ at the top of the bounce is smaller, and the height is lower.
+  - ask: Two balls of different mass are dropped from the same height. Use energy to explain why they reach the ground at the same speed, ignoring air resistance.
+    grade: merit
+    working:
+      - math: mgh = \tfrac12mv^2
+        note: All the gravitational potential energy each ball loses becomes kinetic energy, because nothing else removes energy from it.
+      - math: v = \sqrt{2gh}
+        note: The mass cancels from both sides, so the speed depends only on the height and $g$.
+      - note: Both balls fall the same height, so both reach the ground at the same speed, whatever their masses.
   - ask: A spring-loaded launcher, spring constant $4500\ \text{N m}^{-1}$, is compressed $0.12\ \text{m}$ and used to fire a $0.30\ \text{kg}$ ball vertically. Calculate the maximum height the ball reaches above the point of release.
     grade: merit
     working:

@@ -110,7 +110,7 @@ steps:
     note: Rearranged, a force acting for a stated time produces a stated change in momentum.
 ```
 
-$F\Delta t$ is the impulse: the change in momentum a force produces by acting for a given time. The relationship works both ways. A known force and time give the change in momentum. A known change in momentum over a known time gives the force.
+$F\Delta t$ is the impulse: the change in momentum a force produces by acting for a given time. Its unit is the newton second, $\text{N s}$, which is the same unit as momentum, $\text{kg m s}^{-1}$. The relationship works both ways. A known force and time give the change in momentum. A known change in momentum over a known time gives the force.
 
 ```figure
 caption: Force from momentum change and time
@@ -239,12 +239,24 @@ questions:
     working:
       - math: p = mv \quad\Rightarrow\quad \Delta p = mv_f - mv_i
       - math: \Delta p = 0.0050 \times 0 - 0.0050 \times 60 = -0.30\ \text{kg m s}^{-1}
+  - ask: State what the term impulse means, and give its unit.
+    grade: achieved
+    from: "2023"
+    working:
+      - note: Impulse is the change in momentum a force produces by acting for a time, $\Delta p = F\Delta t$.
+      - note: Its unit is the newton second, $\text{N s}$, the same as the unit of momentum, $\text{kg m s}^{-1}$.
   - ask: A $1600\ \text{kg}$ ute travelling at $15\ \text{m s}^{-1}$ brakes to a stop in $4.0\ \text{s}$. Calculate the average braking force.
     grade: merit
     working:
       - math: \Delta p = m v_f - m v_i = 1600 \times 0 - 1600 \times 15 = -2.4\times 10^4\ \text{kg m s}^{-1}
         note: With the direction of travel positive, the ute loses all this momentum as it comes to rest.
       - math: F = \dfrac{\Delta p}{\Delta t} = \dfrac{-2.4\times 10^4}{4.0} = -6.0\times 10^3\ \text{N}
+  - ask: Explain the difference between the momentum of a ball and the impulse on it.
+    grade: merit
+    working:
+      - note: Momentum is a property of the ball at one instant, $p = mv$. It needs no event. A mass and a velocity give it directly.
+      - note: Impulse is what a force does to the ball over an interval, $F\Delta t$. It is the change in the ball's momentum between two instants, not the momentum itself.
+      - note: The two share a unit, and both are vectors, but one is a snapshot and the other is a change between two snapshots.
   - ask: A $0.024\ \text{kg}$ squash ball travelling at $28\ \text{m s}^{-1}$ rebounds off the front wall at $24\ \text{m s}^{-1}$ in the opposite direction. Calculate the change in momentum of the ball.
     grade: merit
     working:

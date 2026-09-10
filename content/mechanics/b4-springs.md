@@ -215,6 +215,15 @@ questions:
       - math: F = kx
       - math: F = 400 \times 0.030
       - math: F = 12\ \text{N}
+  - ask: State what the spring constant of a spring measures, and give its unit.
+    grade: achieved
+    working:
+      - note: The spring constant is the force needed for each metre of extension. A stiffer spring has a larger spring constant.
+      - note: Its unit is newtons per metre, $\text{N m}^{-1}$.
+  - ask: State what the area under a force–extension graph represents, up to a chosen extension.
+    grade: achieved
+    working:
+      - note: The elastic potential energy stored in the spring at that extension, $E_p = \tfrac{1}{2}kx^2$.
   - ask: A pinball machine's launch spring has a spring constant of $800\ \text{N m}^{-1}$. Calculate the force needed to compress it $0.050\ \text{m}$.
     grade: achieved
     working:
@@ -258,6 +267,15 @@ questions:
         note: The minus sign says the spring's force opposes the extension that produced it.
       - note: The spring is stretched as the door is lowered.
       - note: The spring's force therefore acts to shorten itself, pulling upward on the door and adding to the lifting force.
+  - ask: A kitchen balance holds a bag of flour at rest on three identical springs. Name the two forces acting on the flour and state how their sizes compare. Then explain why the spring constant of one spring is one third of the value calculated for the whole balance.
+    grade: merit
+    from: "2024"
+    working:
+      - note: The flour's weight acts downward, and the springs' force acts upward on the flour.
+      - note: The flour is at rest, so the net force on it is zero and the two forces are equal in size.
+      - math: 3kx = mg
+        note: The three springs share the weight equally, and each is compressed by the same $x$, so the whole balance behaves as one spring of constant $3k$.
+      - note: The constant calculated for the whole balance is $3k$. One spring supplies a third of the force at the same compression, so its constant is a third of that value.
   - ask: A market trolley's crate rests evenly on four identical springs. The total load on the springs is $200\ \text{N}$, and each compresses $0.020\ \text{m}$. Calculate the elastic potential energy stored in one spring.
     grade: excellence
     working:

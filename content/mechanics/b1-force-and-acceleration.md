@@ -305,6 +305,11 @@ questions:
     working:
       - math: F_w = mg = 10 \times 9.8
       - math: F_w = 98\ \text{N}
+  - ask: State the difference between the mass of an object and its weight, and give the unit of each.
+    grade: achieved
+    working:
+      - note: Mass is the amount of matter in the object, in kilograms. It is the same wherever the object is.
+      - note: Weight is the force gravity exerts on that mass, $F_w = mg$, in newtons. It is proportional to the mass, not the same quantity.
   - ask: Two tractors pull a stuck ute out of mud with ropes at right angles. One pulls with $900\ \text{N}$, the other with $1200\ \text{N}$. Calculate the magnitude of the resultant force.
     grade: achieved
     working:
@@ -336,6 +341,18 @@ questions:
       - math: a = \frac{F_{net}}{m} = \frac{mg}{m} = g
         note: The mass cancels, so every object has the same acceleration whatever it weighs.
       - note: Both stones accelerate at $g$ from the same height, so they land at the same time.
+  - ask: A crate is pushed across a floor at a constant velocity. State the net force on the crate, and explain what this says about the size of the push compared with the friction.
+    grade: merit
+    working:
+      - note: The velocity is constant, so the acceleration is zero. By $F = ma$ the net force is zero.
+      - note: Along the floor, only the push and friction act on the crate, in opposite directions.
+      - note: Two opposing forces sum to zero only when they are equal in size, so the push equals the friction.
+  - ask: A quad bike tows an empty trailer, then tows the same trailer fully loaded, with the same tow force each time. Use $F = ma$ to explain why the loaded trailer accelerates less.
+    grade: merit
+    working:
+      - math: F = ma \quad\Rightarrow\quad a = \dfrac{F_{net}}{m}
+        note: The same net force acts on both trailers, so the acceleration depends only on the mass.
+      - note: The loaded trailer has the larger mass, so the same force divided by a larger mass gives a smaller acceleration.
   - ask: Two people pull a dinghy out of the water with ropes at right angles. One pulls with $100\ \text{N}$ along the sand, the other with $240\ \text{N}$ up the bank. The dinghy and trailer have a combined mass of $130\ \text{kg}$. Calculate the dinghy's acceleration.
     grade: merit
     working:

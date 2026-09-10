@@ -202,6 +202,15 @@ questions:
       - note: Point the fingers to the right, along the field.
       - note: Point the thumb out of the page, along the current.
       - note: "The palm then faces up the page: the force on the wire points up the page."
+  - ask: State the direction of the magnetic field in the space between the two poles of a horseshoe magnet.
+    grade: achieved
+    working:
+      - note: From the north pole to the south pole. A magnet has a north pole and a south pole, not positive and negative ends.
+  - ask: State the two conditions a wire must meet to feel a force from a magnetic field.
+    grade: achieved
+    working:
+      - note: The wire must carry a current.
+      - note: The current must cross the field lines rather than run along them. The force is greatest at right angles to the field and zero parallel to it.
   - ask: A wire $0.20\ \text{m}$ long, crossing a magnetic field of strength $0.80\ \text{T}$ at right angles, carries a current of $6.0\ \text{A}$. A second wire, the same length and current, runs parallel to the same field instead. Calculate the force on each wire.
     grade: achieved
     working:
@@ -231,6 +240,14 @@ questions:
       - math: F = BIL \quad\Rightarrow\quad L = \dfrac{F}{BI}
       - math: L = \dfrac{1.5}{0.60 \times 5.0}
       - math: L = 0.50\ \text{m}
+  - ask: A rectangular coil in a motor has side AB at right angles to the magnetic field and side BC parallel to it. The same current flows in both sides. State the force on side BC, and use physics principles to explain why it differs from the force on side AB.
+    grade: merit
+    from: "2025"
+    working:
+      - math: F = 0\ \text{N}
+        note: The force on side BC.
+      - note: Side AB crosses the field at right angles, so it feels the full force $F = BIL$.
+      - note: Side BC runs parallel to the field, so its current does not cross the field lines. Only a current that crosses a field feels a push, so BC feels none, however large the current.
   - ask: A copper rod rests across two horizontal rails, in a magnetic field that points vertically downward. When a current is switched on, the rod rolls along the rails. Use physics principles to explain why the rod moves, and why swapping the connections to the battery would send it rolling the other way.
     grade: excellence
     from: "2023"

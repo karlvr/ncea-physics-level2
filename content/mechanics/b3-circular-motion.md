@@ -99,6 +99,11 @@ questions:
     grade: achieved
     working:
       - note: Friction, between the tyres and the road.
+  - ask: A student draws the forces on a car cornering at a constant speed. One arrow toward the centre is labelled friction, and a second arrow toward the centre is labelled centripetal force. Explain what is wrong with the diagram.
+    grade: achieved
+    working:
+      - note: Centripetal names the direction of the net force, toward the centre. It is not a force of its own.
+      - note: Friction is the real force that supplies the centripetal force here, so the diagram should carry one arrow toward the centre, labelled friction, and no second arrow.
   - ask: A poi is swung in a horizontal circle at a constant speed. Explain why the poi is accelerating even though its speed does not change.
     grade: merit
     working:
@@ -276,6 +281,15 @@ questions:
       - note: The child's direction keeps turning to follow the circle, so the velocity keeps changing even though its size, the speed, does not.
       - note: A changing velocity is an acceleration, directed toward the centre of the circle. The child is accelerating despite the constant speed.
       - note: The parent's grip supplies the force, as tension through the arms, pulling the child's hands toward the centre.
+  - ask: A rugby player runs in a circle at a constant speed on firm ground, then reaches a patch of slippery mud. Name the force that supplies the centripetal force on the player, then describe and explain the effect the mud has on the player's path.
+    grade: excellence
+    from: "2023"
+    working:
+      - note: Friction, between the player's boots and the ground, supplies the centripetal force toward the centre of the circle.
+      - note: On the mud, the maximum friction the ground can supply is smaller.
+      - math: F_c = \dfrac{mv^2}{r}
+        note: The circle at the same speed still demands this much force toward the centre. The mud cannot supply it.
+      - note: A net force smaller than the turn demands bends the path less tightly, so the player drifts toward the outside of the circle, on a path of larger radius. If the friction is lost completely, the net force is zero and the player continues in a straight line, tangent to the circle.
 ```
 
 ---

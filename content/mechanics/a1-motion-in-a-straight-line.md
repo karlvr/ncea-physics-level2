@@ -70,7 +70,7 @@ Every equation of motion in this standard is built from these three quantities, 
 
 ## Choosing the equation
 
-Constant acceleration connects the five quantities four different ways.
+Constant acceleration connects the five quantities four different ways. The four equations hold only while the acceleration is constant. A question that uses them assumes it.
 
 ```figure
 caption: The four equations of motion
@@ -299,6 +299,11 @@ questions:
         note: Acceleration is neither given nor asked for, so use the equation without it.
       - math: d = \dfrac{12.0 + 4.0}{2} \times 8.0
       - math: d = 64\ \text{m}
+  - ask: A ute's velocity–time graph is a horizontal line for $10\ \text{s}$. Describe the ute's motion during this time, and state its acceleration.
+    grade: achieved
+    working:
+      - note: A horizontal line means the velocity is not changing, so the ute moves at a constant velocity for the whole $10\ \text{s}$.
+      - note: The gradient of a velocity–time graph is the acceleration. The gradient of a horizontal line is zero, so the acceleration is zero.
   - ask: A window cleaner drops a squeegee, which leaves their hand moving at $1.0\ \text{m s}^{-1}$ downward. It falls for $2.0\ \text{s}$ before landing in the gutter below. Calculate its landing velocity and the distance it falls.
     grade: merit
     working:
@@ -336,6 +341,18 @@ questions:
       - math: d = 15\ \text{m}
         note: The displacement is the straight-line separation between where the sprint started and where it ended.
       - note: A winger chasing a loose ball rarely runs in a straight line. Swerving to beat defenders lengthens the path without changing the displacement.
+  - ask: A bowls ball is rolled along the green and slows steadily until it stops. Distance and velocity are measured in the direction the ball rolls. State whether the ball's acceleration is positive or negative, and explain what the sign means.
+    grade: merit
+    working:
+      - note: Negative.
+      - note: The ball's velocity is positive and decreasing, so the change in velocity $v_f - v_i$ is negative, and $a = \dfrac{\Delta v}{\Delta t}$ is negative with it.
+      - note: A negative acceleration acts against the direction of motion. Friction with the green slows the ball rather than speeding it up.
+  - ask: A player's sprint time and final velocity are substituted into $d = \dfrac{v_i + v_f}{2}t$ to calculate the distance run. State two assumptions the calculation makes, and explain how each could make the calculated distance differ from the distance the player actually ran.
+    grade: merit
+    from: "2023"
+    working:
+      - note: The equation assumes the acceleration is constant for the whole sprint. A player who accelerates hard at first and then eases off has a different average velocity, so the distance calculated from the two end velocities is not the distance covered.
+      - note: The equation gives a displacement, the straight-line separation between the start and the end. It assumes the player ran in a straight line. A player who swerves covers a longer path than the displacement the equation gives.
   - ask: A jet boat travelling at $14.0\ \text{m s}^{-1}$ brakes to a stop over a distance of $20.0\ \text{m}$. Calculate its deceleration. If it had continued decelerating at that same rate from its original speed instead, how long would it take to slow to an idle speed of $1.5\ \text{m s}^{-1}$?
     grade: excellence
     working:

@@ -124,7 +124,7 @@ steps:
     note: The two rays cross $12\ \text{cm}$ from the lens, on the far side, the same point the equation found.
 ```
 
-Beyond the focal length, a converging lens always forms a real image, inverted, on the far side of the lens from the object.
+Beyond the focal length, a converging lens always forms a real image, inverted, on the far side of the lens from the object. Light really arrives there, so a screen at that distance shows the image. That is what a projector does.
 
 ```practice
 caption: object beyond the focal length
@@ -494,6 +494,12 @@ questions:
     working:
       - note: Negative, so the image is virtual.
       - note: A virtual image from a single lens is always upright.
+  - ask: A candle's image is projected onto a screen by a convex lens. State the property of the image that allows it to be projected onto a screen, and explain why.
+    grade: achieved
+    from: "2024"
+    working:
+      - note: The image is real.
+      - note: The rays from each point of the candle actually converge on the far side of the lens, so light arrives at the image. A screen placed there catches it.
   - ask: A pair of glasses prescribed for short sight uses a concave lens of focal length $8.0\ \text{cm}$. Held $24\ \text{cm}$ from a page, calculate the magnification of the image formed, and describe the image.
     grade: merit
     working:
@@ -504,6 +510,14 @@ questions:
       - math: d_i = -6.0\ \text{cm}
       - math: m = \dfrac{d_i}{d_o} = \dfrac{-6.0}{24} = -0.25
       - note: Magnitude $0.25$. The image is virtual, upright, and diminished.
+  - ask: A concave lens forms an image of an object placed in front of it. Fully describe the nature of the image, and explain why a concave lens cannot form any other kind of image, whatever the object distance.
+    grade: merit
+    from: "2025"
+    working:
+      - note: Virtual, upright, and diminished.
+      - math: \dfrac{1}{d_i} = \dfrac{1}{f} - \dfrac{1}{d_o}
+        note: A concave lens has a negative focal length, so both terms on the right are negative for every object distance.
+      - note: The image distance is therefore always negative. The image is always virtual, and a virtual image is always upright and, for a diverging lens, always smaller than the object.
   - ask: A candle in front of a convex lens forms a real, inverted, diminished image on a screen. Explain how moving the candle could produce a larger image that is still able to be projected on the screen.
     grade: merit
     from: "2024"

@@ -216,6 +216,11 @@ questions:
       - math: V = BvL
       - math: V = 0.60 \times 2.5 \times 0.40
       - math: V = 0.60\ \text{V}
+  - ask: State what is meant by a conductor cutting a magnetic field.
+    grade: achieved
+    working:
+      - note: The conductor moves through the field so that its free charges are carried across the field lines by the conductor's motion.
+      - note: Each charge then feels a force, $F = Bqv$, and a voltage is induced between the conductor's ends.
   - ask: A farm irrigator's boom moves across a paddock, through the vertical component of the Earth's magnetic field. Use physics principles to explain how a voltage is induced between its two ends.
     grade: merit
     from: "2024"
@@ -236,6 +241,15 @@ questions:
       - note: $F = Bqv$ is zero whenever $v$ and $B$ are parallel, so none of the rod's charges are pushed along it.
       - math: V = 0\ \text{V}
         note: No force, so no charge separation, so no induced voltage. The $0.80\ \text{V}$ figure describes a different motion and plays no part in this one.
+  - ask: A generator's coil turns in a magnetic field. Use physics principles to explain the position side AB of the coil must be in, relative to the field, to induce the maximum voltage.
+    grade: merit
+    from: "2025"
+    working:
+      - note: Side AB must be moving at right angles to the field lines, cutting across them.
+      - math: F = Bqv
+        note: The force on the free charges in the side is greatest when their velocity crosses the field at right angles, and zero when they move along the field.
+      - math: V = BvL
+        note: The greatest force separates the most charge, so the induced voltage is greatest at that position. It falls to zero at the instant the side moves along the field lines.
   - ask: A metal rod of length $0.50\ \text{m}$ rests across two parallel rails connected by a total resistance of $0.80\ \Omega$, in a magnetic field of $0.020\ \text{T}$. The rod is pushed so that it moves at a constant $4.0\ \text{m s}^{-1}$. Calculate the force needed to keep the rod moving at this constant speed.
     grade: excellence
     working:

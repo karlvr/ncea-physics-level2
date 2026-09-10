@@ -231,6 +231,17 @@ questions:
     grade: achieved
     working:
       - note: The ray bends away from the normal. Leaving the denser medium, the wave speeds up.
+  - ask: A ray of light bends as it passes from air into water. Name the phenomenon, and state what property of the light changes at the boundary to cause the bend.
+    grade: achieved
+    working:
+      - note: Refraction.
+      - note: The speed of the light changes at the boundary. Light travels more slowly in water than in air, and the change of speed bends the ray.
+  - ask: In Snell's law, $n_1 \sin\theta_1 = n_2 \sin\theta_2$, state what $n_1$ and $n_2$ represent, and state the line from which $\theta_1$ and $\theta_2$ are measured.
+    grade: achieved
+    from: "2024"
+    working:
+      - note: The refractive indices of the two media, the one the ray is in before the boundary and the one it enters.
+      - note: Both angles are measured from the normal, the line perpendicular to the boundary at the point the ray crosses it, never from the boundary itself.
   - ask: A ray of light inside the acrylic viewing panel of an aquarium tank strikes the outer surface at $20°$ from the normal and refracts into the air at $33°$. Find the refractive index of the acrylic.
     grade: merit
     working:
@@ -255,6 +266,14 @@ questions:
       - math: n_{glass}\sin\theta_1 = n_{diamond}\sin\theta_2
       - note: The larger index on the diamond side of the equation forces $\sin\theta_2$ smaller than $\sin\theta_1$, and so the smaller angle.
       - note: The ray bends toward the normal entering the diamond.
+  - ask: Light passes from air into a diamond. State what happens to the frequency of the light, and explain why the wavelength changes even though the frequency does not.
+    grade: merit
+    from: "2023"
+    working:
+      - note: The frequency does not change. The source sets it, and the boundary cannot alter it.
+      - note: The light slows down in the diamond, because diamond's refractive index is larger than air's.
+      - math: v = f\lambda
+        note: With $f$ fixed and $v$ smaller, the wavelength must be shorter in the diamond.
   - ask: A swimmer's underwater torch shines up towards the surface of a lake at $32°$ from the normal. The speed of light in the lake water is $2.26 \times 10^8\ \text{m s}^{-1}$ and in air is $3.00 \times 10^8\ \text{m s}^{-1}$. Calculate the angle at which the beam leaves the water.
     grade: excellence
     from: "2024"

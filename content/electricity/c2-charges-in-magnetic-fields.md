@@ -276,6 +276,12 @@ questions:
       - math: F = Bqv
       - math: F = 0.40 \times 1.60\times10^{-19} \times 2.5\times10^6
       - math: F = 1.6\times10^{-13}\ \text{N}
+  - ask: An electron and a proton move at the same speed through the same magnetic field, both at right angles to it. Compare the size of the force on each, and state how the directions of the two forces compare.
+    grade: achieved
+    working:
+      - math: F = Bqv
+        note: The electron and the proton carry charges of the same size, $1.60\times10^{-19}\ \text{C}$, so the force has the same size on each.
+      - note: The charges have opposite signs, so the forces point in opposite directions.
   - ask: The diagram shows the velocity of a negatively charged particle and the magnetic field it crosses, viewed from above. State the direction of the force on the particle.
     graph:
       domain: [-0.5, 3.5]
@@ -315,6 +321,12 @@ questions:
       - note: The magnetic force on a moving charge, $F = Bqv$, is always perpendicular to the charge's own velocity, from the right-hand rule.
       - note: A force perpendicular to a velocity cannot add to it or take from it along its own direction, so it can only change the charge's direction.
       - note: With no force acting along the direction of travel, the charge's speed stays the same throughout its path.
+  - ask: Explain why a charged particle moving at right angles through a uniform magnetic field follows a circular path.
+    grade: merit
+    working:
+      - note: The magnetic force on the particle, $F = Bqv$, is always perpendicular to its velocity, from the right-hand rule. It turns the velocity without changing the speed.
+      - note: The field is uniform and the speed is constant, so the force keeps the same size throughout, and always points toward one centre.
+      - note: A force of constant size that always points toward a centre is a centripetal force, and the path it produces is a circle.
   - ask: Two charged particles enter the same magnetic field at right angles, with the same speed and the same mass, but particle X carries twice the charge of particle Y. Use $r = \dfrac{mv}{Bq}$ to explain which particle follows the tighter circular path.
     grade: merit
     working:

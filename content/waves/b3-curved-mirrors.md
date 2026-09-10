@@ -156,7 +156,7 @@ steps:
     note: The ray through $F$ reflects parallel to the axis, and crosses the first ray at the same point. Both rays actually cross there, in front of the mirror. The image is real, inverted, and smaller than the object.
 ```
 
-A **real image** forms where reflected rays actually converge. Light really is there, so a screen held at that point catches it. A real image always forms in front of the mirror.
+A **real image** forms where reflected rays actually converge. Light really is there, so a screen held at that point catches it. A real image always forms in front of the mirror. Where the object stands decides the image's size. Beyond $C$, the image forms between $F$ and $C$, smaller than the object. At $C$ exactly, the image forms at $C$ too, the same size as the object. Between $C$ and $F$, the image forms beyond $C$, larger than the object. All three are real and inverted.
 
 ```practice
 caption: reading a ray diagram
@@ -402,6 +402,18 @@ questions:
     working:
       - math: R = 2f = 2 \times 18
       - math: R = 36\ \text{cm}
+  - ask: State what is meant by a real image, and explain why a real image can be shown on a screen while a virtual image cannot.
+    grade: achieved
+    from: "2023"
+    working:
+      - note: A real image forms where the reflected rays actually cross, in front of the mirror.
+      - note: Light really arrives at that point, so a screen held there catches it. A virtual image is where the rays only appear to come from, behind the mirror, and no light reaches it.
+  - ask: An object stands exactly at the centre of curvature of a concave mirror. State the three properties of its image, and where it forms.
+    grade: achieved
+    from: "2024"
+    working:
+      - note: Real, inverted, and the same size as the object.
+      - note: The image forms at the centre of curvature too, the same distance from the mirror as the object.
   - ask: An object $4.0\ \text{cm}$ tall stands $20\ \text{cm}$ from a concave mirror. Its image forms $40\ \text{cm}$ from the mirror. Calculate the magnification and the height of the image.
     grade: achieved
     working:

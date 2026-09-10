@@ -213,6 +213,17 @@ questions:
     working:
       - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R}
       - math: I = \dfrac{24\ \text{V}}{20\ \text{Ω}} = 1.2\ \text{A}
+  - ask: State what is meant by a current of $2.0\ \text{A}$ in a wire.
+    grade: achieved
+    working:
+      - math: I = \dfrac{q}{t}
+        note: Current is the rate charge flows past a point.
+      - note: A charge of $2.0\ \text{C}$ passes each point in the wire every second.
+  - ask: State what the resistance of a component measures, and give its unit.
+    grade: achieved
+    working:
+      - note: Resistance is the component's opposition to current. For a fixed voltage across it, a component with more resistance carries less current, by $V = IR$.
+      - note: Its unit is the ohm, $\text{Ω}$.
   - ask: A security floodlight has a resistance of $115\ \text{Ω}$, connected to the $230\ \text{V}$ mains. Calculate the charge that flows through it in $4.0$ minutes.
     grade: merit
     working:
@@ -245,6 +256,12 @@ questions:
         note: The battery's voltage stays fixed, so current and resistance move in opposite directions.
       - note: The new lamp has a lower resistance than the old one, and the voltage across it is still set by the battery.
       - note: The current in the circuit increases.
+  - ask: A student measures the current on each side of a lamp in a single series loop and expects the second reading to be smaller, because the lamp has used some of the current. Explain why the two readings are the same.
+    grade: merit
+    working:
+      - note: A series loop has one path, so every charge that reaches the lamp passes through it and continues. No charge leaves the loop at the lamp.
+      - note: The lamp converts the energy the charge carries into heat and light. It does not convert the charge itself, so the same number of coulombs passes each point every second.
+      - note: Current is charge per second, so it is the same on both sides of the lamp. The lamp lowers the energy per charge, which is the voltage across it, not the current.
   - ask: A camper van's water pump motor has a resistance of $6.0\ \text{Ω}$, connected to the $12\ \text{V}$ battery, and runs for $5.0$ minutes. Calculate the energy transferred to the pump.
     grade: excellence
     working:

@@ -182,6 +182,15 @@ questions:
     working:
       - note: The same frequency, and so the same wavelength.
       - note: A constant phase relationship, in phase or with a fixed phase difference.
+  - ask: People standing around the corner of a building can hear a band playing on the far side, though they cannot see it. Name the wave phenomenon responsible, and state the condition on the wavelength that makes it noticeable.
+    grade: achieved
+    working:
+      - note: Diffraction. The sound spreads around the edge of the building into the region a straight line would leave in shadow.
+      - note: Diffraction is noticeable when the wavelength is about the size of the obstacle or gap, or larger. Sound's wavelength is about the size of a building's corner, and light's is far smaller.
+  - ask: State what is meant by the path difference at a point in a two-source interference pattern.
+    grade: achieved
+    working:
+      - note: The path difference is how much further the wave from one source travels to reach that point than the wave from the other source, $d_2 - d_1$.
   - ask: A marina entrance is $25\ \text{m}$ wide. State whether an ocean swell of wavelength $30\ \text{m}$ or a wind chop of wavelength $2.0\ \text{m}$ diffracts more strongly as it enters, and why.
     grade: achieved
     working:

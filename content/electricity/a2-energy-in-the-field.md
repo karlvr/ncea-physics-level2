@@ -180,12 +180,26 @@ questions:
     working:
       - math: V = \dfrac{\Delta E}{q}
       - math: V = \dfrac{5.0\times10^{-4}}{2.0\times10^{-6}} = 250\ \text{V}
+  - ask: State what a voltage of $12\ \text{V}$ across a pair of plates means, in terms of energy and charge.
+    grade: achieved
+    working:
+      - math: V = \dfrac{\Delta E}{q}
+        note: Voltage is energy transferred per unit charge.
+      - note: Each coulomb of charge that crosses the plates gains or loses $12\ \text{J}$ of energy.
   - ask: An electron is pushed from the positive plate toward the negative plate. Explain whether its electric potential energy increases or decreases as it moves.
     grade: merit
     working:
       - note: The force on a negative charge acts opposite to the field, from the negative plate toward the positive plate.
       - note: Pushing the electron toward the negative plate moves it against that force.
       - note: Work must be done on it from outside, so its electric potential energy increases.
+  - ask: One electron moves from the negative plate to the positive plate, along the field lines. A second electron moves the same distance parallel to the plates, across the field lines, staying the same distance from each plate. Compare the change in electric potential energy of the two electrons, and explain the difference.
+    grade: merit
+    from: "2023"
+    working:
+      - math: \Delta E_p = Eqd
+        note: The distance $d$ is measured along the field, not along the path.
+      - note: The first electron moves along the field, so $d$ is the full plate separation. The force on it acts along its motion, so work is done and its electric potential energy changes.
+      - note: The second electron moves across the field lines, so its distance along the field is zero. The force on it is perpendicular to its motion, so no work is done and its electric potential energy does not change, however far it travels sideways.
   - ask: An electron gun accelerates an electron from rest through a voltage of $2.4\ \text{kV}$. Calculate the electron's speed when it reaches the positive plate.
     grade: merit
     working:

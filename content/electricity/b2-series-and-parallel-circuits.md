@@ -193,6 +193,28 @@ questions:
       - math: \dfrac{1}{R_T} = \dfrac{1}{R_1} + \dfrac{1}{R_2}
       - math: \dfrac{1}{R_2} = \dfrac{1}{4.0} - \dfrac{1}{6.0} = \dfrac{3}{12} - \dfrac{2}{12} = \dfrac{1}{12}
       - math: R_2 = 12\ \Omega
+  - ask: Two resistors are wired in series across a supply. Explain why the voltages across the two resistors add up to the supply voltage.
+    grade: merit
+    working:
+      - math: V = \dfrac{\Delta E}{q}
+        note: Voltage is energy per charge.
+      - note: Each charge gains a fixed energy passing through the source, and gives up part of it at each resistor in turn.
+      - note: By the time a charge returns to the source it has given up all the energy the source gave it, so the energy given up at the two resistors adds to the energy gained at the source. The voltages add to the supply voltage.
+  - ask: A second resistor is wired in parallel with a first one, across the same supply. Explain why the total resistance of the pair is less than the resistance of the first resistor alone.
+    grade: merit
+    working:
+      - note: Both resistors connect across the same two points, so the first still has the full supply voltage across it and still carries the same current as before.
+      - note: The second resistor opens another path for current at the same voltage, so the total current drawn from the supply increases.
+      - math: R_T = \dfrac{V}{I_T}
+        note: The same voltage now drives a larger total current, so the total resistance is smaller than the first resistor alone.
+  - ask: Two branches are wired in parallel. One branch has a single lamp, the other has two identical lamps in series. The single lamp carries $1.4\ \text{A}$. Explain why the current in the other branch is $0.70\ \text{A}$.
+    grade: merit
+    from: "2024"
+    working:
+      - note: Both branches connect across the same two points, so both have the same voltage across them.
+      - note: Two identical lamps in series have twice the resistance of one lamp, so that branch has double the resistance of the single-lamp branch.
+      - math: I = \dfrac{V}{R}
+        note: At the same voltage, double the resistance gives half the current. The branch carries half of $1.4\ \text{A}$.
   - ask: A circuit has a $5.0\ \Omega$ resistor in series with a parallel pair of $4.0\ \Omega$ and $12\ \Omega$ resistors, across a $24\ \text{V}$ supply. Calculate the total current the supply delivers, and the voltage across the parallel section.
     grade: merit
     working:

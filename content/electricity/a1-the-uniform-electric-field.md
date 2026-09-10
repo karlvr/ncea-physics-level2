@@ -146,6 +146,8 @@ steps:
 
 The direction depends on the sign of the charge, not on the field alone. A positive charge feels a force in the direction of the field, from the positive plate toward the negative one. A negative charge feels the reverse: a force toward the positive plate, against the field. An object with no charge feels no force, however strong the field. $F = Eq$ with $q = 0$ is zero. The 2025 report's Not Achieved list includes candidates who *stated that an object with no charge experienced an electrostatic force when in a uniform electric field*.
 
+A charge that enters the field from the side, moving parallel to the plates, keeps that sideways motion, because the force acts only across the gap. Across the gap the constant force gives a constant acceleration, as gravity does for a projectile in mechanics. The charge curves toward one plate along a parabola. A positive charge curves toward the negative plate, and a negative charge toward the positive plate.
+
 Field strength and force on a charge answer two separate questions: what the field is, and what it does to a charge inside it. A problem that gives only a voltage and a charge asks both in sequence.
 
 ```practice
@@ -275,6 +277,11 @@ questions:
     working:
       - math: E = \dfrac{V}{d} = \dfrac{50}{0.25}
       - math: E = 200\ \text{V m}^{-1}
+  - ask: State what the direction of a field line shows, and what the even spacing of the field lines between two parallel plates shows.
+    grade: achieved
+    working:
+      - note: The direction of a field line is the direction of the force a positive charge would feel there, from the positive plate toward the negative plate.
+      - note: Even spacing shows the field has the same strength at every point between the plates. The field is uniform.
   - ask: A charge of $-3.2 \times 10^{-19}\ \text{C}$ sits in a field of strength $2.0 \times 10^5\ \text{V m}^{-1}$, pointing from left to right. Calculate the size of the force on the charge, and state its direction.
     grade: achieved
     working:
@@ -324,6 +331,21 @@ questions:
       - note: The field points from the positive upper plate to the negative lower plate, so downward.
       - note: The charge on the drop is negative, so the electric force on it points opposite the field, upward.
       - note: With the two forces equal in size and opposite in direction, the net force is zero and the drop stays stationary.
+  - ask: An electron moves between two parallel plates. Explain why the size of the electric force on it is the same at every point between the plates.
+    grade: merit
+    from: "2023"
+    working:
+      - note: The field between the plates is uniform. It has the same strength $E$ at every point between them.
+      - math: F = Eq
+        note: The force on the electron depends only on the field strength and the electron's charge, and neither changes as it moves.
+      - note: The force is therefore constant in size, and in direction, wherever the electron is between the plates.
+  - ask: An electron enters the field between two horizontal plates from the side, moving parallel to the plates. The upper plate is positive. Use physics principles to describe the path the electron follows inside the field, referring to the force on it and the force's direction.
+    grade: merit
+    from: "2024"
+    working:
+      - note: The field points downward, from the positive upper plate to the negative lower plate. The electron is negative, so the electric force on it points upward, toward the positive plate.
+      - note: The field is uniform, so the force is constant, and the electron's acceleration toward the upper plate is constant too.
+      - note: Nothing acts on the electron along the plates, so its sideways velocity does not change. A constant sideways velocity with a constant acceleration across the gap is projectile motion, and the electron curves upward along a parabola.
   - ask: In one experiment, an oil drop of mass $1.96 \times 10^{-15}\ \text{kg}$ is held stationary between two plates $1.60 \times 10^{-2}\ \text{m}$ apart, connected to a $640\ \text{V}$ supply. Calculate the number of excess electrons on the oil drop, to the nearest whole number.
     grade: excellence
     from: "2024"

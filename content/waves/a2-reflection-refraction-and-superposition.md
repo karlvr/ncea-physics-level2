@@ -412,6 +412,17 @@ questions:
     grade: achieved
     working:
       - note: Inverted. A fixed end cannot move, so the reflected pulse is forced onto the opposite side of the rope.
+  - ask: Water waves travel along a tank from its deep end to its shallow end, and their wavelength shortens as they go. Name the phenomenon responsible.
+    grade: achieved
+    from: "2024"
+    working:
+      - note: Refraction. The waves change speed as the depth changes.
+  - ask: A Wi-Fi signal slows down as it passes from air into a wall. Describe how its frequency changes as it crosses the boundary, and why.
+    grade: achieved
+    from: "2025"
+    working:
+      - note: The frequency does not change.
+      - note: The source sets the frequency, and the wall changes only the speed. With $v = f\lambda$ and $f$ fixed, the wavelength shortens instead.
   - ask: Two pulses of height $3.0\ \text{cm}$ and $4.0\ \text{cm}$ travel toward each other along the same side of a rope. Calculate the rope's displacement at the instant they completely overlap.
     grade: achieved
     working:
@@ -447,6 +458,15 @@ questions:
       - note: The leading pulse reflects off the fixed end inverted. The end forces it onto the opposite side of the rope.
       - note: The inverted reflection and the upright second pulse now travel toward each other on opposite sides of the rope.
       - note: Where they overlap, the two equal and opposite displacements add to zero. This is destructive superposition. The rope momentarily flattens, and each pulse continues afterward unchanged.
+  - ask: Water waves move from deep water into shallow water, where they travel more slowly. Describe and explain what happens to the velocity, frequency, wavelength and amplitude of the waves, linking each change to its cause.
+    grade: excellence
+    from: "2024"
+    working:
+      - note: The velocity decreases. Shallow water carries the wave more slowly than deep water, and that change of speed is refraction.
+      - note: The frequency does not change. The source sets how often the water rises and falls, and the depth of water the wave moves through cannot alter that rate.
+      - math: v = f\lambda
+        note: With $f$ fixed and $v$ smaller, the wavelength must shorten to match. The crests bunch closer together in the shallows.
+      - note: The amplitude increases. The wave carries the same energy but travels more slowly, so the water piles higher as the wave enters the shallows.
 ```
 
 ---

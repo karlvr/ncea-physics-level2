@@ -233,6 +233,12 @@ questions:
       - math: \Delta E = 5.4 \times 10^4\ \text{J} \qquad t = 15\ \text{min} = 900\ \text{s}
         note: The time is given in minutes. Power is the energy converted each second.
       - math: P = \dfrac{\Delta E}{t} = \dfrac{5.4 \times 10^4}{900} = 60\ \text{W}
+  - ask: Explain why the brightness of two lamps is compared by their power, and not by the current in each alone.
+    grade: achieved
+    working:
+      - math: P = IV
+        note: Brightness is the rate a lamp converts electrical energy to light, which is its power.
+      - note: Power depends on the voltage across the lamp as well as the current through it. A lamp with the larger current is not the brighter one unless its voltage is known too.
   - ask: A $15\ \Omega$ resistor is connected in series with a lamp of resistance $10\ \Omega$, across a $25\ \text{V}$ supply. Calculate the power converted in the lamp.
     grade: merit
     working:
@@ -253,6 +259,15 @@ questions:
       - math: I = 0
         note: No closed path means no current everywhere in the circuit, in every branch at once.
       - note: Both lamps go out.
+  - ask: An air fryer's heating element is represented by a rheostat connected directly across the $240\ \text{V}$ mains. Use physics principles to explain what adjustment to the rheostat's resistance would increase the power output of the element.
+    grade: merit
+    from: "2025"
+    working:
+      - note: The supply voltage is fixed at $240\ \text{V}$, and the rheostat is connected directly across it, so the voltage across the rheostat stays at $240\ \text{V}$ whatever its resistance.
+      - math: V = IR \quad\Rightarrow\quad I = \dfrac{V}{R}
+        note: Decreasing the rheostat's resistance increases the current through it at the fixed voltage.
+      - math: P = IV
+        note: A larger current at the same voltage means a larger power output. Decrease the resistance.
   - ask: A $12\ \Omega$ resistor and a $6.0\ \Omega$ resistor are connected in parallel with each other. This parallel pair is connected in series with a $5.0\ \Omega$ resistor and an $18\ \text{V}$ supply. Calculate the energy converted to heat by the $5.0\ \Omega$ resistor in $3.0$ minutes.
     grade: excellence
     from: "2023"

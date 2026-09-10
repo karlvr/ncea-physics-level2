@@ -280,6 +280,12 @@ questions:
       - math: 0 = 55(1.6) + 40v_{kayak}
       - math: v_{kayak} = -2.2\ \text{m s}^{-1}
         note: Negative, so the kayak moves away from the jetty as the canoeist steps off.
+  - ask: Two players collide and hold onto each other. State the physical quantity that is assumed to be conserved during the collision, and the condition under which it is conserved.
+    grade: achieved
+    from: "2023"
+    working:
+      - note: The total momentum of the two players.
+      - note: It is conserved provided no outside force acts on the pair during the collision, so that the only forces are the two players pushing on each other.
   - ask: Explain why using momentum to study a collision is more useful than using kinetic energy.
     grade: merit
     from: "2025"
@@ -287,6 +293,13 @@ questions:
       - note: Momentum is conserved for the pair whenever no outside force acts, whatever happens during the collision itself.
       - note: Kinetic energy is often converted to heat, sound, or deformation as the objects collide, so it is not conserved the same way.
       - note: Momentum therefore gives a relationship that holds for every collision, so it is the more useful quantity.
+  - ask: Two ice skaters of different mass stand together at rest, then push off each other. Use conservation of momentum to explain why they move off in opposite directions, and why the lighter skater moves faster.
+    grade: merit
+    working:
+      - math: 0 = m_1v_{1f} + m_2v_{2f}
+        note: The pair starts at rest, so the total momentum before the push is zero, and the total after must be zero too.
+      - note: Two momenta add to zero only if they are equal in size and opposite in sign, so the skaters move in opposite directions.
+      - note: The two momenta have the same size. The lighter skater carries that momentum in a smaller mass, so their velocity is larger.
   - ask: A $400\ \text{kg}$ dodgem car moving at $2.0\ \text{m s}^{-1}$ collides with a stationary $500\ \text{kg}$ dodgem car and bounces back at $0.50\ \text{m s}^{-1}$. Calculate the velocity of the $500\ \text{kg}$ dodgem car after the collision.
     grade: merit
     working:

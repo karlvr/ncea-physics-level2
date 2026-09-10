@@ -290,6 +290,17 @@ questions:
     grade: achieved
     working:
       - note: The string moves perpendicular to the direction the wave travels along its length, so the wave is transverse.
+  - ask: State what the amplitude of a wave measures, and what its wavelength measures.
+    grade: achieved
+    working:
+      - note: The amplitude is the greatest displacement of the medium from its rest position.
+      - note: The wavelength is the distance between two points doing the same thing at the same time, such as crest to crest. It is one full repeat of the wave's shape.
+  - ask: A Wi-Fi signal is an electromagnetic wave. State whether it is transverse or longitudinal, and state what oscillates as it travels.
+    grade: achieved
+    from: "2025"
+    working:
+      - note: Transverse. Every electromagnetic wave is transverse.
+      - note: Electric and magnetic fields oscillate, perpendicular to the direction the wave travels. No particles of a medium move.
   - ask: A wave has a period of $0.050\ \text{s}$. Calculate its frequency.
     grade: achieved
     working:
