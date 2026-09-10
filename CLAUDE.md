@@ -66,6 +66,18 @@ everywhere, not just where he touched.
 8. **Fewer words, plainer verbs.** A figurative verb gives way to the plain
    one. Vocabulary a lesson uses consistently as a teaching device is
    established terminology, not a flourish, and stays.
+9. **A symbol does not speak.** A sign, a quantity or a relationship "tells
+   you" or "shows"; it does not "say", "decide" or "fix". "The sign of the
+   acceleration tells you whether it acts with the motion." Where the
+   sentence is about dependence, say so: "The size of the image depends on
+   the position of the object." A report, a law, an answer or the resource
+   sheet still "says", because it is a text. The voice is "you", never "we".
+10. **A bare "sign" is ambiguous.** A shop sign and an advisory sign both
+   appear in the practice questions. Where a lesson first uses sign as a
+   physics word, write it as "the sign, positive or negative", or define it:
+   "The sign of a quantity is whether it is positive or negative." "Sign
+   convention", "minus sign" and "the sign of the charge" are clear as they
+   are.
 
 **Physics in prose is written as notation**, inline: `$F = ma$`, not "force
 equals mass times acceleration". It sets in the same serif as the figures, so a
