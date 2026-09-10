@@ -90,6 +90,27 @@ steps:
 
 The coupled trolleys move slower than the first trolley was moving, and faster than the second. The total momentum has not changed. The total kinetic energy has decreased. A coupling collision generally converts some kinetic energy into heat, sound and deformation as the objects join. The next lesson calculates how much kinetic energy is lost.
 
+When both objects move the same way, the coupled pair moves that way too. When the two objects move toward each other, the direction of the pair is part of the answer.
+
+```figure
+caption: A head-on coupling collision
+steps:
+  - math: m_1 = 400\ \text{kg} \qquad v_{1i} = 3.0\ \text{m s}^{-1}
+    note: A trolley moving to the right along a packhouse aisle. Right is positive.
+  - math: m_2 = 600\ \text{kg} \qquad v_{2i} = -1.5\ \text{m s}^{-1}
+    note: A heavier trolley moving to the left, toward the first. Left is negative.
+  - math: 400(3.0) + 600(-1.5) = (400+600)v_f
+    note: Each momentum keeps its sign in the total.
+  - math: 1200 - 900 = 1000v_f
+    note: The two momenta partly cancel. The total is positive, so the pair moves to the right.
+  - math: v_f = 0.30\ \text{m s}^{-1}\ \text{to the right}
+    note: The lighter trolley had the larger momentum, so the pair moves in its direction. The heavier trolley reverses.
+```
+
+The coupled pair moves in the direction of the larger initial momentum. The direction depends on momentum, not on mass alone and not on speed alone. The heavier trolley reverses here because its momentum, $900\ \text{kg m s}^{-1}$, is smaller than the lighter trolley's $1200\ \text{kg m s}^{-1}$. If the two momenta are equal in size and opposite in direction, the total is zero, and the coupled pair stops.
+
+The equation gives the direction. Write each initial momentum with its sign, add the two, and divide by the combined mass. A positive $v_f$ means the pair moves in the positive direction. A negative $v_f$ means the pair moves the opposite way. State the direction in the answer, in words.
+
 A coupling collision has the fewest unknowns. There is one final velocity, shared by both objects. Write the total momentum before, set it equal to $(m_1+m_2)v_f$, and solve.
 
 ```practice
@@ -131,6 +152,41 @@ questions:
         note: The final combined momentum is known, so rearrange the equation for the unknown initial velocity.
       - math: 40v = 160
       - math: v = 4.0\ \text{m s}^{-1}
+  - ask: A $50\ \text{kg}$ trolley moving at $2.0\ \text{m s}^{-1}$ to the right collides head-on with a $30\ \text{kg}$ trolley moving at $4.0\ \text{m s}^{-1}$ to the left, and the two couple together. Calculate their common velocity after the collision, stating its direction.
+    grade: merit
+    working:
+      - math: m_1v_{1i} + m_2v_{2i} = (m_1+m_2)v_f
+      - math: 50(2.0) + 30(-4.0) = (50+30)v_f
+        note: Right is positive, so the trolley moving left enters as a negative velocity.
+      - math: 100 - 120 = 80v_f
+      - math: v_f = -0.25\ \text{m s}^{-1}
+      - math: v_f = 0.25\ \text{m s}^{-1}\ \text{to the left}
+        note: Negative, so the pair moves to the left. The lighter trolley had the larger momentum.
+  - ask: A $1200\ \text{kg}$ car travelling east at $5.0\ \text{m s}^{-1}$ collides head-on with a $1800\ \text{kg}$ car travelling west at $4.0\ \text{m s}^{-1}$, and the two lock together. Calculate their common velocity immediately after the collision, stating its direction.
+    grade: merit
+    working:
+      - math: m_1v_{1i} + m_2v_{2i} = (m_1+m_2)v_f
+      - math: 1200(5.0) + 1800(-4.0) = (1200+1800)v_f
+        note: East is positive, so the car travelling west enters as a negative velocity.
+      - math: 6000 - 7200 = 3000v_f
+      - math: v_f = -0.40\ \text{m s}^{-1}
+      - math: v_f = 0.40\ \text{m s}^{-1}\ \text{west}
+        note: Negative, so the pair moves west. The heavier car had the larger momentum.
+  - ask: A $2.0\ \text{kg}$ trolley moving at $3.0\ \text{m s}^{-1}$ collides head-on with a $4.0\ \text{kg}$ trolley moving at $1.0\ \text{m s}^{-1}$ the opposite way, and the two couple together. Without calculating the final velocity, state the direction the coupled pair moves, and explain why.
+    grade: merit
+    working:
+      - note: The total momentum of the pair is conserved, and each momentum carries its sign. The pair moves in the direction of the total momentum before the collision.
+      - math: p_1 = 2.0(3.0) = 6.0\ \text{kg m s}^{-1} \qquad p_2 = 4.0(-1.0) = -4.0\ \text{kg m s}^{-1}
+        note: The lighter trolley's momentum is larger in size, so the total is positive.
+      - note: The pair moves in the direction the $2.0\ \text{kg}$ trolley was moving. The heavier trolley had the smaller momentum, so it reverses.
+  - ask: A $60\ \text{kg}$ player running at $2.0\ \text{m s}^{-1}$ collides head-on with a $40\ \text{kg}$ player running at $3.0\ \text{m s}^{-1}$ the opposite way, and the two hold onto each other. Calculate their velocity immediately after the collision, and explain the result.
+    grade: merit
+    working:
+      - math: m_1v_{1i} + m_2v_{2i} = (m_1+m_2)v_f
+      - math: 60(2.0) + 40(-3.0) = (60+40)v_f
+      - math: 120 - 120 = 100v_f
+      - math: v_f = 0
+        note: The two momenta are equal in size and opposite in direction, so the total momentum is zero. The pair stops at the point of collision.
 ```
 
 ---
@@ -353,6 +409,6 @@ questions:
 
 ## Summary
 
-The total momentum of a pair of objects is conserved when no outside force acts on the pair. One equation covers every case, with one direction taken as positive for both objects: $m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}$. In a coupling collision, the two objects share one final velocity. In a rebounding collision, each object has its own final velocity. In an explosion or recoil, the pair starts with one velocity, often zero, and ends with two.
+The total momentum of a pair of objects is conserved when no outside force acts on the pair. One equation covers every case, with one direction taken as positive for both objects: $m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}$. In a coupling collision, the two objects share one final velocity, in the direction of the larger initial momentum. In a rebounding collision, each object has its own final velocity. In an explosion or recoil, the pair starts with one velocity, often zero, and ends with two.
 
 A collision generally leaves the pair with less kinetic energy than it started with. The next lesson, C3, calculates that loss, and tests whether a collision conserves kinetic energy as well as momentum.
