@@ -4,7 +4,7 @@
 
 The previous lesson, C2, conserved momentum through every collision. It also named a quantity that a collision does not generally conserve: kinetic energy. This lesson calculates kinetic energy, and the other forms energy takes as an object moves, rises, falls, or compresses a spring: work, potential energy, and power. It closes the standard, and a question may combine it with any earlier topic: motion, forces, springs, and momentum. Energy gives a second way to describe a system, alongside momentum, and the exam expects both.
 
-All of these quantities start from one idea. A force does work when it moves an object through a distance, and the work done is the energy given to the object. Kinetic energy and potential energy say where that energy is. Power says how fast it was given.
+All of these quantities start from one idea. A force does work when it moves an object through a distance, and the work done is the energy given to the object. Kinetic energy and potential energy tell you where that energy is. Power tells you how fast it was given.
 
 ---
 

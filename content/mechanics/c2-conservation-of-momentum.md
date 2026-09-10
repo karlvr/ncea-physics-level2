@@ -29,9 +29,9 @@ The total momentum of the pair is the sum of the two momenta, with their signs. 
 
 $m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}$
 
-For a single object, one direction is chosen as positive. With two objects, the same direction must be positive for both. Take movement to the right as positive. An object moving right has a positive velocity and a positive momentum. An object moving left has a negative velocity and a negative momentum. A momentum is a size and a direction together. Each momentum in the total must keep its sign.
+For a single object, one direction is chosen as positive. With two objects, the same direction must be positive for both. Take movement to the right as positive. An object moving right has a positive velocity and a positive momentum. An object moving left has a negative velocity and a negative momentum. A momentum is a size and a direction together. Each momentum in the total must keep its sign, positive or negative.
 
-The 2025 examiner's report names the error this produces: candidates "confused momentum with impulse, and sometimes did not recognise momentum as a vector quantity." Always write the sign with a momentum.
+The 2025 examiner's report names the error this produces: candidates "confused momentum with impulse, and sometimes did not recognise momentum as a vector quantity." Always write the sign, positive or negative, with a momentum.
 
 One equation covers every collision and explosion in this lesson: the total momentum before equals the total momentum after. Only the number of unknown velocities changes from one case to the next. In a question, write the total momentum before, write the total momentum after, set the two equal, and solve for the unknown.
 
@@ -156,7 +156,7 @@ steps:
     note: Positive, so the second trolley moves off in the direction the first one was originally travelling.
 ```
 
-A rebounding collision uses the same equation as a coupling collision. The same total momentum is shared between two final velocities instead of one. Each answer has a sign as well as a size, and the sign gives the direction.
+A rebounding collision uses the same equation as a coupling collision. The same total momentum is shared between two final velocities instead of one. Each answer has a sign, positive or negative, as well as a size. The sign gives the direction.
 
 ```practice
 caption: rebounding
@@ -298,7 +298,7 @@ questions:
     working:
       - math: 0 = m_1v_{1f} + m_2v_{2f}
         note: The pair starts at rest, so the total momentum before the push is zero, and the total after must be zero too.
-      - note: Two momenta add to zero only if they are equal in size and opposite in sign, so the skaters move in opposite directions.
+      - note: Two momenta add to zero only if they are equal in size and opposite in sign, one positive and one negative, so the skaters move in opposite directions.
       - note: The two momenta have the same size. The lighter skater carries that momentum in a smaller mass, so their velocity is larger.
   - ask: A $400\ \text{kg}$ dodgem car moving at $2.0\ \text{m s}^{-1}$ collides with a stationary $500\ \text{kg}$ dodgem car and bounces back at $0.50\ \text{m s}^{-1}$. Calculate the velocity of the $500\ \text{kg}$ dodgem car after the collision.
     grade: merit

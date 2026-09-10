@@ -60,7 +60,7 @@ Why motion changes, and why some things do not move at all.
 
 **B4—Springs.** The force that grows with the stretch.
 
-- $F = -kx$, the spring constant, and what the minus sign says
+- $F = -kx$, the spring constant, and what the minus sign tells you
 - reading $k$ from a force–extension graph as its gradient
 - $E_p = \frac{1}{2}kx^2$ as the area under that graph
 - a spring in equilibrium with a hanging mass, and springs sharing a load

@@ -25,7 +25,7 @@ steps:
     note: The time $t$ cancels. The force on one moving charge depends only on the charge, the field, and its speed, not on how long the crossing takes.
 ```
 
-The resource sheet prints $F = Bqv$. Here $B$ is the field strength in tesla, $q$ is the size of the charge in coulombs, and $v$ is the speed of the charge in metres per second. The relationship holds for a charge that crosses the field at right angles. A larger charge, a stronger field or a faster charge each give a larger force. The resource sheet gives the charge on the electron as $-1.60\times10^{-19}\ \text{C}$ and its mass as $9.11\times10^{-31}\ \text{kg}$. The size of the force uses the size of the charge, without the sign. The sign decides only the direction of the force.
+The resource sheet prints $F = Bqv$. Here $B$ is the field strength in tesla, $q$ is the size of the charge in coulombs, and $v$ is the speed of the charge in metres per second. The relationship holds for a charge that crosses the field at right angles. A larger charge, a stronger field or a faster charge each give a larger force. The resource sheet gives the charge on the electron as $-1.60\times10^{-19}\ \text{C}$ and its mass as $9.11\times10^{-31}\ \text{kg}$. The size of the force uses the size of the charge, without its sign. The sign of the charge, positive or negative, gives only the direction of the force.
 
 ```figure
 caption: The force on a moving charge
@@ -37,7 +37,7 @@ steps:
   - math: F = 3.2\times10^{-13}\ \text{N}
 ```
 
-This gives the size of the force on a charge crossing the field at right angles. It says nothing about which way the force points, or what happens when the crossing is not at right angles.
+This gives the size of the force on a charge crossing the field at right angles. It tells you nothing about which way the force points, or what happens when the crossing is not at right angles.
 
 ```practice
 caption: the size of the force

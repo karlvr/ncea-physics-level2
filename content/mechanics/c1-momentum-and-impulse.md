@@ -12,7 +12,7 @@ The next lesson, C2, adds a second object, and the two objects push on each othe
 
 The momentum of an object is a measure of how much motion it has. It is the mass of the object multiplied by its velocity, $p = mv$. The unit is the kilogram metre per second, $\text{kg m s}^{-1}$. A heavier object or a faster object has more momentum. Velocity is a vector, so momentum is a vector too. Momentum points in the direction the object moves. Every calculation with momentum must keep that direction.
 
-In this lesson every object moves along one straight line. On one line, a direction is a sign. Choose one direction as positive, for example to the right. Then a velocity to the right is positive, and a velocity to the left is negative. The momentum has the same sign as the velocity. A speed on its own says nothing about which way an object goes. A momentum with the correct sign always does.
+In this lesson every object moves along one straight line. On one line, a direction is written as a sign, positive or negative. Choose one direction as positive, for example to the right. Then a velocity to the right is positive, and a velocity to the left is negative. The momentum has the same sign as the velocity. A speed on its own tells you nothing about which way an object goes. A momentum with the correct sign always does.
 
 ```figure
 caption: Momentum of a thrown ball
@@ -63,7 +63,7 @@ steps:
       \textsf{stopped dead:} & \Delta p = 0 - 2.4 = -2.4\ \text{kg m s}^{-1} \\[6pt]
       \textsf{rebounds at 15 m s}^{-1}\textsf{:} & \Delta p = -2.4 - 2.4 = -4.8\ \text{kg m s}^{-1}
       \end{array}
-    note: The ball's speed is the same either way, but reversing its direction doubles the change in momentum. The sign is not optional.
+    note: The ball's speed is the same either way, but reversing its direction doubles the change in momentum. The sign, positive or negative, is not optional.
 ```
 
 The change in momentum depends only on the initial velocity and the final velocity. What happens between them does not change it.
@@ -199,7 +199,7 @@ steps:
     note: Impulse is the area under a force–time graph, and both catches enclose the same area. The tall, narrow pulse and the low, wide one deliver the same $4.0\ \text{kg m s}^{-1}$.
 ```
 
-A car crash follows the same relationship as a cushioned catch. The crash brings the car and its passenger to rest. The mass and the speed lost fix the change in momentum $\Delta p$. Nothing else changes it. A crumple zone does not change $\Delta p$. It folds as the car stops, so the car takes longer to stop. This makes $\Delta t$ longer. A longer $\Delta t$ for the same $\Delta p$ gives a smaller force $F$ on the passenger. An airbag does the same job for the passenger. It cushions the passenger over the last few centimetres, which makes $\Delta t$ longer again for the same $\Delta p$.
+A car crash follows the same relationship as a cushioned catch. The crash brings the car and its passenger to rest. The change in momentum $\Delta p$ depends only on the mass and the speed lost. Nothing else changes it. A crumple zone does not change $\Delta p$. It folds as the car stops, so the car takes longer to stop. This makes $\Delta t$ longer. A longer $\Delta t$ for the same $\Delta p$ gives a smaller force $F$ on the passenger. An airbag does the same job for the passenger. It cushions the passenger over the last few centimetres, which makes $\Delta t$ longer again for the same $\Delta p$.
 
 To explain a safety feature, follow three steps. State that the change in momentum is fixed by the mass and the speed lost. State that the feature makes the stopping time longer. Conclude from $\Delta p = F\Delta t$ that the force is smaller.
 
@@ -295,7 +295,7 @@ questions:
     grade: excellence
     working:
       - math: \Delta p = F\Delta t
-        note: The fall fixes the tramper's change in momentum, from falling speed to rest. It does not depend on which rope catches them.
+        note: The tramper's change in momentum, from falling speed to rest, is the same whichever rope catches them.
       - math: \Delta t_{\text{dynamic}} > \Delta t_{\text{static}} \quad\Rightarrow\quad F_{\text{dynamic}} < F_{\text{static}}
         note: The dynamic rope stretches, so it takes longer to stop the fall. A longer $\Delta t$ for the same $\Delta p$ means a smaller average force.
       - note: The dynamic rope therefore reduces the force on the tramper, and the catch is safer.
@@ -305,8 +305,8 @@ questions:
 
 ## Summary
 
-Momentum is mass multiplied by velocity, $p = mv$. It is a vector, so it has the sign of its direction. The change in momentum, $\Delta p = m v_f - m v_i$, depends only on the initial velocity and the final velocity. An object that reverses direction has a larger change in momentum than an object that only stops.
+Momentum is mass multiplied by velocity, $p = mv$. It is a vector, so its sign, positive or negative, gives its direction. The change in momentum, $\Delta p = m v_f - m v_i$, depends only on the initial velocity and the final velocity. An object that reverses direction has a larger change in momentum than an object that only stops.
 
-A force that acts for a time produces a change in momentum: $\Delta p = F\Delta t$. The product $F\Delta t$ is the impulse. This is $F = ma$ applied over a time interval instead of at one instant. The event often fixes $\Delta p$, as when a car stops or a ball is caught, but it does not fix $\Delta t$. A crumple zone, an airbag, or hands drawn back with a catch all make $\Delta t$ longer. Each gives a smaller force for the same change in momentum.
+A force that acts for a time produces a change in momentum: $\Delta p = F\Delta t$. The product $F\Delta t$ is the impulse. This is $F = ma$ applied over a time interval instead of at one instant. The event often sets $\Delta p$, as when a car stops or a ball is caught. It does not set $\Delta t$. A crumple zone, an airbag, or hands drawn back with a catch all make $\Delta t$ longer. Each gives a smaller force for the same change in momentum.
 
 The next lesson, C2, puts a second object in contact with the first. Each object pushes on the other, and the lesson asks what the pair does together.

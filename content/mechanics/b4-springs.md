@@ -12,13 +12,13 @@ The natural length of a spring is its length when no force acts on it. The **ext
 
 $$F = -kx$$
 
-The constant $k$ is the **spring constant**. It is the force the spring exerts for each metre of extension, in $\text{N m}^{-1}$. A stiffer spring needs more force for the same extension, so it has a larger $k$. The minus sign says which way the force acts. The force always acts to undo the extension that produced it. A stretched spring pulls back toward its natural length. A compressed spring pushes back toward its natural length.
+The constant $k$ is the **spring constant**. It is the force the spring exerts for each metre of extension, in $\text{N m}^{-1}$. A stiffer spring needs more force for the same extension, so it has a larger $k$. The minus sign tells you which way the force acts. The force always acts to undo the extension that produced it. A stretched spring pulls back toward its natural length. A compressed spring pushes back toward its natural length.
 
 ```figure
 caption: The force in a stretched spring
 steps:
   - math: F = kx
-    note: The size of the spring's force. The minus sign in $F = -kx$ says only which way it points, against the extension. It does not affect the size.
+    note: The size of the spring's force. The minus sign in $F = -kx$ shows only which way it points, against the extension. It does not affect the size.
   - math: F = 250 \times 0.040
     note: A garden gate's closing spring has a spring constant of $250\ \text{N m}^{-1}$ and is stretched $0.040\ \text{m}$ as the gate swings open.
   - math: F = 10\ \text{N}
@@ -47,7 +47,7 @@ questions:
     grade: merit
     working:
       - math: F = -kx
-        note: The minus sign says the spring's force always acts to undo the extension that produced it.
+        note: The minus sign shows that the spring's force always acts to undo the extension that produced it.
       - note: The springs are stretched downward as the person lands.
       - note: The springs' force therefore acts upward, back toward their natural length, cushioning the landing.
 ```
@@ -264,7 +264,7 @@ questions:
     grade: merit
     working:
       - math: F = -kx
-        note: The minus sign says the spring's force opposes the extension that produced it.
+        note: The minus sign shows that the spring's force opposes the extension that produced it.
       - note: The spring is stretched as the door is lowered.
       - note: The spring's force therefore acts to shorten itself, pulling upward on the door and adding to the lifting force.
   - ask: A kitchen balance holds a bag of flour at rest on three identical springs. Name the two forces acting on the flour and state how their sizes compare. Then explain why the spring constant of one spring is one third of the value calculated for the whole balance.
@@ -299,7 +299,7 @@ questions:
 
 ## Summary
 
-A spring's force is proportional to its extension, $F = -kx$. Here $k$ is the spring constant, and the minus sign says only that the force opposes the extension that produced it. A stretched spring pulls back. A compressed spring pushes back. On a graph of force against extension, $k$ is the gradient of the straight line through the origin. The area under the line, up to a chosen extension, is the elastic potential energy stored there: $E_p = \tfrac{1}{2}kx^2$.
+A spring's force is proportional to its extension, $F = -kx$. Here $k$ is the spring constant, and the minus sign shows only that the force opposes the extension that produced it. A stretched spring pulls back. A compressed spring pushes back. On a graph of force against extension, $k$ is the gradient of the straight line through the origin. The area under the line, up to a chosen extension, is the elastic potential energy stored there: $E_p = \tfrac{1}{2}kx^2$.
 
 A spring that holds a mass at rest is an equilibrium problem. The spring's force and the weight are equal and opposite. When several identical springs share a load equally, each spring supplies an equal fraction of the total force.
 

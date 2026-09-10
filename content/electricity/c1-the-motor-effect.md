@@ -24,7 +24,7 @@ steps:
   - math: F = 0.50\ \text{N}
 ```
 
-This gives the size of the force. It says nothing about which way it points.
+This gives the size of the force. It tells you nothing about which way the force points.
 
 ```practice
 caption: the force on a current

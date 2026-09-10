@@ -26,7 +26,7 @@ questions:
     grade: achieved
     working:
       - note: The larger refractive index means the slower wave speed.
-      - note: Light travels more slowly in the medium of index $2.4$ than in the medium of index $1.5$. Optically denser names the slower medium, whatever the physical densities.
+      - note: Light travels more slowly in the medium of index $2.4$ than in the medium of index $1.5$. Optically denser means the slower medium, whatever the physical densities.
 ```
 
 The refractive index compares two media. Snell's law uses the two refractive indices to calculate the angle a ray takes at the boundary between them.
@@ -161,7 +161,7 @@ questions:
       - math: n_2 = \dfrac{0.819}{0.500} = 1.64
 ```
 
-Snell's law fixes the angle. The speed and the wavelength in the new medium follow from the same refractive indices, by a second relationship.
+Snell's law gives the angle. The speed and the wavelength in the new medium follow from the same refractive indices, by a second relationship.
 
 ---
 
@@ -302,6 +302,6 @@ questions:
 
 ## Summary
 
-Refraction now has three related quantities. The refractive index says how much a medium slows a wave. Snell's law, $n_1\sin\theta_1 = n_2\sin\theta_2$, converts that into the angle a ray takes at a boundary. The ratio $n_1/n_2 = v_2/v_1 = \lambda_2/\lambda_1$ gives the speed and wavelength, crossed against the refractive index ratio and not matched straight across. Entering a denser medium bends a ray toward the normal. Leaving one bends it away. Both follow from the algebra of Snell's law, and are not separate rules.
+Refraction now has three related quantities. The refractive index measures how much a medium slows a wave. Snell's law, $n_1\sin\theta_1 = n_2\sin\theta_2$, converts that into the angle a ray takes at a boundary. The ratio $n_1/n_2 = v_2/v_1 = \lambda_2/\lambda_1$ gives the speed and wavelength, crossed against the refractive index ratio and not matched straight across. Entering a denser medium bends a ray toward the normal. Leaving one bends it away. Both follow from the algebra of Snell's law, and are not separate rules.
 
 B2 asks what happens when a ray leaves a denser medium at too large an angle to refract into the less dense one.

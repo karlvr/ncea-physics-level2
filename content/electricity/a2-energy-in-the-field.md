@@ -4,13 +4,13 @@
 
 The previous lesson, A1, found the strength of the field between two charged plates, $E = \dfrac{V}{d}$, and the force on a charge in it, $F = Eq$. This lesson lets the charge move through the field. A force that moves a charge does work on it, so the charge gains or loses energy.
 
-The energy transferred is on the resource sheet as $\Delta E_p = Eqd$. The lesson then says what a voltage is: the energy transferred to each coulomb of charge. It ends with a charge released from rest, which the field speeds up. The standard sets the final speed of that charge as a calculation every year.
+The energy transferred is on the resource sheet as $\Delta E_p = Eqd$. The lesson then defines a voltage as the energy transferred to each coulomb of charge. It ends with a charge released from rest, which the field speeds up. The standard sets the final speed of that charge as a calculation every year.
 
 ---
 
 ## Work done crossing the field
 
-Work is the energy a force transfers when it moves something. A constant force $F$ that acts through a distance $d$ does work $W = Fd$. This is the definition from mechanics. In the field, the force on a charge $q$ is $F = Eq$. So the work done when the charge moves a distance $d$ along the field is $W = Eqd$. This work changes the electric potential energy of the charge. Electric potential energy is the energy a charge has because of its position in the field. The change is $\Delta E_p = Eqd$. The resource sheet prints $\Delta E_p = Eqd$, so a question can quote it. The derivation says which distance $d$ is: the distance moved along the field.
+Work is the energy a force transfers when it moves something. A constant force $F$ that acts through a distance $d$ does work $W = Fd$. This is the definition from mechanics. In the field, the force on a charge $q$ is $F = Eq$. So the work done when the charge moves a distance $d$ along the field is $W = Eqd$. This work changes the electric potential energy of the charge. Electric potential energy is the energy a charge has because of its position in the field. The change is $\Delta E_p = Eqd$. The resource sheet prints $\Delta E_p = Eqd$, so a question can quote it. The derivation shows which distance $d$ is: the distance moved along the field.
 
 ```figure
 caption: A charge crossing the field
@@ -25,7 +25,7 @@ steps:
     note: A charge of $4.0 \times 10^{-6}\ \text{C}$ crossing a field of $2.0 \times 10^{3}\ \text{V m}^{-1}$ over $0.030\ \text{m}$.
 ```
 
-The charge gains or loses potential energy depending on the direction it moves, compared with the force on it. If the charge moves in the direction of the force, the field does the work. The charge loses potential energy, and that energy becomes kinetic energy. If the charge moves against the force, something outside the field must push it. That outside work is stored in the field, so the charge gains potential energy. Substitute the charge into $\Delta E_p = Eqd$ as a magnitude. The sign of the charge fixes the direction of the force, from $F = Eq$. The direction of the movement, compared with that force, decides whether the energy change is a gain or a loss.
+The charge gains or loses potential energy depending on the direction it moves, compared with the force on it. If the charge moves in the direction of the force, the field does the work. The charge loses potential energy, and that energy becomes kinetic energy. If the charge moves against the force, something outside the field must push it. That outside work is stored in the field, so the charge gains potential energy. Substitute the charge into $\Delta E_p = Eqd$ as a magnitude. The sign of the charge, positive or negative, gives the direction of the force, from $F = Eq$. Whether the energy change is a gain or a loss depends on the direction of the movement, compared with that force.
 
 The distance $d$ is measured along the field lines, not along the path the charge takes. The force acts along the field, so only movement along the field does work. A charge that moves parallel to the plates stays the same distance from each plate. It has not moved along the field. Then $d = 0$, so $\Delta E_p = 0$, however far the charge travels sideways.
 

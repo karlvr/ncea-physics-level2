@@ -51,7 +51,7 @@ questions:
       - math: R_3 = R_T - R_1 - R_2 = 30 - 8.0 - 12 = 10\ \Omega
 ```
 
-The total resistance of the whole loop decides the current. That one current then flows through each resistor in the loop. Every resistor added in series raises $R_T$, so the current in the loop falls.
+The total resistance of the whole loop sets the current. That one current then flows through each resistor in the loop. Every resistor added in series raises $R_T$, so the current in the loop falls.
 
 ---
 

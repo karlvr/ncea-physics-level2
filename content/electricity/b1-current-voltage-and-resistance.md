@@ -175,9 +175,9 @@ questions:
   - ask: A circuit has a battery, a resistor and a lamp connected in one loop. Explain why an ammeter measuring the current in the lamp must be connected in series with it, while a voltmeter measuring the voltage across the lamp must be connected in parallel with it.
     grade: merit
     working:
-      - note: An ammeter reads the current passing through it, so it must carry the same current as the lamp.
+      - note: An ammeter measures the current passing through it, so it must carry the same current as the lamp.
       - note: Wiring it in series makes it part of the loop, so all of the current through the lamp also passes through the meter.
-      - note: A voltmeter reads the difference in energy per charge between two points, so it only needs to touch the two ends of the lamp.
+      - note: A voltmeter measures the difference in energy per charge between two points, so it only needs to touch the two ends of the lamp.
       - note: Wiring it in parallel does this without becoming part of the loop, so the loop stays complete with or without the meter.
 ```
 

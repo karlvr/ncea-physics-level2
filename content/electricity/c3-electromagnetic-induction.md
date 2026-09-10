@@ -12,7 +12,7 @@ A conductor moved across a field carries its own free charges with it. The force
 
 A metal rod contains free electrons. When the rod is pushed across a magnetic field, the electrons move with it, at the velocity $v$ of the rod. Each electron is now a charge moving through a magnetic field, so each one feels a force $F = Bqv$. The direction comes from the right-hand rule. Point the fingers along the field $B$ and the thumb along the direction a positive charge moves. The force pushes out of the palm. The electron is negative, so the force on it points the opposite way.
 
-A conductor that moves across a magnetic field this way is said to cut the field. The phrase names nothing new. It means that the motion of the conductor carries its free charges across the field lines. The examiner uses this phrase, so know it on sight.
+A conductor that moves across a magnetic field this way is said to cut the field. The phrase adds nothing new. It means that the motion of the conductor carries its free charges across the field lines. The examiner uses this phrase, so know it on sight.
 
 ```figure
 caption: Which end of the rod turns negative

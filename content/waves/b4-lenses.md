@@ -14,7 +14,7 @@ A convex lens is thicker through the middle than at its edges. Parallel rays tha
 
 The names for lenses are the opposite of the names for mirrors. A concave mirror curves inward and is the converging mirror. A convex lens bulges outward in the middle and is the converging lens. The sign convention depends on what the lens does to light, not on its name, so it is the same as for a mirror. A real image forms where light really meets, so a screen placed there shows the image. A virtual image forms where light only appears to come from, so no screen can show it. The object distance $d_o$ is always positive. The image distance $d_i$ is positive for a real image and negative for a virtual image. The focal length $f$ is positive for a converging lens and negative for a diverging lens. The equations are the same as for a mirror,
 $$\dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i} \qquad m = \dfrac{d_i}{d_o} = \dfrac{h_i}{h_o}.$$
-The sign of the magnification $m$ always matches the sign of $d_i$, because $d_o$ is always positive. A real image is always inverted. A virtual image is always upright. So the sign of $d_i$ says whether the image is upright or inverted, before any height is calculated.
+The sign of the magnification $m$ always matches the sign of $d_i$, because $d_o$ is always positive. A real image is always inverted. A virtual image is always upright. So the sign of $d_i$ tells you whether the image is upright or inverted, before any height is calculated.
 
 An image forms where rays that leave one point on the object meet again. Any two rays from that point are enough to find the image. Three rays are simple enough to draw with a ruler and no calculation.
 
@@ -22,7 +22,7 @@ An image forms where rays that leave one point on the object meet again. Any two
 - A ray aimed at the centre of the lens. It passes straight through, undeviated, with no change of direction.
 - A ray through the near focal point of a converging lens, or aimed at the far focal point of a diverging lens. The lens bends it parallel to the axis.
 
-Any two of the three fix the image. Every diagram in this lesson uses the same two: the parallel ray and the central ray.
+Any two of the three rays locate the image. Every diagram in this lesson uses the same two: the parallel ray and the central ray.
 
 Every ray passes through the lens and continues on the far side. No ray returns the way it came. A mirror diagram is the opposite: every ray reflects back to the side it came from. The 2024 report puts candidates who *could draw ray diagrams for lenses and mirrors correctly and not mix up the two* on its Merit list. The mistake it describes is a lens diagram with rays that bounce back, or a mirror diagram with rays that pass through.
 

@@ -237,7 +237,7 @@ questions:
     working:
       - note: Ignoring air resistance, gravity gives every object the same acceleration, $9.8\ \text{m s}^{-2}$ downward, whatever its mass. This is the free fall result.
       - note: Both balls are kicked at the same speed and angle, so their vertical components of initial velocity, $v_i\sin\theta$, are the same.
-      - note: The initial velocity and the acceleration fix the vertical motion, and mass appears in neither. So the maximum height and the time in the air are the same for both balls.
+      - note: The vertical motion depends only on the initial velocity and the acceleration, and mass appears in neither. So the maximum height and the time in the air are the same for both balls.
   - ask: At a kiwifruit-throwing competition, a competitor throws a kiwifruit at $14.0\ \text{m s}^{-1}$, at $45.0^\circ$ above the horizontal. Calculate the horizontal distance it travels before landing.
     grade: merit
     working:

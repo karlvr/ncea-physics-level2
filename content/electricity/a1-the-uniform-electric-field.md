@@ -232,7 +232,7 @@ steps:
   - math: V = 1.4 \times 10^{2}\ \text{V}
 ```
 
-The method is the same whichever quantity the question asks for: the voltage, the charge on the drop, or its mass. State the balance, substitute the field strength, and solve for the one unknown. The balance describes a drop that stays still. It says nothing about a drop that moves.
+The method is the same whichever quantity the question asks for: the voltage, the charge on the drop, or its mass. State the balance, substitute the field strength, and solve for the one unknown. The balance describes a drop that stays still. It tells you nothing about a drop that moves.
 
 ```practice
 caption: balancing the forces
@@ -288,7 +288,7 @@ questions:
     grade: achieved
     working:
       - math: F = Eq = 2.0 \times 10^5 \times 3.2 \times 10^{-19}
-        note: The magnitude of the charge gives the size of the force. The sign decides only its direction.
+        note: The magnitude of the charge gives the size of the force. The sign of the charge, positive or negative, gives only its direction.
       - math: F = 6.4 \times 10^{-14}\ \text{N}
       - note: The direction is from right to left, opposite the field, because the charge is negative.
   - ask: Two parallel plates $3.0\ \text{cm}$ apart are connected across a $9.0\ \text{V}$ supply. Show that the electric field strength between them is $300\ \text{V m}^{-1}$.

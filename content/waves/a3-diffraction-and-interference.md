@@ -95,7 +95,7 @@ steps:
     note: For a wavelength of $1.0\ \text{m}$, the path difference is one whole wavelength, so P lies on an antinodal line. A different wavelength through the same geometry could put P on a nodal line.
 ```
 
-The **path difference** at a point is the extra distance one wave travels to reach that point, compared with the other wave. It is the difference between the two distances from the sources, $d_2 - d_1$. The path difference decides which kind of line the point sits on. Two waves that leave their sources in phase arrive in phase again only if the extra distance is a whole number of wavelengths. The extra distance then holds whole cycles, so the two crests still arrive together. A point lies on an antinodal line where its path difference $d_2 - d_1$ is $n\lambda$, for $n = 0, 1, 2, \dots$. A point lies on a nodal line where the path difference is an odd number of half wavelengths, $\left(n - \dfrac{1}{2}\right)\lambda$ for $n = 1, 2, 3, \dots$. The extra distance then puts the waves half a cycle apart, so a crest meets a trough.
+The **path difference** at a point is the extra distance one wave travels to reach that point, compared with the other wave. It is the difference between the two distances from the sources, $d_2 - d_1$. The path difference tells you which kind of line the point sits on. Two waves that leave their sources in phase arrive in phase again only if the extra distance is a whole number of wavelengths. The extra distance then holds whole cycles, so the two crests still arrive together. A point lies on an antinodal line where its path difference $d_2 - d_1$ is $n\lambda$, for $n = 0, 1, 2, \dots$. A point lies on a nodal line where the path difference is an odd number of half wavelengths, $\left(n - \dfrac{1}{2}\right)\lambda$ for $n = 1, 2, 3, \dots$. The extra distance then puts the waves half a cycle apart, so a crest meets a trough.
 
 The line directly between the two sources, equidistant from each, has a path difference of zero. This is the $n = 0$ case, always an antinodal line whatever the wavelength or the source separation. Every other antinodal line, and every nodal line, is counted outward from that central one.
 
@@ -111,7 +111,7 @@ questions:
     grade: achieved
     working:
       - math: 'd_2 - d_1 = n\lambda \quad\text{or}\quad d_2 - d_1 = \left(n - \tfrac{1}{2}\right)\lambda'
-        note: The antinodal condition and the nodal condition. The path difference decides which one this point meets.
+        note: The antinodal condition and the nodal condition. The path difference tells you which one this point meets.
       - math: d_2 - d_1 = 3.8 - 3.0 = 0.80\ \text{m}
       - math: \dfrac{0.80}{0.40} = 2.0\lambda
       - note: R lies on an antinodal line. The waves arrive in phase, so the interference is constructive.
@@ -241,10 +241,10 @@ questions:
     grade: excellence
     from: "2025"
     working:
-      - note: The two antennas emit waves of the same frequency in phase, so wherever the waves overlap they interfere. The path difference from the two antennas fixes the kind of interference at each spot.
+      - note: The two antennas emit waves of the same frequency in phase, so wherever the waves overlap they interfere. The path difference from the two antennas tells you the kind of interference at each spot.
       - note: Where the path difference is a whole number of wavelengths, $n\lambda$, the crest of one antenna's wave arrives with the crest of the other and the two amplitudes add. This is constructive interference, a spot of strong signal.
       - note: Where the path difference is an odd number of half wavelengths, $\left(n - \dfrac{1}{2}\right)\lambda$, the crest of one arrives with the trough of the other and the two amplitudes cancel. This is destructive interference, a spot of weak or no signal.
-      - note: Each spot's position fixes its path difference, so the strong and weak spots hold their places across the paddock.
+      - note: Each spot's position sets its path difference, so the strong and weak spots hold their places across the paddock.
   - ask: Two loudspeakers playing the same frequency, in phase, are moved to twice their original distance apart, without changing their frequency. A closed door nearby has a $0.40\ \text{m}$ gap underneath it. Explain what happens to (a) the spacing of the nodal lines between the speakers, and (b) the amount the sound diffracts through the gap under the door.
     grade: excellence
     working:
@@ -269,6 +269,6 @@ questions:
 
 Diffraction is a single wave spreading through a gap or round an edge. Interference is what happens where two such spread-out waves overlap. Diffraction through a gap is strongest when the gap is about the wavelength, or narrower. A wave spreads well around an obstacle about its wavelength in size, or smaller. Each edge of the obstacle diffracts the wave like the edge of an infinitely wide slit. A gap or an obstacle much larger than $\lambda$ leaves the wave almost undisturbed.
 
-Where two in-phase sources overlap, a point's path difference decides the interference there. A whole number of wavelengths gives an antinodal line, constructive interference and a large amplitude. An odd number of half wavelengths gives a nodal line, destructive interference and no amplitude. A longer wavelength or a smaller source separation spreads these lines further apart. A shorter wavelength or a wider separation packs them closer together.
+Where two in-phase sources overlap, a point's path difference tells you the kind of interference there. A whole number of wavelengths gives an antinodal line, constructive interference and a large amplitude. An odd number of half wavelengths gives a nodal line, destructive interference and no amplitude. A longer wavelength or a smaller source separation spreads these lines further apart. A shorter wavelength or a wider separation packs them closer together.
 
 The next lesson puts numbers on a single wave at a boundary. It finds what happens to the wave's speed, wavelength and direction as it enters a different medium, and uses Snell's law to calculate the angles.

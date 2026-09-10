@@ -2,7 +2,7 @@
 
 ---
 
-A1 described a wave that moves freely: its amplitude, wavelength, frequency and period, related by $v = f\lambda$ and $f = \dfrac{1}{T}$, and drawn as wavefronts or as rays. That description does not say what happens when the wave meets a wall, crosses into a different medium, or meets another wave. This lesson covers those three meetings. Reflection sends a wave back the way it came. Refraction lets the wave continue into the new medium at a new speed. Superposition is the adding of two waves' displacements where the waves overlap.
+A1 described a wave that moves freely: its amplitude, wavelength, frequency and period, related by $v = f\lambda$ and $f = \dfrac{1}{T}$, and drawn as wavefronts or as rays. That description does not tell you what happens when the wave meets a wall, crosses into a different medium, or meets another wave. This lesson covers those three meetings. Reflection sends a wave back the way it came. Refraction lets the wave continue into the new medium at a new speed. Superposition is the adding of two waves' displacements where the waves overlap.
 
 ---
 

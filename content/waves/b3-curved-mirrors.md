@@ -58,7 +58,7 @@ questions:
       - note: Its surface curves away from the object, and spreads reflected rays apart instead of bringing them together. They leave as though from a point behind the mirror, which no ray reaches.
 ```
 
-Which side of the mirror $F$ and $C$ are on decides where an image can form. For a concave mirror, both are in front of the mirror. For a convex mirror, both are behind it.
+Which side of the mirror $F$ and $C$ are on tells you where an image can form. For a concave mirror, both are in front of the mirror. For a convex mirror, both are behind it.
 
 ---
 
@@ -156,7 +156,7 @@ steps:
     note: The ray through $F$ reflects parallel to the axis, and crosses the first ray at the same point. Both rays actually cross there, in front of the mirror. The image is real, inverted, and smaller than the object.
 ```
 
-A **real image** forms where the reflected rays really cross. Light arrives at that point, so a screen held there catches the image. A real image always forms in front of the mirror. The position of the object decides the size of the image. Beyond $C$, the image forms between $F$ and $C$, smaller than the object. At $C$ exactly, the image forms at $C$ too, the same size as the object. Between $C$ and $F$, the image forms beyond $C$, larger than the object. All three are real and inverted.
+A **real image** forms where the reflected rays really cross. Light arrives at that point, so a screen held there catches the image. A real image always forms in front of the mirror. The size of the image depends on the position of the object. Beyond $C$, the image forms between $F$ and $C$, smaller than the object. At $C$ exactly, the image forms at $C$ too, the same size as the object. Between $C$ and $F$, the image forms beyond $C$, larger than the object. All three are real and inverted.
 
 ```practice
 caption: reading a ray diagram
@@ -335,7 +335,7 @@ questions:
 
 ## The mirror equation and magnification
 
-A ray diagram places an image only as accurately as it is drawn. The mirror equation gives the same answer as a number. It relates three distances, each measured along the axis from the mirror: the focal length $f$, the object distance $d_o$ from the mirror to the object, and the image distance $d_i$ from the mirror to the image. The equation is $\dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}$. One equation serves both mirrors and both kinds of image, so each distance carries a sign. The object distance $d_o$ is always positive. The image distance $d_i$ is positive for a real image, in front of the mirror, and negative for a virtual image, behind it. The focal length $f$ is positive for a concave mirror, whose focal point is in front of it, and negative for a convex mirror, whose focal point is behind it.
+A ray diagram places an image only as accurately as it is drawn. The mirror equation gives the same answer as a number. It relates three distances, each measured along the axis from the mirror: the focal length $f$, the object distance $d_o$ from the mirror to the object, and the image distance $d_i$ from the mirror to the image. The equation is $\dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}$. One equation serves both mirrors and both kinds of image, so each distance carries a sign, positive or negative. The object distance $d_o$ is always positive. The image distance $d_i$ is positive for a real image, in front of the mirror, and negative for a virtual image, behind it. The focal length $f$ is positive for a concave mirror, whose focal point is in front of it, and negative for a convex mirror, whose focal point is behind it.
 
 ```figure
 caption: The mirror equation
@@ -356,7 +356,7 @@ steps:
     note: Positive, so the image is real, forming in front of the mirror.
 ```
 
-The magnification $m$ is the height of the image divided by the height of the object. A magnification of $2$ means the image is twice as tall as the object. The same ratio comes from the two distances: $m = \dfrac{d_i}{d_o} = \dfrac{h_i}{h_o}$. So the image height $h_i$ follows from the object height $h_o$ once the distances are known. The sign of $m$ matches the sign of $d_i$: positive for a real image and negative for a virtual one. The sign says only whether the image is real or virtual. Orientation follows from that. A real image is always inverted, and a virtual image is always upright. The magnitude of $m$ gives the size. A magnitude larger than $1$ means an enlarged image, and a magnitude smaller than $1$ means a diminished image.
+The magnification $m$ is the height of the image divided by the height of the object. A magnification of $2$ means the image is twice as tall as the object. The same ratio comes from the two distances: $m = \dfrac{d_i}{d_o} = \dfrac{h_i}{h_o}$. So the image height $h_i$ follows from the object height $h_o$ once the distances are known. The sign of $m$ matches the sign of $d_i$: positive for a real image and negative for a virtual one. The sign tells you only whether the image is real or virtual. Orientation follows from that. A real image is always inverted, and a virtual image is always upright. The magnitude of $m$ gives the size. A magnitude larger than $1$ means an enlarged image, and a magnitude smaller than $1$ means a diminished image.
 
 ```figure
 caption: A virtual image

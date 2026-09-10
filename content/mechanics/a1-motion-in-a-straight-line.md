@@ -10,7 +10,7 @@ Because every motion is on one line, one number gives the distance and one numbe
 
 ## Distance, velocity and acceleration
 
-Velocity is the rate at which distance changes. It says how far an object moves in each second. The velocity $v$ is the distance $\Delta d$ covered divided by the time $\Delta t$ it takes: $v = \dfrac{\Delta d}{\Delta t}$.
+Velocity is the rate at which distance changes. It tells you how far an object moves in each second. The velocity $v$ is the distance $\Delta d$ covered divided by the time $\Delta t$ it takes: $v = \dfrac{\Delta d}{\Delta t}$.
 
 ```figure
 caption: Average velocity from distance and time
@@ -24,7 +24,7 @@ steps:
 
 If the velocity changes during the interval, this division gives the average velocity over the interval. It does not give the velocity at one instant.
 
-Acceleration is the rate at which velocity changes. It says how much the velocity changes in each second. The acceleration $a$ is the change in velocity $\Delta v$ divided by the time $\Delta t$ it takes: $a = \dfrac{\Delta v}{\Delta t}$. The change in velocity is $v_f - v_i$. Here $v_i$ is the velocity at the start of the interval and $v_f$ is the velocity at its end. These are the resource sheet's symbols, and the only ones this course uses for velocity.
+Acceleration is the rate at which velocity changes. It tells you how much the velocity changes in each second. The acceleration $a$ is the change in velocity $\Delta v$ divided by the time $\Delta t$ it takes: $a = \dfrac{\Delta v}{\Delta t}$. The change in velocity is $v_f - v_i$. Here $v_i$ is the velocity at the start of the interval and $v_f$ is the velocity at its end. These are the resource sheet's symbols, and the only ones this course uses for velocity.
 
 ```figure
 caption: Average acceleration from a change in velocity
@@ -36,7 +36,7 @@ steps:
   - math: a = 2.0\ \text{m s}^{-2}
 ```
 
-Acceleration can be negative. If distance and velocity are measured in the direction of travel, a positive acceleration speeds the object up and a negative acceleration slows it down. The sign says whether the acceleration acts with the motion or against it.
+Acceleration can be negative. If distance and velocity are measured in the direction of travel, a positive acceleration speeds the object up and a negative acceleration slows it down. The sign of a quantity is whether it is positive or negative. The sign of the acceleration tells you whether it acts with the motion or against it.
 
 The distance $d$ in these relationships is the displacement. The displacement is the straight-line separation between the point where the motion started and the point where it finished. It is not the length of the path. A jet boat that travels $120\ \text{m}$ upriver and then $40\ \text{m}$ back down has covered a path of $160\ \text{m}$. Its displacement from the start is only $80\ \text{m}$ upriver. The path length and the displacement agree only when the motion never reverses.
 
@@ -64,7 +64,7 @@ questions:
         note: The straight-line separation from the start, in the direction of the overall motion.
 ```
 
-Velocity is distance divided by time. Acceleration is change in velocity divided by time. The sign of the acceleration says whether the object speeds up or slows down. Every equation of motion in this standard is built from these three quantities.
+Velocity is distance divided by time. Acceleration is change in velocity divided by time. The sign of the acceleration tells you whether the object speeds up or slows down. Every equation of motion in this standard is built from these three quantities.
 
 ---
 
