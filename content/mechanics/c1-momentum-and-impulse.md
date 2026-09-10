@@ -63,7 +63,7 @@ steps:
       \textsf{stopped dead:} & \Delta p = 0 - 2.4 = -2.4\ \text{kg m s}^{-1} \\[6pt]
       \textsf{rebounds at 15 m s}^{-1}\textsf{:} & \Delta p = -2.4 - 2.4 = -4.8\ \text{kg m s}^{-1}
       \end{array}
-    note: The ball's speed is the same either way, but reversing its direction doubles the change in momentum. The sign, positive or negative, is not optional.
+    note: The ball's speed is the same either way, but reversing its direction doubles the change in momentum. The sign is not optional.
 ```
 
 The change in momentum depends only on the initial velocity and the final velocity. What happens between them does not change it.
@@ -305,7 +305,7 @@ questions:
 
 ## Summary
 
-Momentum is mass multiplied by velocity, $p = mv$. It is a vector, so its sign, positive or negative, gives its direction. The change in momentum, $\Delta p = m v_f - m v_i$, depends only on the initial velocity and the final velocity. An object that reverses direction has a larger change in momentum than an object that only stops.
+Momentum is mass multiplied by velocity, $p = mv$. It is a vector, so its sign gives its direction. The change in momentum, $\Delta p = m v_f - m v_i$, depends only on the initial velocity and the final velocity. An object that reverses direction has a larger change in momentum than an object that only stops.
 
 A force that acts for a time produces a change in momentum: $\Delta p = F\Delta t$. The product $F\Delta t$ is the impulse. This is $F = ma$ applied over a time interval instead of at one instant. The event often sets $\Delta p$, as when a car stops or a ball is caught. It does not set $\Delta t$. A crumple zone, an airbag, or hands drawn back with a catch all make $\Delta t$ longer. Each gives a smaller force for the same change in momentum.
 

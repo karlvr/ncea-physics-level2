@@ -376,7 +376,7 @@ questions:
 
 ## Summary
 
-Four equations connect distance, velocity and acceleration. Each omits one of the five quantities $v_i$, $v_f$, $a$, $d$ and $t$. Read a question for the three it gives and the one it asks for. The fifth quantity names the equation to use.
+Four equations connect distance, velocity and acceleration. Each omits one of the five quantities $v_i$, $v_f$, $a$, $d$ and $t$. Read a question for the three it gives and the one it asks for. The fifth quantity tells you which equation to use.
 
 On a distance–time graph, the gradient is the velocity. On a velocity–time graph, the gradient is the acceleration and the area under the line is the distance covered. Both give a value without an equation of motion.
 

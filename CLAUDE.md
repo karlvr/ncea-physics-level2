@@ -47,6 +47,14 @@ Karl's own edits, and he gives feedback by editing rather than describing — so
 when a script comes back changed, read the changes as rules and apply them
 everywhere, not just where he touched.
 
+**The prose is Simplified Technical English**, in the STE-flavoured mode of
+the `asd-ste100` skill. One idea per sentence, and about 25 words at most.
+Active voice, with the subject, verb and article explicit. No semicolons, and
+no clause joined to the next with an em-dash. A step the student takes is an
+instruction: "First find the total momentum", not "the total momentum has to
+be found before". Keep every hedge: "may have failed" must not become
+"failed". Maths, identifiers and quoted text stay as they are.
+
 1. **Name the noun; do not point at it.** "the original expression", not "the
    original". "If the answers differ", not "if they differ".
 2. **Spell out the action.** "then calculate and compare", not "and compare".
@@ -67,14 +75,13 @@ everywhere, not just where he touched.
    one. Vocabulary a lesson uses consistently as a teaching device is
    established terminology, not a flourish, and stays.
 9. **A symbol does not speak.** A sign, a quantity or a relationship "tells
-   you" or "shows"; it does not "say", "decide" or "fix". "The sign of the
+   you" or "shows"; it does not "say", "decide", "name" or "fix". "The sign of the
    acceleration tells you whether it acts with the motion." Where the
    sentence is about dependence, say so: "The size of the image depends on
    the position of the object." A report, a law, an answer or the resource
    sheet still "says", because it is a text. The voice is "you", never "we".
-10. **A bare "sign" is ambiguous.** A shop sign and an advisory sign both
-   appear in the practice questions. Where a lesson first uses sign as a
-   physics word, write it as "the sign, positive or negative", or define it:
+10. **A bare "sign" may be ambiguous.** If it reads as a notice or a signal as easily as plus or minus, we should be specific. Where a lesson uses sign as a physics word in an ambiguous way,
+   write it as "the sign, positive or negative", or define it:
    "The sign of a quantity is whether it is positive or negative." "Sign
    convention", "minus sign" and "the sign of the charge" are clear as they
    are.

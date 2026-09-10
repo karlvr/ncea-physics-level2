@@ -335,7 +335,7 @@ questions:
 
 ## The mirror equation and magnification
 
-A ray diagram places an image only as accurately as it is drawn. The mirror equation gives the same answer as a number. It relates three distances, each measured along the axis from the mirror: the focal length $f$, the object distance $d_o$ from the mirror to the object, and the image distance $d_i$ from the mirror to the image. The equation is $\dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}$. One equation serves both mirrors and both kinds of image, so each distance carries a sign, positive or negative. The object distance $d_o$ is always positive. The image distance $d_i$ is positive for a real image, in front of the mirror, and negative for a virtual image, behind it. The focal length $f$ is positive for a concave mirror, whose focal point is in front of it, and negative for a convex mirror, whose focal point is behind it.
+A ray diagram places an image only as accurately as it is drawn. The mirror equation gives the same answer as a number. It relates three distances, each measured along the axis from the mirror: the focal length $f$, the object distance $d_o$ from the mirror to the object, and the image distance $d_i$ from the mirror to the image. The equation is $\dfrac{1}{f} = \dfrac{1}{d_o} + \dfrac{1}{d_i}$. One equation serves both mirrors and both kinds of image, so each distance carries a sign. The object distance $d_o$ is always positive. The image distance $d_i$ is positive for a real image, in front of the mirror, and negative for a virtual image, behind it. The focal length $f$ is positive for a concave mirror, whose focal point is in front of it, and negative for a convex mirror, whose focal point is behind it.
 
 ```figure
 caption: The mirror equation
